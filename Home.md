@@ -15,6 +15,7 @@ Texto
 | Lucas Amoêdo                                | lucas.advc@gmail.com         |
 | Vitor Nere Araújo Ribeiro                   | vitor.nere@hotmail.com       |    
 ###**MÉTODOS DE DESENVOLVIMENTO DE SOFTWARE**
+| **Nome**                                    | **Email**                    |
 | Cauê Mateus Oliveira                        | cauemateus@hotmail.com       |
 | Gustavo Vieira Braz Gonçalves               | gustavo.unb27@gmail.com      |
 | Jeferson Alves Ferreira                     | jefersonalvesf2009@gmail.com |
