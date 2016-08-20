@@ -13,7 +13,7 @@
 * [Pontos de Entrega Voluntária] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
 ### **Documentação**
-* [Termo de Abertura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Termo de Abertura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Termo-de-Abertura)
 * [Visão] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 * [Arquitetura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 * [Caso de Uso] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
