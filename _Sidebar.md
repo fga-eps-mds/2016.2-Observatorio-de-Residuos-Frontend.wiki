@@ -5,7 +5,7 @@
 * [Primeiros Passos] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 * [Requisitos Recomendados] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 * [Licença de Código Livre] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
-* [Contato] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Contato] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Contato)
 
 ### **Funcionalidades**
 * [Tô de Olho] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
