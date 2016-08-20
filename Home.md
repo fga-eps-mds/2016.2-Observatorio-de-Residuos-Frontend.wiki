@@ -26,5 +26,3 @@ Conheça mais em: [Primeiros Passos](https://github.com/fga-gpp-mds/2016.2-Time0
 Atualmente, o sistema do Observatório se encontra em desenvolvimento e a versão para a internet para testes pode ser encontrada no endereço: [observatorioderesiduos.unb.br](http://observatorioderesiduos.unb.br/)
 
 O desenvolvimento é encabeçado por alunos da Universidade de Brasília - Campus Gama e ocorre em paralelo ao desenvolvimento da aplicação para dispositivos móveis
-
-
