@@ -1,15 +1,32 @@
-##**Release 01**
-**GPP**
-* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Termo-de-Abertura-de-Projeto)
+![](http://icons.iconarchive.com/icons/robinweatherall/recycling/128/recycle-2-icon.png)
 
-**MDS**
+### **Sobre**
+* [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Requisitos Recomendados] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Licença de Código Livre] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Contato] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
-##**Release 02**
-**GPP**
+### **Funcionalidades**
+* [Tô de Olho] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Tô Contribuindo] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Pontos de Entrega Voluntária] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
-**MDS**
+### **Documentação**
+* [Visão] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Arquitetura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Caso de Uso] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
-##**Apresentação**	
-* 
+### **Desenvolvimento**
+* [Aplicativo para Dispositivos Móveis] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Website Responsivo] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
+### **Ferramentas**
+* [Ionic Framework] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [AngularJS] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Ruby on Rails] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Google Maps API] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+
+### **MDS-GPP/2-2016**
+* [Métodos de Desenvolvimento de Software] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Gestão de Portfólio e Projeto] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
