@@ -1,28 +1,30 @@
 #**Observatório de Resíduos**
-----
+
 ##**Do que se trata?**
-O Observatório de resíduos recicláveis foi criado em 2009, como uma iniciativa do Laboratório do Ambiente Construído Inclusão e Sustentabilidade, da Faculdade de Arquitetura e Urbanismo, Centro de Desenvolvimento Sustentável e Faculdade UnB Gama (LACIS/FAU/CDS/FGA-UnB), construído em parceria com a Secretaria de Ciência e Tecnologia para Inclusão Social do Ministério da Ciência, Tecnologia e Inovação (SECIS/MCTI).    
-    
-A missão do Observatório de Resíduos é inspirar, sensibilizar, promover a interação a mobilização, a colaboração e a capacidade de aprender a aprender.    
-    
-[Observatório de Resíduos](http://observatorioderesiduos.unb.br/)    
-[LACIS](http://lacisunb.com.br/pt/o-que-fazemos/pesquisa/observatorio)
-##**Título**
-Texto
-##**Integrantes e Contatos**
-###**GESTÃO DE PORTIFÓLIOS E PROJETOS DE SOFTWARE**
-| **Nome**                                    | **Email**                    |
-| ----                                        | -----                        |
-| Antonio Carvalho de Oliveira Junior         | antoniojk7@gmail.com         |
-| Flávio da Costa Paixão                      | flaviocosta12@gmail.com      |
-| Leonardo Sagmeister de Melo                 | leomeister22@gmail.com       |
-| Lucas Amoêdo                                | lucas.advc@gmail.com         |
-| Vitor Nere Araújo Ribeiro                   | vitor.nere@hotmail.com       |    
-###**MÉTODOS DE DESENVOLVIMENTO DE SOFTWARE**
-| **Nome**                                    | **Email**                    |
-| ----                                        | -----                        |
-| Cauê Mateus Oliveira                        | cauemateus@hotmail.com       |
-| Gustavo Vieira Braz Gonçalves               | gustavo.unb27@gmail.com      |
-| Jeferson Alves Ferreira                     | jefersonalvesf2009@gmail.com |
-| Luiz Guilherme Santos da Silva              | do.guilherme@hotmail.com     |
-| Pablo Diego Silva da Silva                  | pablodiegoss@hotmail.com     |
+O Observatório de Resíduos Recicláveis foi criado em 2009, como uma iniciativa do Laboratório do Ambiente Construído Inclusão e Sustentabilidade, da Faculdade de Arquitetura e Urbanismo, Centro de Desenvolvimento Sustentável e Faculdade UnB Gama (LACIS/FAU/CDS/FGA-UnB), construído em parceria com a Secretaria de Ciência e Tecnologia para Inclusão Social do Ministério da Ciência, Tecnologia e Inovação (SECIS/MCTI).    
+
+1. [Para que serve o Observatório?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+2. [Quem é o público do Observatório?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+3. [Como eu posso contribuir com o Observatório?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+4. [Quanto o Observatório vai me custar?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+5. [Por que o Observatório é importante?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+
+A missão do Observatório de Resíduos é inspirar, sensibilizar, promover a interação a mobilização, a colaboração e a capacidade de aprender a aprender.
+
+##**Aplicação Para Dispositivos Móveis** ![Smartphone](http://icons.iconarchive.com/icons/designcontest/ecommerce-business/24/smartphone-google-nexus-icon.png)
+
+O projeto desenvolvido neste repositório tem como objetivo criar uma aplicação móvel que aproxime o cidadão da abertura de um incidente em suas proximidades; de forma clara, simples e rápida. A versão pública tem lançamento previsto para **Dezembro de 2016** com suas principais funcionalidades, são elas:
+
+* [Tô de olho](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki): Onde o usuário pode identificar problemas de resíduos dispostos irregularmente em um mapa, alertando outros cidadãos.
+* [Tô contribuindo](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki): Permite compartilhar projetos e experiências de sucesso na coleta, segregação, reutilização e reciclagem.
+* [Pontos de Entrega Voluntária](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki): Mapa de pontos de coleta de diferentes tipos de resíduos, para descarte correto.
+
+Conheça mais em: [Primeiros Passos](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+
+##**Aplicação Web** ![Notebook](http://icons.iconarchive.com/icons/custom-icon-design/pretty-office-10/24/Laptop-icon.png)
+
+Atualmente, o sistema do Observatório se encontra em desenvolvimento e a versão para a internet para testes pode ser encontrada no endereço: [observatorioderesiduos.unb.br](http://observatorioderesiduos.unb.br/)
+
+O desenvolvimento é encabeçado por alunos da Universidade de Brasília - Campus Gama e ocorre em paralelo ao desenvolvimento da aplicação para dispositivos móveis
+
+
