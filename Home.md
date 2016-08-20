@@ -1,3 +1,18 @@
 #**Observatório de Resíduos**
 ##**Do que se trata?**
 O Observatório de resíduos recicláveis foi criado em 2009, como uma iniciativa do Laboratório do Ambiente Construído Inclusão e Sustentabilidade, da Faculdade de Arquitetura e Urbanismo, Centro de Desenvolvimento Sustentável e Faculdade UnB Gama (LACIS/FAU/CDS/FGA-UnB), construído em parceria com a Secretaria de Ciência e Tecnologia para Inclusão Social do Ministério da Ciência, Tecnologia e Inovação (SECIS/MCTI).
+##**Título**
+Texto
+##**Contatos**
+| **Nome**                                    | **Email**                    |
+| :-------------:                             |:-------------:               |
+| Antonio Carvalho de Oliveira Junior         | antoniojk7@gmail.com         |
+| Cauê Mateus Oliveira                        | cauemateus@hotmail.com       |
+| Flávio da Costa Paixão                      | flaviocosta12@gmail.com      |
+| Gustavo Vieira Braz Gonçalves               | gustavo.unb27@gmail.com      |
+| Jeferson Alves Ferreira                     | jefersonalvesf2009@gmail.com |
+| Leonardo Sagmeister de Melo                 | leomeister22@gmail.com       |
+| Lucas Amoêdo                                | lucas.advc@gmail.com         |
+| Luiz Guilherme Santos da Silva              | do.guilherme@hotmail.com     |
+| Pablo Diego Silva da Silva                  | pablodiegoss@hotmail.com     |
+| Vitor Nere Araújo Ribeiro                   | vitor.nere@hotmail.com       |
