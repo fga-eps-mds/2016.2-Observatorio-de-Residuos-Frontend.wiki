@@ -6,15 +6,17 @@ O Observatório de resíduos recicláveis foi criado em 2009, como uma iniciativ
 ##**Título**
 Texto
 ##**Integrantes e Contatos**
+###**GESTÃO DE PORTIFÓLIOS E PROJETOS DE SOFTWARE**
 | **Nome**                                    | **Email**                    |
 | ----                                        | -----                        |
 | Antonio Carvalho de Oliveira Junior         | antoniojk7@gmail.com         |
-| Cauê Mateus Oliveira                        | cauemateus@hotmail.com       |
 | Flávio da Costa Paixão                      | flaviocosta12@gmail.com      |
-| Gustavo Vieira Braz Gonçalves               | gustavo.unb27@gmail.com      |
-| Jeferson Alves Ferreira                     | jefersonalvesf2009@gmail.com |
 | Leonardo Sagmeister de Melo                 | leomeister22@gmail.com       |
 | Lucas Amoêdo                                | lucas.advc@gmail.com         |
+| Vitor Nere Araújo Ribeiro                   | vitor.nere@hotmail.com       |    
+###**MÉTODOS DE DESENVOLVIMENTO DE SOFTWARE**
+| Cauê Mateus Oliveira                        | cauemateus@hotmail.com       |
+| Gustavo Vieira Braz Gonçalves               | gustavo.unb27@gmail.com      |
+| Jeferson Alves Ferreira                     | jefersonalvesf2009@gmail.com |
 | Luiz Guilherme Santos da Silva              | do.guilherme@hotmail.com     |
 | Pablo Diego Silva da Silva                  | pablodiegoss@hotmail.com     |
-| Vitor Nere Araújo Ribeiro                   | vitor.nere@hotmail.com       |
