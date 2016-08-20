@@ -19,8 +19,8 @@
 * [Caso de Uso] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
 ### **Desenvolvimento**
-* [Aplicativo para Dispositivos Móveis] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
-* [Website Responsivo] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Aplicação para Dispositivos Móveis] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Aplicação Web] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
 ### **Ferramentas**
 * [Ionic Framework] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
