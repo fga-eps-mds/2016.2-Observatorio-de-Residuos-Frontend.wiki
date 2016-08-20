@@ -1,0 +1,141 @@
+# Observatório de Resíduos
+
+## Objetivos do projeto
+
+Oferecer auxílio à sociedade na tarefa de registro, controle e correção de focos de irregularidade ambiental, assim como divulgar pontos registrados de coleta de resíduos, e  projetos relacionados ao tema de preservação ambiental.
+
+## Justificativa do Projeto
+
+Resíduos representam riscos ao meio ambiente e à sociedade. É pouco prático para um cidadão acessar a aplicação web através de um computador desktop para informar a localização de um resíduo encontrado. Uma aplicação mobile agilizará este processo, tornando-o dinâmico e rápido.
+
+## Escopo
+
+### Funcionalidades
+
+**Tô de Olho**
+* Mapa (GPS)
+* Foto
+* Abrir chamada
+* Fechar chamada
+* Categoria
+* Descrição
+* Denúncia
+
+**Eu Vi**
+* Mapa (GPS)
+* Eu vi
+* Eu não vi
+
+**Tô Contribuindo**
+* Cadastrar projeto
+* Atualizar projeto
+* Apagar projeto
+* Editar projeto
+
+**PEV**
+* Mapa (GPS)
+* Foto
+* Cadastrar novo PEV
+* Deletar PEV
+* Alterar dados
+
+### Usuários
+
+**Visitante**
+* Visualizar
+* Eu vi
+* Criar cadastro
+
+**Cadastrado**
+**Pessoa**
+* Tô de olho
+* Tô contribuindo
+
+**Comerciante**
+* Tô de olho
+* Tô contribuindo
+* PEV
+
+**Verificado**
+* Tô de olho
+* Tô contribuindo
+* PEV
+* Fechar chamada
+
+**Administrador**
+* Tô de olho
+* Tô contribuindo
+* PEV
+* Fechar chamada
+* Gerenciar cadastros
+
+## Resultados Esperados ou Benefícios do Projeto
+
+Uma sociedade mais engajada na manutenção do meio ambiente, e mais consciente com relação às informações e projetos existentes sobre o assunto.
+
+## Premissas
+
+* É assumido que será possível a comunicação entre a equipe de desenvolvimento e os clientes.
+* É assumido que a aplicação já existente fique disponível para a equipe de desenvolvimento.
+* É assumido que hajam postos de coleta capazes de sanar problemas de resíduos em uma dada região.
+
+## Restrições
+
+* Projeto voltado para uma aplicação mobile
+* Prazo de entrega limitado
+* Número de membros da equipe limitado
+
+## Principais Riscos Identificados
+
+* Trancamento da disciplina por um dos membros da equipe.
+* O sistema não ser útil para a papulação.
+* Geração de ruído por parte de interessados externos ao projeto podendo comprometer o andamento do projeto.
+
+## Estratégia de Comunicação
+
+Comunicação feita em reuniões presenciais entre a equipe de gestão e a equipe de desenvolvimento, guiadas por atas, onde são decididas as próximas atividades, identificados problemas e obstáculos, e compartilhado conhecimento. Há também comunicação feita em reuniões complementares não presenciais.
+
+## Ferramentas
+
+**Google Drive**
+* Docs
+* Sheets
+* Chart
+
+**WhatsApp**
+* Como meio rápido de comunicação.
+
+## Custos
+
+Tipo   | Subtotal 
+------ | ----------- 
+Equipamentos | R$ 16.500,00
+Serviços | R$ 425,00
+Material | R$ 86,28
+Recurso Humano | R$ 22.958,33
+Total | R$ 39.969,61
+Total + Reserva | R$ 43.966,57
+
+## Autoridades e Responsabilidades (Principais envolvidos)
+
+Nome | Função / Papel | Responsabilidades / Expectativas
+-----| -------------- | ------------------------------------ 
+Antônio Carvalho | Gerente | Controle e monitoramento do projeto
+Flávio Costa | Gerente | Controle e monitoramento do projeto
+Lucas Amoêdo | Gerente | Controle e monitoramento do projeto
+Leonardo Sagmeister | Gerente | Controle e monitoramento do projeto
+Vitor Nere | Gerente | Controle e monitoramento do projeto
+Caue | Desenvolvedor |Desenvolver o sistema
+Pablo | Desenvolvedor |Desenvolver o sistema
+Gustavo | Desenvolvedor |Desenvolver o sistema
+Luiz | Desenvolvedor |Desenvolver o sistema
+Jeferson | Desenvolvedor |Desenvolver o sistema
+Maria Vitória | Cliente | Detentora do conhecimento da aplicação
+
+## Marcos e Entregas Principais
+
+Marco  | Data Limite
+------ | ----------- 
+Release 01 | 23/09/2016
+Release 02 | 28/11/2016
+
