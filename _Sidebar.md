@@ -16,7 +16,7 @@
 * [Termo de Abertura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Termo-de-Abertura)
 * [EAP - Estrutura Analítica do Projeto] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 * [Cronograma] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Cronograma)
-* [Visão] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+* [Visão] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o)
 * [Arquitetura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 * [Caso de Uso] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
 
