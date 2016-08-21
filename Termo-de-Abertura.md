@@ -16,7 +16,16 @@ Apesar da sociedade estar consciente dos malefícios causados pelo lixo e resíd
 
 A principal função do aplicativo é permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, utilizando da câmera e localização do seu smartphone, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios, como projetos, com a comunidade através do aplicativo.
 
-### Funcionalidades
+Funcionalidade  | Descrição
+---------------- | ---------------- 
+**Tô de Olho** | Aqui o cidadão tem oportunidade de participar, identificando problemas de resíduos dispostos irregularmente e, ou acumulado nas vias públicas, utilizando a câmera do smartphone e a localização do mesmo para marcar os pontos.
+**PEV** | O cidadão pode contribuir informando os Pontos de Entrega Voluntária (PEV) que conhece em sua cidade em que é possível entregar resíduos recicláveis.
+**Tô Contribuindo** | Aqui o cidadão pode contribuir compartilhando um projeto seu, uma experiência de sucesso na coleta, segregação, reutilização, reciclagem de resíduos com a comunidade. 
+**Eu Vi!** | Um auxílio para garantir que os pontos no mapa do "**Tô de Olho**" e "**PEV**" sejam estejam ou não no local marcado, onde o próprio cidadão marca esses pontos. 
+
+Usuário | Descrição
+------- | -----------------
+
 
 **Tô de Olho**
 * Mapa (GPS)
