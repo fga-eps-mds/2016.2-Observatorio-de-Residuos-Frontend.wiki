@@ -8,6 +8,10 @@ Oferecer auxílio à sociedade na tarefa de registro, controle e correção de f
 
 Resíduos representam riscos ao meio ambiente e à sociedade. É pouco prático para um cidadão acessar a aplicação web através de um computador desktop para informar a localização de um resíduo encontrado. Uma aplicação mobile agilizará este processo, tornando-o dinâmico e rápido.
 
+## Oportunidade de Negócio
+
+Apesar da sociedade estar consciente dos malefícios causados pelo lixo e resíduos como poluidores do meio ambiente, muitos cidadãos não sabem como descartar devidamente esse lixo que produzem,  o que é um grande problema no qual gera uma grande quantidade de entulho de lixo descartado incorretamente e de lixões espalhados pelas cidades. Tendo em vista essa situação o aplicativo mobile, [Observatório de Resíduos](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki), tem por intuito esclarecer e conscientizar os cidadãos a como e onde descartar seu lixo de maneira correta, e colaborativa, localizando pontos de descarte voluntário e até mesmo problemas de resíduos dispostos irregularmente, assim como contribuir com projetos e informações relacionados à coleta, reutilização e reciclagem de resíduos.
+
 ## Escopo
 
 ### Funcionalidades
