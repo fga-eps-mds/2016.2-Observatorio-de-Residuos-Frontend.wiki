@@ -14,6 +14,8 @@ Apesar da sociedade estar consciente dos malefícios causados pelo lixo e resíd
 
 ## Escopo
 
+A principal função do aplicativo é permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, utilizando da câmera e localização do seu smartphone, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios, como projetos, com a comunidade através do aplicativo.
+
 ### Funcionalidades
 
 **Tô de Olho**
@@ -75,7 +77,7 @@ Apesar da sociedade estar consciente dos malefícios causados pelo lixo e resíd
 
 ## Resultados Esperados ou Benefícios do Projeto
 
-Uma sociedade mais engajada na manutenção do meio ambiente, e mais consciente com relação às informações e projetos existentes sobre o assunto.
+Disponibilizar de maneira prática e totalmente colaborativa informações acerca do descarte de resíduos.
 
 ## Premissas
 
