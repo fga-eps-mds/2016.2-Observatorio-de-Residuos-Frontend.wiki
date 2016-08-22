@@ -167,7 +167,7 @@ Através da função “PEVs” o cidadão poderá marcar pontos de coleta e rec
 ##9. Outros Requisitos do Produto
 ###9.1 Padrões Aplicáveis     
 ###9.2 Requisitos do Sistema
-A aplicação móvel tem como base estrutural, de marca e design o website criado para o projeto (Site) e tem como objetivo ser uma aplicação de fácil acesso, gratuito, open-source e de simples utilização.
+A aplicação móvel tem como base estrutural, de marca e design o website criado para o projeto e tem como objetivo ser uma aplicação de fácil acesso, gratuito, open-source e de simples utilização.
 
 Os requisitos recomendados para Android são:
 * Android 2.2 ou superior;
