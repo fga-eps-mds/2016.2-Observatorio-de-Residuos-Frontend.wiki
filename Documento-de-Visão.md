@@ -47,7 +47,7 @@
 
 [8. Precedência e Prioridade](#8-preced%C3%AAncia-e-prioridade)
 
-[9. Outros Requisitos do Produto](#9-outros-requisitos-do-produto)
+[9. Outros Requisitos do Produto](#9-outros-requisitos-do-produto)         
 [9.1 Padrões Aplicáveis](#91-padr%C3%B5es-aplic%C3%A1veis)     
 [9.2 Requisitos do Sistema](#92-requisitos-do-sistema)     
 [9.3 Requisitos de Desempenho](#93-requisitos-de-desempenho)     
@@ -152,16 +152,19 @@ O sistema possuirá uma interface limpa e intuitiva que facilite e aprimore a ex
 ##8. Precedência e Prioridade
 Casos de Uso:
 * Reportar incidentes
-A função “Tô de Olho” possibilita ao cidadão denunciar irregularidades na disposição de resíduos e verificar o estado de sua denuncia através das funções “Reportar Incidente” e “Ver incidentes no mapa”.
-Ao reportar um incidente o usuário marca a localização de uma irregularidade ou problema relacionado à disposição de resíduos no mapa, possibilitando às autoridades e responsáveis ter controle sobre estas e tomar uma decisão para resolvê-las.
+
+A função “Tô de Olho” possibilita ao cidadão denunciar irregularidades na disposição de resíduos e verificar o estado de sua denuncia através das funções “Reportar Incidente” e “Ver incidentes no mapa”. Ao reportar um incidente o usuário marca a localização de uma irregularidade ou problema relacionado à disposição de resíduos no mapa, possibilitando às autoridades e responsáveis ter controle sobre estas e tomar uma decisão para resolvê-las.
 
 * Monitorar incidentes
+
 É possível monitorar incidentes através da função “ver incidentes no mapa”,  que apresenta um mapa da região com todos incidentes marcados por todos os contribuintes que usam o aplicativo e a situação do problema marcado.
 
 * Colaborar com a rede de gestão de resíduos
+
 A função “tô contribuindo” possibilita a troca de conhecimentos e experiências entre os usuários. Estes poderão propor sugestões, projetos e boas ideias para o tratamento, reciclagem, reutilização e gestão de resíduos.
 
 * Informar pontos de entrega voluntária
+
 Através da função “PEVs” o cidadão poderá marcar pontos de coleta e reciclagem no mapa.
 
 ##9. Outros Requisitos do Produto
