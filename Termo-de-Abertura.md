@@ -1,5 +1,22 @@
 # Observatório de Resíduos
 
+## Histórico de versão
+
+##**Histórico de Versões**
+| **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
+| -----      | -----      | -----                                                          | -----           |
+| 1.0.0      | 18/08/2016 | Criação do Documento                                           | Vitor           |
+| 1.0.1      | 18/08/2016 | Objetivos do Projeto, Escopo                                   | Leonardo, Vitor |
+| 1.0.2      | 18/08/2016 | Resultados Esperados ou Benefícios do projeto                  | Leonardo        |
+| 1.0.3      | 18/08/2016 | Justificativa do Projeto, Estratégia de Comunicação, Premissas | Lucas           |
+| 1.0.4      | 18/08/2016 | Ferramentas,Autoridades e Responsabilidades                    | Flávio, Vitor   |
+| 1.0.5      | 18/08/2016 | Custos, Marcos e Entregas Principais                           | Antônio         |
+| 1.0.6      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
+| 1.1.0      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto          | Flávio          |
+| 1.1.1      | 20/08/2016 | Oportunidade de Negócio                                        | Flávio          |
+| 1.1.2      | 23/08/2016 | Custos                                                         | Antônio         |
+  
+
 ## Objetivos do projeto
 
 Oferecer auxílio à sociedade na tarefa de registro, controle e correção de focos de irregularidade ambiental, assim como divulgar pontos registrados de coleta de resíduos, e  projetos relacionados ao tema de preservação ambiental.
@@ -23,66 +40,11 @@ Funcionalidade  | Descrição
 **Tô Contribuindo** | Aqui o cidadão pode contribuir compartilhando um projeto seu, uma experiência de sucesso na coleta, segregação, reutilização, reciclagem de resíduos com a comunidade. 
 **Eu Vi!** | Um auxílio para garantir que os pontos no mapa do "**Tô de Olho**" e "**PEV**" sejam estejam ou não no local marcado, onde o próprio cidadão marca esses pontos. 
 
-Usuário | Descrição
-------- | -----------------
-
-
-**Tô de Olho**
-* Mapa (GPS)
-* Foto
-* Abrir chamada
-* Fechar chamada
-* Categoria
-* Descrição
-* Denúncia
-
-**Eu Vi**
-* Mapa (GPS)
-* Eu vi
-* Eu não vi
-
-**Tô Contribuindo**
-* Cadastrar projeto
-* Atualizar projeto
-* Apagar projeto
-* Editar projeto
-
-**PEV**
-* Mapa (GPS)
-* Foto
-* Cadastrar novo PEV
-* Deletar PEV
-* Alterar dados
-
-### Usuários
-
-**Visitante**
-* Visualizar
-* Eu vi
-* Criar cadastro
-
-**Cadastrado**
-**Pessoa**
-* Tô de olho
-* Tô contribuindo
-
-**Comerciante**
-* Tô de olho
-* Tô contribuindo
-* PEV
-
-**Verificado**
-* Tô de olho
-* Tô contribuindo
-* PEV
-* Fechar chamada
-
-**Administrador**
-* Tô de olho
-* Tô contribuindo
-* PEV
-* Fechar chamada
-* Gerenciar cadastros
+Usuário       | Descrição
+-----------   | -----------------
+Visitante     | Usuário que pode apenas visualizar o conteúdo enquanto não cadastrado.
+Cadastrado    | Possui duas categorias de cadastrado, sendo pessoa ou comerciante, podendo acessar certas funcionalidades do site.
+Administrador | Usuário que gerencia a aplicação 
 
 ## Resultados Esperados ou Benefícios do Projeto
 
