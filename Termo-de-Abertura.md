@@ -1,21 +1,5 @@
 # Observatório de Resíduos
 
-## Histórico de versão
-
-##**Histórico de Versões**
-| **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
-| -----      | -----      | -----                                                          | -----           |
-| 1.0.0      | 18/08/2016 | Criação do Documento                                           | Vitor           |
-| 1.0.1      | 18/08/2016 | Objetivos do Projeto, Escopo                                   | Leonardo, Vitor |
-| 1.0.2      | 18/08/2016 | Resultados Esperados ou Benefícios do projeto                  | Leonardo        |
-| 1.0.3      | 18/08/2016 | Justificativa do Projeto, Estratégia de Comunicação, Premissas | Lucas           |
-| 1.0.4      | 18/08/2016 | Ferramentas,Autoridades e Responsabilidades                    | Flávio, Vitor   |
-| 1.0.5      | 18/08/2016 | Custos, Marcos e Entregas Principais                           | Antônio         |
-| 1.0.6      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
-| 1.1.0      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto          | Flávio          |
-| 1.1.1      | 20/08/2016 | Oportunidade de Negócio                                        | Flávio          |
-| 1.1.2      | 23/08/2016 | Custos                                                         | Antônio         |
-  
 ##**Sumário**
 1. [Objetivos do projeto]()
 2. [Justificativa do Projeto]()
@@ -29,6 +13,21 @@
 10. [Estimativa de Custos]()
 11. [Marcos e Entregas Principais]()
 
+## Histórico de versão
+
+| **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
+| -----      | -----      | -----                                                          | -----           |
+| 1.0.0      | 18/08/2016 | Criação do Documento                                           | Vitor           |
+| 1.0.1      | 18/08/2016 | Objetivos do Projeto, Escopo                                   | Leonardo, Vitor |
+| 1.0.2      | 18/08/2016 | Resultados Esperados ou Benefícios do projeto                  | Leonardo        |
+| 1.0.3      | 18/08/2016 | Justificativa do Projeto, Estratégia de Comunicação, Premissas | Lucas           |
+| 1.0.4      | 18/08/2016 | Ferramentas,Autoridades e Responsabilidades                    | Flávio, Vitor   |
+| 1.0.5      | 18/08/2016 | Custos, Marcos e Entregas Principais                           | Antônio         |
+| 1.0.6      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
+| 1.1.0      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto          | Flávio          |
+| 1.1.1      | 20/08/2016 | Oportunidade de Negócio                                        | Flávio          |
+| 1.1.2      | 23/08/2016 | Custos                                                         | Antônio         |
+  
 ##1. Objetivos do projeto
 
 Oferecer auxílio à sociedade na tarefa de registro, controle e correção de focos de irregularidade ambiental, assim como divulgar pontos registrados de coleta de resíduos, e  projetos relacionados ao tema de preservação ambiental.
@@ -96,14 +95,14 @@ Comunicação feita em reuniões presenciais entre a equipe de gestão e a equip
 
 ##10. Estimativa de Custos
 
-Tipo   | Descrição | Subtotal 
------- | ----------- | ----------
-Equipamentos | Aquisição de todo e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto | R$ 15.000,00
-Serviços | Aquisição de serviços necessários para elaboração do projeto (Internet) | R$ 425,00
-Material | Material de escritório necessário no decorrer da disciplina (Post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva) | R$ 86,28
+Tipo         | Descrição | Subtotal 
+------       | ----------- | ----------
+Equipamentos | Aquisição de todo e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto | R$ 17.490,00
+Serviços     | Aquisição de serviços necessários para elaboração do projeto (Internet) | R$ 425,00
+Material     | Material de escritório necessário no decorrer da disciplina (Post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva) | R$ 86,28
 Recursos Humanos | Custo estimado de todos integrantes da equipe, tendo como base o [Relatório de Gestão 2015 - UnB] (http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf)  | R$ 23.876,67 
-Total | Somatório dos equipamentos, servições, material e recursos humanos | R$ 39.387,95 
-Total + Reserva | Reserva de 10% como margem de segurança do projeto | R$ 43.326,74 
+Total | Somatório dos equipamentos, servições, material e recursos humanos | R$ 41.877,95 
+Total + Reserva | Reserva de 10% como margem de segurança do projeto | R$ 46.065,74 
 
 ##11. Autoridades e Responsabilidades (Principais envolvidos)
 
@@ -125,6 +124,8 @@ Maria Vitória | Cliente | Detentora do conhecimento da aplicação
 
 Marco  | Data Limite
 ------ | ----------- 
+Inicialização | 08/08/2016
+Planejamento | 08/09/2016
 Release 01 | 23/09/2016
 Release 02 | 28/11/2016
 
