@@ -16,20 +16,32 @@
 | 1.1.1      | 20/08/2016 | Oportunidade de Negócio                                        | Flávio          |
 | 1.1.2      | 23/08/2016 | Custos                                                         | Antônio         |
   
+##**Sumário**
+1. Objetivos do projeto
+2. Justificativa do Projeto
+3. Oportunidade de Negócio
+4. Escopo
+5. Premissas
+6. Restrições
+7. Principais Riscos Identificados
+8. Estratégia de Comunicação
+9. Ferramentas
+10. Estimativa de Custos
+11. Marcos e Entregas Principais
 
-## Objetivos do projeto
+##1. Objetivos do projeto
 
 Oferecer auxílio à sociedade na tarefa de registro, controle e correção de focos de irregularidade ambiental, assim como divulgar pontos registrados de coleta de resíduos, e  projetos relacionados ao tema de preservação ambiental.
 
-## Justificativa do Projeto
+##2. Justificativa do Projeto
 
 Resíduos representam riscos ao meio ambiente e à sociedade. É pouco prático para um cidadão acessar a aplicação web através de um computador desktop para informar a localização de um resíduo encontrado. Uma aplicação mobile agilizará este processo, tornando-o dinâmico e rápido.
 
-## Oportunidade de Negócio
+##3. Oportunidade de Negócio
 
 Apesar da sociedade estar consciente dos malefícios causados pelo lixo e resíduos como poluidores do meio ambiente, muitos cidadãos não sabem como descartar devidamente esse lixo que produzem,  o que é um grande problema no qual gera uma grande quantidade de entulho de lixo descartado incorretamente e de lixões espalhados pelas cidades. Tendo em vista essa situação o aplicativo mobile, [Observatório de Resíduos](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki), tem por intuito esclarecer e conscientizar os cidadãos a como e onde descartar seu lixo de maneira correta, e colaborativa, localizando pontos de descarte voluntário e até mesmo problemas de resíduos dispostos irregularmente, assim como contribuir com projetos e informações relacionados à coleta, reutilização e reciclagem de resíduos.
 
-## Escopo
+##4. Escopo
 
 A principal função do aplicativo é permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, utilizando da câmera e localização do seu smartphone, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios, como projetos, com a comunidade através do aplicativo.
 
@@ -50,29 +62,29 @@ Administrador | Usuário que gerencia a aplicação
 
 Disponibilizar de maneira prática e totalmente colaborativa informações acerca do descarte de resíduos.
 
-## Premissas
+##5. Premissas
 
 * É assumido que será possível a comunicação entre a equipe de desenvolvimento e os clientes.
 * É assumido que a aplicação já existente fique disponível para a equipe de desenvolvimento.
 * É assumido que hajam postos de coleta capazes de sanar problemas de resíduos em uma dada região.
 
-## Restrições
+##6. Restrições
 
 * Projeto voltado para uma aplicação mobile
 * Prazo de entrega limitado
 * Número de membros da equipe limitado
 
-## Principais Riscos Identificados
+##7. Principais Riscos Identificados
 
 * Trancamento da disciplina por um dos membros da equipe.
 * O sistema não ser útil para a papulação.
 * Geração de ruído por parte de interessados externos ao projeto podendo comprometer o andamento do projeto.
 
-## Estratégia de Comunicação
+##8. Estratégia de Comunicação
 
 Comunicação feita em reuniões presenciais entre a equipe de gestão e a equipe de desenvolvimento, guiadas por atas, onde são decididas as próximas atividades, identificados problemas e obstáculos, e compartilhado conhecimento. Há também comunicação feita em reuniões complementares não presenciais.
 
-## Ferramentas
+##9. Ferramentas
 
 **Google Drive**
 * Docs
@@ -82,7 +94,7 @@ Comunicação feita em reuniões presenciais entre a equipe de gestão e a equip
 **WhatsApp**
 * Como meio rápido de comunicação.
 
-## Custos
+##10. Estimativa de Custos
 
 Tipo   | Subtotal 
 ------ | ----------- 
@@ -93,7 +105,7 @@ Recurso Humano | R$ 22.958,33
 Total | R$ 39.969,61
 Total + Reserva | R$ 43.966,57
 
-## Autoridades e Responsabilidades (Principais envolvidos)
+##11. Autoridades e Responsabilidades (Principais envolvidos)
 
 Nome | Função / Papel | Responsabilidades / Expectativas
 -----| -------------- | ------------------------------------ 
@@ -109,7 +121,7 @@ Luiz | Desenvolvedor |Desenvolver o sistema
 Jeferson | Desenvolvedor |Desenvolver o sistema
 Maria Vitória | Cliente | Detentora do conhecimento da aplicação
 
-## Marcos e Entregas Principais
+##11. Marcos e Entregas Principais
 
 Marco  | Data Limite
 ------ | ----------- 
