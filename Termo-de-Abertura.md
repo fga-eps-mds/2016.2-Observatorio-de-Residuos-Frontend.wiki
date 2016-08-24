@@ -101,9 +101,9 @@ Tipo   | Descrição | Subtotal
 Equipamentos | Aquisição de todo e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto | R$ 15.000,00
 Serviços | Aquisição de serviços necessários para elaboração do projeto (Internet) | R$ 425,00
 Material | Material de escritório necessário no decorrer da disciplina (Post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva) | R$ 86,28
-Recursos Humanos | Custo estimado de todos integrantes da equipe, tendo como base o [Relatório de Gestão 2015 - UnB] (http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf)  | R$ 22.958,33 
-Total | Somatório dos equipamentos, servições, material e recursos humanos | R$ 39.969,61 
-Total + Reserva | Reserva de 10% como margem de segurança do projeto | R$ 43.966,57 
+Recursos Humanos | Custo estimado de todos integrantes da equipe, tendo como base o [Relatório de Gestão 2015 - UnB] (http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf)  | R$ 23.876,67 
+Total | Somatório dos equipamentos, servições, material e recursos humanos | R$ 39.387,95 
+Total + Reserva | Reserva de 10% como margem de segurança do projeto | R$ 43.326,74 
 
 ##11. Autoridades e Responsabilidades (Principais envolvidos)
 
