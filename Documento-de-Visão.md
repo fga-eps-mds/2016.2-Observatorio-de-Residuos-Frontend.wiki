@@ -287,16 +287,16 @@ Características: Uma forma simples de enfrentar os problemas ambientais, sociai
 Descrição: Um aplicativo leve e simples de categoria social, com classificação livre para todas as faixas etárias.
 Funcionalidades: Com o aplicativo do Observatório de resíduos você poderá informar e monitorar incidentes com resíduos no mapa para que autoridades e responsáveis tenham ciência e possam tomar uma decisão eficaz para resolvê-lo. Encontrar pontos de entrega voluntária onde você possa descartar corretamente o seu lixo, e  ter acesso a arquivos interessantes sobre resíduos.
 
-Saiba mais sobre em:
-[https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
-Desenvolvedores e contatos em:
+Saiba mais sobre em:       
+[https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)       
+Desenvolvedores e contatos em:       
 [https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Contato](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Contato)      
 
 ###10.2 Ajuda On-line    
 Caso o usuário necessite de ajuda online ele poderá entrar em contato pelo twitter: twitter.com/observatoriores ou então pelo email: observatorioderesiduos@gmail.com. Administradores do perfil no twitter e do email estarão disponíveis para ajudar os usuários com qualquer dúvida que tiverem com a utilização do aplicativo ou até mesmo com a detecção de um possível bug.      
  
 ###10.3 Guias de Instalação  
-**10.3.1 Guia de Instalação - Android**
+**10.3.1 Guia de Instalação - Android**       
   O aplicativo está disponível na Google Play e pode ser baixado seguindo os passos
 a seguir:
 1) Acesse a loja de aplicativos do Google no endereço https://play.google.com/store
@@ -314,7 +314,7 @@ Agenda: Usar as informações da agenda
 Localização: Usa o local do dispositivo
 Câmera: Usar as câmeras do dispositivo
 
-**10.3.2 Guia de Instalação - iOS**
+**10.3.2 Guia de Instalação - iOS**       
 Será adicionado posteriormente.     
  
 ###10.4 Rotulação e Embalagem     
