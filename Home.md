@@ -26,3 +26,25 @@ Conheça mais em: [[Primeiros Passos]]
 Atualmente, o sistema do Observatório se encontra em desenvolvimento e a versão para a internet para testes pode ser encontrada no endereço: [observatorioderesiduos.unb.br](http://observatorioderesiduos.unb.br/)
 
 O desenvolvimento é encabeçado por alunos da Universidade de Brasília - Campus Gama e ocorre em paralelo ao desenvolvimento da aplicação para dispositivos móveis
+
+## Equipe do Projeto
+
+### Gestão de Projetos e Portfólio de Software:
+
+Membro|Github 
+----------------------- | -------------------------------
+Antonio Carvalho|[@antoniocoj](https://github.com/antoniocoj)     
+Flávio da Costa|[@SkiNgK](https://github.com/SkiNgK)   
+Leonardo Sagmeister|[@leomeister](https://github.com/leomeister)
+Lucas Amoêdo|[@LucasAmoedo](https://github.com/LucasAmoedo)
+Vitor Nere |[@vitornere](https://github.com/vitornere)
+
+### Métodos de Desenvolvimento de Software:
+
+Membro|Github
+----------------------- | -------------------------------
+Cauê Mateus|[@caue96](https://github.com/caue96)
+Jeferson Alves|[@Jefersonalves](https://github.com/Jefersonalves)
+Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)
+Pablo Diego|[@pablodiegoss](https://github.com/pablodiegoss)
+Gustavo Vieira|[@gustavo2795](https://github.com/gustavo2795)
