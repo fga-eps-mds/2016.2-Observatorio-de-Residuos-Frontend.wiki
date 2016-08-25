@@ -3,11 +3,11 @@
 ##**Do que se trata?**
 O Observatório de Resíduos Recicláveis foi criado em 2009, como uma iniciativa do Laboratório do Ambiente Construído Inclusão e Sustentabilidade, da Faculdade de Arquitetura e Urbanismo, Centro de Desenvolvimento Sustentável e Faculdade UnB Gama (LACIS/FAU/CDS/FGA-UnB), construído em parceria com a Secretaria de Ciência e Tecnologia para Inclusão Social do Ministério da Ciência, Tecnologia e Inovação (SECIS/MCTI).    
 
-1. [Para que serve o Observatório?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
-2. [Quem é o público do Observatório?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
-3. [Como eu posso contribuir com o Observatório?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
-4. [Quanto o Observatório vai me custar?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
-5. [Por que o Observatório é importante?](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+1. [[Para que serve o Observatório?]]
+2. [[Quem é o público do Observatório?]]
+3. [[Como eu posso contribuir com o Observatório?]]
+4. [[Quanto o Observatório vai me custar?]]
+5. [[Por que o Observatório é importante?]]
 
 A missão do Observatório de Resíduos é inspirar, sensibilizar, promover a interação a mobilização, a colaboração e a capacidade de aprender a aprender.
 
@@ -15,11 +15,11 @@ A missão do Observatório de Resíduos é inspirar, sensibilizar, promover a in
 
 O projeto desenvolvido neste repositório tem como objetivo criar uma aplicação móvel que aproxime o cidadão da abertura de um incidente em suas proximidades; de forma clara, simples e rápida. A versão pública tem lançamento previsto para **Dezembro de 2016** com suas principais funcionalidades, são elas:
 
-* [Tô de olho](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki): Onde o usuário pode identificar problemas de resíduos dispostos irregularmente em um mapa, alertando outros cidadãos.
-* [Tô contribuindo](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki): Permite compartilhar projetos e experiências de sucesso na coleta, segregação, reutilização e reciclagem.
-* [Pontos de Entrega Voluntária](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki): Mapa de pontos de coleta de diferentes tipos de resíduos, para descarte correto.
+* [[Tô de olho]]: Onde o usuário pode identificar problemas de resíduos dispostos irregularmente em um mapa, alertando outros cidadãos.
+* [[Tô contribuindo]]: Permite compartilhar projetos e experiências de sucesso na coleta, segregação, reutilização e reciclagem.
+* [[Pontos de Entrega Voluntária]]: Mapa de pontos de coleta de diferentes tipos de resíduos, para descarte correto.
 
-Conheça mais em: [Primeiros Passos](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki)
+Conheça mais em: [[Primeiros Passos]]
 
 ##**Aplicação Web** ![Notebook](http://icons.iconarchive.com/icons/custom-icon-design/pretty-office-10/24/Laptop-icon.png)
 
