@@ -1,35 +1,38 @@
 ![](http://icons.iconarchive.com/icons/robinweatherall/recycling/256/recycle-2-icon.png)
 
-### **Sobre**
+## **Sobre**
 * [[Visão Geral]]
 * [[Primeiros Passos]]
 * [[Requisitos Recomendados]]
 * [[Licença de Código Livre]]
 * [Contato] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Contato)
 
-### **Funcionalidades**
+## **Funcionalidades**
 * [[Tô de Olho]]
 * [[Tô Contribuindo]]
 * [[Pontos de Entrega Voluntária]]
 
-### **Documentação**
+## **Documentação**
+###Gerência de Projeto
 * [Termo de Abertura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Termo-de-Abertura)
 * [EAP - Estrutura Analítica do Projeto] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 * [Cronograma] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Cronograma)
+
+###Desenvolvimento de Software
 * [Visão] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o)
 * [[Arquitetura]]
 * [[Caso de Uso]]
 
-### **Desenvolvimento**
+## **Desenvolvimento**
 * [[Aplicação para Dispositivos Móveis]]
 * [[Aplicação Web]]
 
-### **Ferramentas**
+## **Ferramentas**
 * [[Ionic Framework]]
 * [[AngularJS]]
 * [[Ruby on Rails]]
 * [[Google Maps API]]
 
-### **MDS-GPP/2-2016**
+## **MDS-GPP/2-2016**
 * [[Métodos de Desenvolvimento de Software]]
 * [[Gestão de Portfólio e Projeto]]
