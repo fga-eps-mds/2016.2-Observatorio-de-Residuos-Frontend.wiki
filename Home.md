@@ -29,8 +29,6 @@ O desenvolvimento é encabeçado por alunos da Universidade de Brasília - Campu
 
 ## Equipe do Projeto
 
-### Gestão de Projetos e Portfólio de Software:
-
 Membro|Github 
 ----------------------- | -------------------------------
 Antonio Carvalho|[@antoniocoj](https://github.com/antoniocoj)     
@@ -38,11 +36,6 @@ Flávio da Costa|[@SkiNgK](https://github.com/SkiNgK)
 Leonardo Sagmeister|[@leomeister](https://github.com/leomeister)
 Lucas Amoêdo|[@LucasAmoedo](https://github.com/LucasAmoedo)
 Vitor Nere |[@vitornere](https://github.com/vitornere)
-
-### Métodos de Desenvolvimento de Software:
-
-Membro|Github
------------------------ | -------------------------------
 Cauê Mateus|[@caue96](https://github.com/caue96)
 Jeferson Alves|[@Jefersonalves](https://github.com/Jefersonalves)
 Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)
