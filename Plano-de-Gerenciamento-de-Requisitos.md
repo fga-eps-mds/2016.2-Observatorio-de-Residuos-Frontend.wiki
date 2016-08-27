@@ -3,15 +3,19 @@
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
 | 1.0.0      | 25/08/2016 | Criação do Documento                                           | Flávio          |
+| 1.0.1      | 26/08/2016 | Objetivos, Gerenciamento de requisitos                         | Flávio          |
+| 1.0.2      | 26/08/2016 | Gerenciamento de requisitos, Priorização de requisitos         | Flávio          |
+| 1.0.3      | 27/08/2016 | Gerenciamento de requisitos, Processo de Mudança de requisitos, Rastreabilidade | Flávio          |
 
 ## Sumário
 
 1. [Objetivo deste documento]()
 2. [Gerenciamento dos requisitos]()
-<p>2.1. [Processo de coleta e documentação dos requisitos]()</p>
+<p>2.1. [Planejamento da gerencia de requisitos]()</p>
 <p>2.2. [Ferramentas]()</p>
-3. [Processo de Mudança de requisitos]()
-4. [Rastreabilidade]()
+3. [Priorização de requisitos]()
+4. [Processo de Mudança de requisitos]()
+5. [Rastreabilidade]()
 
 ##1. Objetivo deste documento
 
@@ -21,18 +25,28 @@ Este documento tem por objetivo descrever o plano de gerenciamento de requisitos
 
 O gerenciamento de requisitos do projeto se encontra no plano de gerenciamento de requisitos, o qual é desenvolvido e  aprovado na fase de planejamento do projeto, englobando os principais processos dos requisitos com o objetivo de orientar a equipe do projeto com relação a como esses processos serão executados, controlados, monitorados e finalizados. 
 
-##2.1. Processo de coleta e documentação dos requisito
+##2.1. Planejamento da gerencia de requisitos
 
-[planejar o gerenciamento]
-[coletar requisitos]
-[...]
+Os requisitos serão levantados durante a fase de planejamento do projeto após a identificação e análise das partes interessadas, no qual foi considerado o nível de influência de cada uma das partes interessadas, sendo utilizado o planejamento de gerenciamento de partes interessadas. 
+O processo da coleta dos requisitos foi feito com o intuito extrair das necessidades das partes interessadas os requisitos os quais são base para a construção da estrutura analítica do projeto.
 
 ##2.2. Ferramentas
 
-##3. Processo de Mudança de requisitos 
+**Entrevistas**: Reuniões dos membros da equipe de gerencia com outras partes interessadas no projeto selecionadas para serem entrevistadas. Fazendo perguntas referentes ao projeto ao entrevistado com o intuito de coletar os dados referentes ao projeto a ser desenvolvido.
 
-##4. Rastreabilidade
+**Grupos de discussão**: Agrupamento das partes interessadas para debate com o intuito de identificar e detalhar os principais requisitos a serem criados no projeto.
 
+##3. Priorização de requisitos
+
+A priorização dos requisitos será determinada de acordo com a demanda pelas entregas principais do projeto, conforme consta no cronograma do projeto.
+
+##4. Processo de Mudança de requisitos 
+
+O gerenciamento de mudanças será realizado durante a execução de todo o projeto. O mesmo encontra-se detalhado no plano de gerenciamento do projeto.
+
+##5. Rastreabilidade
+
+A rastreabilidade foi determinada de forma a estabelecer o vínculo de dependência entre os requisitos do projeto, com o intuito de servir de informação auxiliar para a análise de impacto das mudanças. Os atributos e ralações entre os requisitos serão documentados no Documento de Requisitos do projeto.  
 
 
 
