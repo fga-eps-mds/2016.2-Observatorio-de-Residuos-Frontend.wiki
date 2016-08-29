@@ -33,6 +33,8 @@
 * [Visão] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o)
 * [[Arquitetura]]
 * [[Caso de Uso]]
+* [[Especificação de Casos de uso]]
+* [[Especificação de Casos de teste]]
 
 ## **Desenvolvimento**
 * [[Aplicação para Dispositivos Móveis]]
