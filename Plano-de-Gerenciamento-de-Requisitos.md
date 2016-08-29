@@ -46,7 +46,7 @@ O gerenciamento de mudanças será realizado durante a execução de todo o proj
 
 ##5. Rastreabilidade
 
-A rastreabilidade foi determinada de forma a estabelecer o vínculo de dependência entre os requisitos do projeto, com o intuito de servir de informação auxiliar para a análise de impacto das mudanças. Os atributos e ralações entre os requisitos serão documentados no Documento de Requisitos do projeto.  
+A rastreabilidade foi determinada de forma a estabelecer o vínculo de dependência entre os requisitos do projeto com as necessidades do cliente, com o intuito de servir de informação auxiliar para a análise de impacto das mudanças. Os atributos e relações entre os requisitos serão documentados numa Matriz de rastreabilidade.  
 
 
 
