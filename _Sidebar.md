@@ -21,7 +21,7 @@
 * [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos)
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto)
 * [[Plano de Gerenciamento de Cronograma]]
-* [[Plano de Gerenciamento de Custos]]
+* [[Plano de Gerenciamento de Custos]](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos)
 * [[Plano de Gerenciamento de Qualidade]]
 * [[Plano de Gerenciamento de Recursos Humanos]]
 * [[Plano de Gerenciamento de Comunicações]]
