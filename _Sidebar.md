@@ -28,7 +28,6 @@
 * [[Plano de Gerenciamento das Partes Interessadas]]
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [[Plano de Gerenciamento de Riscos]]
-* [[Plano de Gerenciamento de Tempo]]
 
 ###Desenvolvimento de Software
 * [Visão] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o)
