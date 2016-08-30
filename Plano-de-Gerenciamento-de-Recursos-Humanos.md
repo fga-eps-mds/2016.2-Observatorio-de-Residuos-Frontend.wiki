@@ -12,9 +12,9 @@
 
 | **Versão** | **Data**   | **Descrição da mudança** | **Responsável** |
 | -----      | -----      | -----                    | -----           |
-| 0.0.1      | 26/08/2016 | Criação e formatação do documento, e criação do objetivo do plano | Leonardo Sagmeister de Melo |  
-| 0.0.2      | 27/08/2016 | Desenvolvimento do método de gerenciamento dos recursos humanos | Leonardo Sagmeister de Melo | 
-| 0.1.0      | 29/08/2016 | Formatação do documento para a wiki do projeto | Leonardo Sagmeister de Melo |
+| 0.1      | 26/08/2016 | Criação e formatação do documento, e criação do objetivo do plano | Leonardo Sagmeister de Melo |  
+| 0.2      | 27/08/2016 | Desenvolvimento do método de gerenciamento dos recursos humanos | Leonardo Sagmeister de Melo | 
+| 1.0      | 29/08/2016 | Formatação e Postagem na Wiki | Leonardo Sagmeister de Melo |
  
 ## 1. Objetivo deste documento
 
