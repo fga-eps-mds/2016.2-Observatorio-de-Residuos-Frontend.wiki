@@ -2,7 +2,7 @@
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
-|1.0.0       | 23/08/2016 | Criação do Documento                                           | Antonio         |
+|0.1       | 23/08/2016 | Criação do Documento                                           | Antonio         |
 
 # Objetivos deste documento
 
