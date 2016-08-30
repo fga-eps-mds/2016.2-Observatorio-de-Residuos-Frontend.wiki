@@ -20,14 +20,16 @@
 | 0.1      | 18/08/2016 | Criação do Documento                                           | Vitor           |
 | 0.2      | 18/08/2016 | Objetivos do Projeto, Escopo                                   | Leonardo, Vitor |
 | 0.3      | 18/08/2016 | Resultados Esperados ou Benefícios do projeto                  | Leonardo        |
-| 0.3      | 18/08/2016 | Justificativa do Projeto, Estratégia de Comunicação, Premissas | Lucas           |
-| 0.4      | 18/08/2016 | Ferramentas,Autoridades e Responsabilidades                    | Flávio, Vitor   |
-| 0.5      | 18/08/2016 | Custos, Marcos e Entregas Principais                           | Antônio         |
-| 0.6      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
-| 0.7      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto          | Flávio          |
-| 0.8      | 20/08/2016 | Oportunidade de Negócio                                        | Flávio          |
-| 0.9      | 23/08/2016 | Custos                                                         | Antônio         |
+| 0.4      | 18/08/2016 | Justificativa do Projeto, Estratégia de Comunicação, Premissas | Lucas           |
+| 0.5      | 18/08/2016 | Ferramentas,Autoridades e Responsabilidades                    | Flávio, Vitor   |
+| 0.6      | 18/08/2016 | Custos, Marcos e Entregas Principais                           | Antônio         |
 | 1.0      | 24/08/2016 | Formatação e Postagem na Wiki                                  | Flávio          |  
+| 2.0      | 24/08/2016 | Validação Couch                                  | Flávio          |  
+| 2.1      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
+| 2.2      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto          | Flávio          |
+| 2.3      | 20/08/2016 | Oportunidade de Negócio                                        | Flávio          |
+| 2.4      | 23/08/2016 | Custos                                                         | Antônio         |
+ 
 
 ##1. Objetivos do projeto
 
