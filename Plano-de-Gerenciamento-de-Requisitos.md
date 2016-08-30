@@ -3,7 +3,7 @@
 1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#1-objetivo-deste-documento)
 2. [Gerenciamento dos requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#2-gerenciamento-dos-requisitos)
 <p>2.1. [Planejamento da gerencia de requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#21-planejamento-da-gerencia-de-requisitos)</p>
-<p>2.2. [Ferramentas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#21-planejamento-da-gerencia-de-requisitos)</p>
+<p>2.2. [Ferramentas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#22-ferramentas)</p>
 3. [Priorização de requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#3-prioriza%C3%A7%C3%A3o-de-requisitos)
 4. [Processo de Mudança de requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#4-processo-de-mudan%C3%A7a-de-requisitos)
 5. [Rastreabilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#5-rastreabilidade)
