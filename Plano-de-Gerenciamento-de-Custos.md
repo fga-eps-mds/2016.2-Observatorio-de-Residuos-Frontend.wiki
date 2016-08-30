@@ -12,6 +12,11 @@
 
 ## Histórico de Revisão
 
+A política de versionamento desse documento segue o seguinte padrão: 
+* Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto. 
+* Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki. 
+* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do couch. 
+
 | Data       | Versão | Descrição                                                                                                                                                                         | Autor            |
 |------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
 | 29/08/2016 | 0.1  | Objetivo deste documento, descrição do processo de gerência de custos, estimativa de custos, definir orçamento, controlar custos, interpretação dos custos, resultados do projeto | Antonio Carvalho |
