@@ -1,13 +1,13 @@
 ## Sumário
 
 1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#1---objetivo-deste-documento)
-2. [Descrição do Processo de Gerência de Custos]()
-3. [Estimativa de Custos]()
-<p>3.1 [Custo com Recursos Humanos]()</p>
+2. [Descrição do Processo de Gerência de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#2---descri%C3%A7%C3%A3o-do-processo-de-gerencia-de-custos)
+3. [Estimativa de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#31-custo-com-recursos-humanos)
+<p>3.1 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
 <p>3.2 [Custo com Aquisições: Serviços, Equipamentos e Materiais]()</p>
-4. [Definir Orçamento]()
-5. [Controlar Custos]()
-6. [Interpretação dos Custos]()
+4. [Definir Orçamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#4---definir-or%C3%A7amento)
+5. [Controlar Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#5---controlar-custos)
+6. [Interpretação dos Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#6---interpreta%C3%A7%C3%A3o-dos-custos)
 7. [Resultados do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#7---resultados-do-projeto)
 
 ## 1.	Objetivo deste documento
@@ -16,11 +16,10 @@ Segundo o PMBOK, o gerenciamento dos custos do projeto envolve planejar, estimar
 	
 ## 2.	Descrição do processo de gerencia de custos
 
-	O gerenciamento dos custos gira em torno do custo de todos os recursos necessários para completar as atividades do projeto. Tendo como base o PMBOK, foram definidos as seguinte atividades para garantir a gerência dos custos::
-	Planejar o gerenciamento dos custos: Atividade que tem por objetivo o estabelecimento de políticas, procedimentos e documentação para o planejamento, gestão e controle das despesas do projeto.
-	Estimar custos: Processo de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade.
-	Determinar orçamento: Processo em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
-	Controlar os custos: Processo de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos.
+O gerenciamento dos custos gira em torno do custo de todos os recursos necessários para completar as atividades do projeto. Tendo como base o PMBOK, foram definidos as seguinte atividades para garantir a gerência dos custos::
+* Estimar custos: Processo de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade.
+* Determinar orçamento: Processo em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
+* Controlar os custos: Processo de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos.
 
 ## 3.	Estimativa de Custos
 O processo de estimar os custos do projeto envolve analisar os custos de todas as atividades executadas no projeto, dentro do espaço de tempo previsto, considerando os fatores que influenciam seu custo, como recursos humanos, serviços, equipamentos e materiais.
