@@ -1,6 +1,6 @@
 ## Sumário
 
-1. [Objetivo deste documento]()
+1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#1---objetivo-deste-documento)
 2. [Descrição do Processo de Gerência de Custos]()
 3. [Estimativa de Custos]()
 <p>3.1 [Custo com Recursos Humanos]()</p>
@@ -8,7 +8,7 @@
 4. [Definir Orçamento]()
 5. [Controlar Custos]()
 6. [Interpretação dos Custos]()
-7. [Resultados do Projeto]()
+7. [Resultados do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#7---resultados-do-projeto)
 
 ## 1.	Objetivo deste documento
 
