@@ -1,7 +1,7 @@
 ![](http://icons.iconarchive.com/icons/robinweatherall/recycling/256/recycle-2-icon.png)
 
 ## **Sobre**
-* [[Visão Geral]]
+* [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
 * [[Primeiros Passos]]
 * [[Requisitos Recomendados]]
 * [[Licença de Código Livre]]
@@ -39,14 +39,14 @@
 
 ## **Desenvolvimento**
 * [[Aplicação para Dispositivos Móveis]]
-* [[Aplicação Web]]
+* [Aplicação Web] (http://observatorioderesiduos.unb.br/)
 
 ## **Ferramentas**
-* [[Ionic Framework]]
-* [[AngularJS]]
-* [[Ruby on Rails]]
-* [[Google Maps API]]
+* [Ionic Framework] (http://ionicframework.com/)
+* [AngularJS] (https://angularjs.org/)
+* [Ruby on Rails] (http://rubyonrails.org/)
+* [Google Maps API] (https://developers.google.com/maps/?hl=pt-br)
 
 ## **MDS-GPP/2-2016**
-* [[Métodos de Desenvolvimento de Software]]
-* [[Gestão de Portfólio e Projeto]]
+* [Métodos de Desenvolvimento de Software] (https://github.com/fga-gpp-mds/00-Disciplina/wiki/M%C3%A9todos-de-Desenvolvimento-de-Software)
+* [Gestão de Portfólio e Projeto] (https://github.com/fga-gpp-mds/00-Disciplina/wiki/Gest%C3%A3o-de-Portf%C3%B3lios-e-Projetos-de-Software)
