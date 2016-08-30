@@ -20,7 +20,7 @@ A política de versionamento desse documento segue o seguinte padrão:
 | Data       | Versão | Descrição                                                                                                                                                                         | Autor            |
 |------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
 | 29/08/2016 | 0.1  | Objetivo deste documento, descrição do processo de gerência de custos, estimativa de custos, definir orçamento, controlar custos, interpretação dos custos, resultados do projeto | Antonio Carvalho |
-| 29/08/2016 | 1.0  | Formatar e Postar na Wiki | Antonio Carvalho |
+| 29/08/2016 | 1.0  | Formatação e Postagem na Wiki | Antonio Carvalho |
 
 ## 1.	Objetivo deste documento
 
