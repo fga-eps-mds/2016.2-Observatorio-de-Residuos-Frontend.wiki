@@ -22,7 +22,10 @@ Segundo o PMBOK, o gerenciamento dos custos do projeto envolve planejar, estimar
 	
 ## 2.	Descrição do processo de gerencia de custos
 
-O gerenciamento dos custos gira em torno do custo de todos os recursos necessários para completar as atividades do projeto. Tendo como base o PMBOK, foram definidos as seguinte atividades para garantir a gerência dos custos::
+O gerenciamento dos custos gira em torno do custo de todos os recursos necessários para completar as atividades do projeto. Tendo como base o PMBOK, foram definidos as seguinte atividades para garantir a gerência dos custos:
+
+![](http://i.imgur.com/mHcSyPY.png)
+
 * Estimar custos: Processo de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade.
 * Determinar orçamento: Processo em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
 * Controlar os custos: Processo de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos.
