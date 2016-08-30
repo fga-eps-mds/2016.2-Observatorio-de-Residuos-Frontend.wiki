@@ -1,18 +1,18 @@
 ## Sumário
 
-1. [Objetivo deste Documento]()
-2. [Processos de recursos humanos]()
-<p> 2.1. [Desenvolver plano de recursos humanos]()</p>
-<p> 2.2. [Mobilizar a equipe do projeto]()</p>
-<p> 2.3. [Desenvolver a equipe do projeto]()</p>
-<p> 2.4. [Gerenciar a equipe do projeto]()</p>
-3. [Matriz de responsabilidades]()
+1. [Objetivo deste Documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#1-objetivo-deste-documento)
+2. [Processos de recursos humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#2-processos-de-recursos-humanos)
+<p> 2.1. [Desenvolver plano de recursos humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#21-desenvolver-plano-de-recursos-humanos)</p>
+<p> 2.2. [Mobilizar a equipe do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#22-mobilizar-a-equipe-do-projeto)</p>
+<p> 2.3. [Desenvolver a equipe do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#23-desenvolver-a-equipe-do-projeto)</p>
+<p> 2.4. [Gerenciar a equipe do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#24-gerenciar-a-equipe-do-projeto)</p>
+3. [Matriz de responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#3-matriz-de-responsabilidades)
 
 ## Histórico de versão
 
 | **Versão** | **Data**   | **Descrição da mudança** | **Responsável** |
 | -----      | -----      | -----                    | -----           |
-| 0.1      | 26/08/2016 | Criação e formatação do documento, e criação do objetivo do plano | Leonardo Sagmeister de Melo |  
+| 0.1      | 26/08/2016 | Criação e formatação do documento, e criação do objetivo do plano | Leonardo Sagmeister de Melo|  
 | 0.2      | 27/08/2016 | Desenvolvimento do método de gerenciamento dos recursos humanos | Leonardo Sagmeister de Melo | 
 | 1.0      | 29/08/2016 | Formatação e Postagem na Wiki | Leonardo Sagmeister de Melo |
  
