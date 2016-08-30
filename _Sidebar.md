@@ -19,6 +19,7 @@
 * [Cronograma] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Cronograma)
 * [[Plano de gerenciamento do Escopo]]
 * [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos)
+   * [[Matriz de rastreabilidade]] 
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto)
 * [[Plano de Gerenciamento de Cronograma]]
 * [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos)
