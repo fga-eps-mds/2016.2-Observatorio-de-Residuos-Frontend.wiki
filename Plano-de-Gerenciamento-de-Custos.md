@@ -48,11 +48,62 @@ Para obtenção do valor total dos couchs (2 pessoas) considerou-se que cada tra
 
 Abaixo pode se visualizar uma tabela com os dados referidos:
 
+| Custo Recurso Humano | MDS/GPP        | Couch              |
+|----------------------|----------------|--------------------|
+| Custo Aluno Anual    | R$   11.020,00 | R$       11.020,00 |
+| Tempo de curso       | 5              | 5                  |
+| Créditos do curso    | 240            | 240                |
+| Horas/crédito        | 15             | 15                 |
+| Horas/ semana        | 10             | 2                  |
+| Semanas de trabalho  | 15             | 15                 |
+| Total por membro     | R$ 2295,84     | r$ 459,17          |
+
 ### 3.2 Custo de aquisições: serviços, equipamentos e materiais
-Cada integrante da equipe possui seu próprio notebook para uso exclusivo do mesmo. Como cada membro já possui um notebook de sua escolha e personalizado, realizou-se uma pesquisa de mercado em busca de um notebook com configurações medianas, para ser considerado como base para o cálculo do projeto, o modelo escolhido um Dell Inspiron 14 5000 no valor de R$ 1.749,00. Os custos relacionado a serviços foi considerado a Internet Fixa da operadora Vivo com velocidade de 25 mb/s no valor de R$ 115,00. E por último, o custo com materiais, que incluem materiais como post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva (materiais esses utilizados na fase ágil do projeto) no valor de R$ 86,26. Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrangendo o tempo total do projeto.
+Cada integrante da equipe possui seu próprio notebook para uso exclusivo do mesmo. Como cada membro já possui um notebook de sua escolha e personalizado, realizou-se uma pesquisa de mercado em busca de um notebook com configurações medianas, para ser considerado como base para o cálculo do projeto, o modelo escolhido um Dell Inspiron 14 5000 no valor de R$ 1.749,00. 
+
+Os custos relacionado a serviços foi considerado a Internet Fixa da operadora Vivo com velocidade de 25 mb/s no valor de R$ 115,00. E por último, o custo com materiais, que incluem materiais como post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva (materiais esses utilizados na fase ágil do projeto) no valor de R$ 86,26. 
+
+Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrangendo o tempo total do projeto.
+
+| Descrição               | Unidade de Medida | Quantidade | Custo Unitário (R$) | Subtotal     |
+|-------------------------|-------------------|------------|---------------------|--------------|
+| *Equipamentos*            |                   |            |                     |              |
+| Computadores/Notebook   | Unidade           | 10         | R$ 1.749,00         | R$ 17.490,00 |
+| *Serviços*                |                   |            |                     |              |
+| Internet 25 Mbps (Vivo) | Mês               | 5          | R$115,00            | R$ 575,00    |
+| *Material*                |                   |            |                     |              |
+| Post-it                 | Bloco             | 2          | R$10,99             | R$ 21,98     |
+| Canetinha               | Conjunto          | 2          | R$9,90              | R$ 19,80     |
+| Canetas                 | Unidade           | 10         | R$1,00              | R$ 10,00     |
+| Pincel Atômico          | Unidade           | 6          | R$3,90              | R$ 23,40     |
+| Cartolina               | Unidade           | 10         | R$0,75              | R$ 7,50      |
+| Fita Adesiva            | Unidade           | 1          | R$3,60              | R$ 3,60      |
+| *Recurso Humano*          |                   |            |                     |              |
+| Menbros da Equipe       | Pessoas           | 10         | R$2.295,83          | R$ 22.958,33 |
+| Menbros da Equipe       | Pessoas           | 2          | R$459,17            | R$ 918,33    |
 
 ## 4.	Definir orçamento
 O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo de Aquisições, portanto, temos:
+
+| Descrição                 | Custo    |
+|---------------------------|----------|
+| *Equipamentos*              |          |
+| Computadores/Notebook     | 17490    |
+| *Serviços*                  |          |
+| Internet 25 Mbps (Vivo)   | 575      |
+| *Material*                  |          |
+| Post-it                   | 21,98    |
+| Canetinha                 | 19,8     |
+| Canetas                   | 10       |
+| Pincel Atômico            | 23,4     |
+| Cartolina                 | 7,5      |
+| Fita Adesiva              | 3,6      |
+| *Recurso Humano*            |          |
+| Menbros da Equipe MDS/GPP | 22958,33 |
+| Menbros da Equipe Couch   | 918,3333 |
+| *Total*                     | 42027,95 |
+| *Reserva (10%)*             | 4202,795 |
+| **Total Final**               | 46230,74 |
 
 ## 5.	Controlar custos
 O Controle de custos do projeto deve ser realizado ao decorrer do projeto. Dessa forma possíveis problemas encontrados durante a execução do projeto podem ser analisados e minimizados em fases posteriores, evitando assim problemas mais graves ao fim do projeto. 
@@ -61,5 +112,15 @@ O Controle de custos do projeto deve ser realizado ao decorrer do projeto. Dessa
 Para obter um controle de custo eficiente, o grupo deve coletar as horas de trabalho de cada integrante, separando por atividade e atribuindo esse valor a elas. Com este valor em horas calcula-se a duração real de uma atividade e compara-se ao planejado.
 
 A tabela a seguir apresenta os índices de custo que este projeto utiliza.
+
+| Indicador | Descrição                           | Fómula                                                   | Parâmetros                                                                                                           |
+|-----------|-------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| BCWP      | Custo Orçado do Trabalho Executado. | Percentagem do Projeto Realizado x Custo Total Planejado | Não há                                                                                                               |
+| ACWP      | Custo Real do Trabalho Realizado.   | Horas Reais Gastas x Valor de Trabalho por hora          | Não há                                                                                                               |
+| BCWS      | Valor Planejado                     | Horas Planejadas x Valor de Trabalho por hora            | Não há                                                                                                               |
+| CV        | Variação do Custo do Projeto        | BCWP - ACWP                                              | CV > 0; Valor agregado abaixo do planejado / CV< 0; Valor agragado inferior ao que se gastou.                        |
+| SV        | Variação do Cronograma              | BCWP - BCWS                                              | SV > 0; Projeto Adiantado / SV < 0; Projeto Atrasado                                                                 |
+| SPI       | Indice de Desempenho de Prazos      | BCWP / BCWS                                              | SPI > 1; Adiantado / SPI = 1; Custo conforme planejado / SPI < 1; Atrasado                                           |
+| CPI       | Indice de Desempenho dos Custos     | BCWP / ACWP                                              | CPI > 1; Mais baixo que o planejado / CPI = 1; Custo conforme o planejado / CPI < 1; Custo mais alto que o planejado |
 
 ## 7.	Resultados do projeto
