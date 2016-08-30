@@ -12,10 +12,11 @@
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
-| 1.0.0      | 25/08/2016 | Criação do Documento                                           | Flávio          |
-| 1.0.1      | 26/08/2016 | Objetivos, Gerenciamento de requisitos                         | Flávio          |
-| 1.0.2      | 26/08/2016 | Gerenciamento de requisitos, Priorização de requisitos         | Flávio          |
-| 1.1.0      | 27/08/2016 | Gerenciamento de requisitos, Processo de Mudança de requisitos, Rastreabilidade | Flávio         |
+| 0.1      | 25/08/2016 | Criação do Documento                                           | Flávio          |
+| 0.2      | 26/08/2016 | Objetivos, Gerenciamento de requisitos                         | Flávio          |
+| 0.3      | 26/08/2016 | Gerenciamento de requisitos, Priorização de requisitos         | Flávio          |
+| 0.4      | 27/08/2016 | Gerenciamento de requisitos, Processo de Mudança de requisitos, Rastreabilidade | Flávio        |
+| 1.0      | 27/08/2016 | Formatação e Postagem na Wiki | Flávio |
 
 ##1. Objetivo deste documento
 
