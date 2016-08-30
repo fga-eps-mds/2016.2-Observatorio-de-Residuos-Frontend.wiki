@@ -15,7 +15,10 @@
 
 ## Histórico de versão
 
-A política de versionamento dos documentos segue o seguinte padrão: as versões 0.X representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta. A versão 1.0 representa a versão estável do documento e, consequentemente, sua postagem na wiki. As versões subsequentes, 1.X, representam mudanças no documento após a validação do couch. 
+A política de versionamento desse documento segue o seguinte padrão: 
+* Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto. 
+* Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki. 
+* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do couch. 
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
