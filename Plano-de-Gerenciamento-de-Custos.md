@@ -4,4 +4,57 @@
 2. [Descrição do Processo de Gerência de Custos]()
 3. [Estimativa de Custos]()
 <p>3.1 [Custo com Recursos Humanos]()</p>
-<p>3.2 [Custo com Aquisições]()</p>
+<p>3.2 [Custo com Aquisições: Serviços, Equipamentos e Materiais]()</p>
+4. [Definir Orçamento]()
+5. [Controlar Custos]()
+6. [Interpretação dos Custos]()
+7. [Resultados do Projeto]()
+
+## 1.	Objetivo deste documento
+
+Segundo o PMBOK, o gerenciamento dos custos do projeto envolve planejar, estimar, orçar, gerenciar e controlar os custos, com o objetivo de garantir a realização do projeto dentro do orçamento. Portanto, esse plano almeja possibilitar a visualização de quais procedimentos a equipe de projeto utiliza para lidar com os custos, trazendo as estratégias utilizadas, o que deve ser levado em consideração e, ainda, os resultados obtidos com as mesmas. Ido do processo de planejamento e definição dos custos até o seu gerenciamento.
+	
+## 2.	Descrição do processo de gerencia de custos
+
+	O gerenciamento dos custos gira em torno do custo de todos os recursos necessários para completar as atividades do projeto. Tendo como base o PMBOK, foram definidos as seguinte atividades para garantir a gerência dos custos::
+	Planejar o gerenciamento dos custos: Atividade que tem por objetivo o estabelecimento de políticas, procedimentos e documentação para o planejamento, gestão e controle das despesas do projeto.
+	Estimar custos: Processo de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade.
+	Determinar orçamento: Processo em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
+	Controlar os custos: Processo de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos.
+
+## 3.	Estimativa de Custos
+O processo de estimar os custos do projeto envolve analisar os custos de todas as atividades executadas no projeto, dentro do espaço de tempo previsto, considerando os fatores que influenciam seu custo, como recursos humanos, serviços, equipamentos e materiais.
+
+### 3.1 Custo com recursos humanos
+Como o projeto é executado dentro do meio acadêmico, a base para o cálculo da integrante/hora foi baseada no [Relatório de Gestão 2015 da UnB] (http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf), o qual detalha o custo anual por aluno de R$ 11.020,00. Para realização do cálculo ainda foi considerado que o tempo de curso são 5 anos, com um total de 240 créditos e que cada crédito equivale a 15 horas.
+
+	Custo médio do integrante/hora: (custo anual x tempo de curso) ÷ (créditos do curso x horas/crédito) = 
+	(R$ 11.020,00 x 5 anos) ÷ (240 créditos x 15 horas/crédito) = R$ 15,30 /h
+
+Para obtenção do valor total por integrante de MDS e GPP (10 pessoas) considerou-se que cada trabalhe em média 10 horas/semana e que o projeto tem uma duração de 15 semanas.
+
+	Custo médio por integrante = custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
+	R$ 15,30 * 10 horas/semana * 15 semanas = R$ 2295,84.
+
+Para obtenção do valor total dos couchs (2 pessoas) considerou-se que cada trabalhe em média 2 horas/semana e que o projeto tem uma duração de 15 semanas.
+
+	Custo médio por couch = custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
+	R$ 15,30 * 2 horas/semana * 15 semanas = R$ 459,17.
+
+Abaixo pode se visualizar uma tabela com os dados referidos:
+
+### 3.2 Custo de aquisições: serviços, equipamentos e materiais
+Cada integrante da equipe possui seu próprio notebook para uso exclusivo do mesmo. Como cada membro já possui um notebook de sua escolha e personalizado, realizou-se uma pesquisa de mercado em busca de um notebook com configurações medianas, para ser considerado como base para o cálculo do projeto, o modelo escolhido um Dell Inspiron 14 5000 no valor de R$ 1.749,00. Os custos relacionado a serviços foi considerado a Internet Fixa da operadora Vivo com velocidade de 25 mb/s no valor de R$ 115,00. E por último, o custo com materiais, que incluem materiais como post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva (materiais esses utilizados na fase ágil do projeto) no valor de R$ 86,26. Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrangendo o tempo total do projeto.
+
+## 4.	Definir orçamento
+O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo de Aquisições, portanto, temos:
+
+## 5.	Controlar custos
+O Controle de custos do projeto deve ser realizado ao decorrer do projeto. Dessa forma possíveis problemas encontrados durante a execução do projeto podem ser analisados e minimizados em fases posteriores, evitando assim problemas mais graves ao fim do projeto. 
+
+## 6.	Interpretação dos custos
+Para obter um controle de custo eficiente, o grupo deve coletar as horas de trabalho de cada integrante, separando por atividade e atribuindo esse valor a elas. Com este valor em horas calcula-se a duração real de uma atividade e compara-se ao planejado.
+
+A tabela a seguir apresenta os índices de custo que este projeto utiliza.
+
+## 7.	Resultados do projeto
