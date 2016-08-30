@@ -13,8 +13,9 @@
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
-| 1.0.0      | 24/08/2016 | Criação do Documento, Objetivo deste documento, Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições e Aquisições do Projeto| Antonio Carvalho |
-| 1.0.1      | 24/08/2016 | Processo de Aquisição   | Vitor Nere|
+| 0.1      | 24/08/2016 | Criação do Documento, Objetivo deste documento, Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições e Aquisições do Projeto| Antonio Carvalho |
+| 0.2      | 24/08/2016 | Processo de Aquisição   | Vitor Nere|
+| 1.0      | 29/08/2016 | Formatação e Postagem na Wiki | Antonio Carvalho |
 
 ## 1. Objetivo deste documento
 
