@@ -2,7 +2,7 @@
 
 1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#1---objetivo-deste-documento)
 2. [Descrição do Processo de Gerência de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#2---descri%C3%A7%C3%A3o-do-processo-de-gerencia-de-custos)
-3. [Estimativa de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#31-custo-com-recursos-humanos)
+3. [Estimativa de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#3---estimativa-de-custos)
 <p>3.1 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
 <p>3.2 [Custo com Aquisições: Serviços, Equipamentos e Materiais]()</p>
 4. [Definir Orçamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#4---definir-or%C3%A7amento)
