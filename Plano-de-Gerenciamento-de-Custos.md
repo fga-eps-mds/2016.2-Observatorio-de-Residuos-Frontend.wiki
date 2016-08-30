@@ -33,17 +33,20 @@ O processo de estimar os custos do projeto envolve analisar os custos de todas a
 ### 3.1 Custo com recursos humanos
 Como o projeto é executado dentro do meio acadêmico, a base para o cálculo da integrante/hora foi baseada no [Relatório de Gestão 2015 da UnB] (http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf), o qual detalha o custo anual por aluno de R$ 11.020,00. Para realização do cálculo ainda foi considerado que o tempo de curso são 5 anos, com um total de 240 créditos e que cada crédito equivale a 15 horas.
 
-	Custo médio do integrante/hora: (custo anual x tempo de curso) ÷ (créditos do curso x horas/crédito) = 
+	Custo médio do integrante/hora = 
+	(custo anual x tempo de curso) ÷ (créditos do curso x horas/crédito) = 
 	(R$ 11.020,00 x 5 anos) ÷ (240 créditos x 15 horas/crédito) = R$ 15,30 /h
 
 Para obtenção do valor total por integrante de MDS e GPP (10 pessoas) considerou-se que cada trabalhe em média 10 horas/semana e que o projeto tem uma duração de 15 semanas.
 
-	Custo médio por integrante = custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
+	Custo médio por integrante = 
+	custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
 	R$ 15,30 * 10 horas/semana * 15 semanas = R$ 2295,84.
 
 Para obtenção do valor total dos couchs (2 pessoas) considerou-se que cada trabalhe em média 2 horas/semana e que o projeto tem uma duração de 15 semanas.
 
-	Custo médio por couch = custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
+	Custo médio por couch = 
+	custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
 	R$ 15,30 * 2 horas/semana * 15 semanas = R$ 459,17.
 
 Abaixo pode se visualizar uma tabela com os dados referidos:
@@ -56,7 +59,7 @@ Abaixo pode se visualizar uma tabela com os dados referidos:
 | Horas/crédito        | 15             | 15                 |
 | Horas/ semana        | 10             | 2                  |
 | Semanas de trabalho  | 15             | 15                 |
-| Total por membro     | R$ 2295,84     | r$ 459,17          |
+| Total por membro     | R$ 2295,84     | R$ 459,17          |
 
 ### 3.2 Custo de aquisições: serviços, equipamentos e materiais
 Cada integrante da equipe possui seu próprio notebook para uso exclusivo do mesmo. Como cada membro já possui um notebook de sua escolha e personalizado, realizou-se uma pesquisa de mercado em busca de um notebook com configurações medianas, para ser considerado como base para o cálculo do projeto, o modelo escolhido um Dell Inspiron 14 5000 no valor de R$ 1.749,00. 
