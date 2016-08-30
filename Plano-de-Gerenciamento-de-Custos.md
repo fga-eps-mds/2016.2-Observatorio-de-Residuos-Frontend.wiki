@@ -10,6 +10,12 @@
 6. [Interpretação dos Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#6---interpreta%C3%A7%C3%A3o-dos-custos)
 7. [Resultados do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#7---resultados-do-projeto)
 
+## Histórico de Revisão
+
+| Data       | Versão | Descrição                                                                                                                                                                         | Autor            |
+|------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| 29/08/2016 | 1.0.1  | Objetivo deste documento, descrição do processo de gerência de custos, estimativa de custos, definir orçamento, controlar custos, interpretação dos custos, resultados do projeto | Antonio Carvalho |
+
 ## 1.	Objetivo deste documento
 
 Segundo o PMBOK, o gerenciamento dos custos do projeto envolve planejar, estimar, orçar, gerenciar e controlar os custos, com o objetivo de garantir a realização do projeto dentro do orçamento. Portanto, esse plano almeja possibilitar a visualização de quais procedimentos a equipe de projeto utiliza para lidar com os custos, trazendo as estratégias utilizadas, o que deve ser levado em consideração e, ainda, os resultados obtidos com as mesmas. Ido do processo de planejamento e definição dos custos até o seu gerenciamento.
