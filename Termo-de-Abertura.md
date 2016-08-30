@@ -24,11 +24,9 @@
 | 0.5      | 18/08/2016 | Ferramentas,Autoridades e Responsabilidades                    | Flávio, Vitor   |
 | 0.6      | 18/08/2016 | Custos, Marcos e Entregas Principais                           | Antônio         |
 | 1.0      | 24/08/2016 | Formatação e Postagem na Wiki                                  | Flávio          |  
-| 2.0      | 24/08/2016 | Validação Couch                                  | Flávio          |  
-| 2.1      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
-| 2.2      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto          | Flávio          |
-| 2.3      | 20/08/2016 | Oportunidade de Negócio                                        | Flávio          |
-| 2.4      | 23/08/2016 | Custos                                                         | Antônio         |
+| 1.1      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
+| 1.2      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto, Oportunidade de Negócio| Flávio |
+| 1.3      | 23/08/2016 | Custos                                                         | Antônio         |
  
 
 ##1. Objetivos do projeto
