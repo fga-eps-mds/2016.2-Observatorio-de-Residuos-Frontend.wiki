@@ -88,22 +88,22 @@ O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo
 | Descrição                 | Custo    |
 |---------------------------|----------|
 | *Equipamentos*              |          |
-| Computadores/Notebook     | 17490    |
+| Computadores/Notebook     | R$ 1.749,00    |
 | *Serviços*                  |          |
-| Internet 25 Mbps (Vivo)   | 575      |
+| Internet 25 Mbps (Vivo)   | R$ 575,00      |
 | *Material*                  |          |
-| Post-it                   | 21,98    |
-| Canetinha                 | 19,8     |
-| Canetas                   | 10       |
-| Pincel Atômico            | 23,4     |
-| Cartolina                 | 7,5      |
-| Fita Adesiva              | 3,6      |
+| Post-it                   | R$ 21,98    |
+| Canetinha                 | R$ 19,8     |
+| Canetas                   | R$ 10,00       |
+| Pincel Atômico            | R$ 23,40     |
+| Cartolina                 | R$ 7,50      |
+| Fita Adesiva              | R$ 3,60      |
 | *Recurso Humano*            |          |
-| Menbros da Equipe MDS/GPP | 22958,33 |
-| Menbros da Equipe Couch   | 918,3333 |
-| *Total*                     | 42027,95 |
-| *Reserva (10%)*             | 4202,795 |
-| **Total Final**               | 46230,74 |
+| Menbros da Equipe MDS/GPP | R$ 22958,33 |
+| Menbros da Equipe Couch   | R$ 918,33 |
+| *Total*                     | R$ 42027,95 |
+| *Reserva (10%)*             | R$ 4202,795 |
+| **Total Final**               | R$ 46230,74 |
 
 ## 5.	Controlar custos
 O Controle de custos do projeto deve ser realizado ao decorrer do projeto. Dessa forma possíveis problemas encontrados durante a execução do projeto podem ser analisados e minimizados em fases posteriores, evitando assim problemas mais graves ao fim do projeto. 
@@ -124,3 +124,5 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 | CPI       | Indice de Desempenho dos Custos     | BCWP / ACWP                                              | CPI > 1; Mais baixo que o planejado / CPI = 1; Custo conforme o planejado / CPI < 1; Custo mais alto que o planejado |
 
 ## 7.	Resultados do projeto
+
+**EM BREVE**
