@@ -44,7 +44,7 @@ Com base nas informações necessárias, decide-se o meio de comunicação a ser
 
 Elabora-se um documento contendo tópicos diretamente relacionados às necessidades de informação identificadas. Estes tópicos guiam a reunião. Além disso, são indicados horários previstos para início e fim da reunião.
 
-****Artefato Gerado:**** pauta de reunião.
+***Artefato Gerado:*** pauta de reunião.
 
 ###Gerenciamento de Comunicação
 
@@ -62,17 +62,17 @@ As partes interessadas reúnem-se em local e hora previamente estabelecidos. Oco
 
 Após a reunião, é elaborado um documento com tópicos representando, brevemente, as decisões tomadas e assuntos abordados. Também indica-se o horário real de início e fim da reunião.
 
-****Artefato Gerado:**** ata de reunião.	
+***Artefato Gerado:*** ata de reunião.	
 
 ##Ferramentas de Comunicação
 
-****Google Docs:***** Ferramenta para a criação e edição de documentos de texto, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.
+***Google Docs:*** Ferramenta para a criação e edição de documentos de texto, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.
 
-****Google Sheets:**** Ferramenta para a criação e edição de planilhas, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.
+***Google Sheets:*** Ferramenta para a criação e edição de planilhas, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.
 
-****Google Drive:**** Ferramenta de armazenamento em nuvem, utilizada para divulgar informações pertinentes aos gerentes, ao time de desenvolvimento ou à ambas as partes.
+***Google Drive:*** Ferramenta de armazenamento em nuvem, utilizada para divulgar informações pertinentes aos gerentes, ao time de desenvolvimento ou à ambas as partes.
 
-****Google Hangouts:**** Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente. 
+***Google Hangouts:*** Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente. 
 
 ****WhatsApp:**** Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.
 
