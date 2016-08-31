@@ -2,9 +2,9 @@
 
 A política de versionamento desse documento segue o seguinte padrão:
 
-Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto.
-Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki.
-Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do couch e/ou GPP.
+* Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto.
+* Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki.
+* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do couch e/ou GPP.
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
@@ -18,8 +18,6 @@ Versões 1.X - As versões subsequentes representam mudanças no documento após
 | 1.1      | 22/08/2016 | [Precedência e Prioridade](#8-preced%C3%AAncia-e-prioridade)   | Luiz            |
 | 1.2      | 22/08/2016 | [Requisitos de Documentação](#10-requisitos-de-documenta%C3%A7%C3%A3o) | Jeferson        |
 | 1.3      | 22/08/2016 | Revisão do documento de visão                                  | Cauê, Gustavo, Jeferson, Luiz e Pablo |
-| 1.4      | 24/08/2016 | Atualização do documento de visão na wiki                      | Cauê            |
-
 
 ##**Sumário**
 [1. Introdução](#1-introdu%C3%A7%C3%A3o)          
