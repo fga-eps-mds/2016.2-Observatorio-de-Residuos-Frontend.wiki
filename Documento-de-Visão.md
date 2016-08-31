@@ -1,17 +1,24 @@
 ##**Histórico de Versões**
+
+A política de versionamento desse documento segue o seguinte padrão:
+
+Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto.
+Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki.
+Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do couch e/ou GPP.
+
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
-| 1.0.0      | 16/08/2016 | Criação do Documento                                           | Cauê            |
-| 1.0.1      | 17/08/2016 | [Introdução](#1-introdu%C3%A7%C3%A3o) e [Requisitos do Produto](#9-requisitos-do-produto) | Luiz            |
-| 1.0.2      | 17/08/2016 | [Posicionamento](#2-posicionamento), [Restrições](#6-restri%C3%A7%C3%B5es) e [Faixas de Qualidade](#7-faixas-de-qualidade) | Cauê            |
-| 1.0.3      | 17/08/2016 | [Descrições das Partes Interessadas e dos Usuários](#3-descri%C3%A7%C3%B5es-das-partes-interessadas-e-dos-usu%C3%A1rios) | Pablo           |
-| 1.0.4      | 17/08/2016 | [Visão Geral do Produto](#4-vis%C3%A3o-geral-do-produto)       | Gustavo         |
-| 1.0.5      | 17/08/2016 | [Recursos do Produto](#5-recursos-do-produto)                  | Jeferson        |
-| 1.1.0      | 21/08/2016 | Adaptação para a wiki do projeto e sumário interativo          | Luiz            |
-| 1.2.0      | 22/08/2016 | [Precedência e Prioridade](#8-preced%C3%AAncia-e-prioridade)   | Luiz            |
-| 1.2.1      | 22/08/2016 | [Requisitos de Documentação](#10-requisitos-de-documenta%C3%A7%C3%A3o) | Jeferson        |
-| 1.2.2      | 22/08/2016 | Revisão do documento de visão                                  | Cauê, Gustavo, Jeferson, Luiz e Pablo |
-| 1.3.0      | 24/08/2016 | Atualização do documento de visão na wiki                      | Cauê            |
+| 0.1      | 16/08/2016 | Criação do Documento                                           | Cauê            |
+| 0.2     | 17/08/2016 | [Introdução](#1-introdu%C3%A7%C3%A3o) e [Requisitos do Produto](#9-requisitos-do-produto) | Luiz            |
+| 0.3      | 17/08/2016 | [Posicionamento](#2-posicionamento), [Restrições](#6-restri%C3%A7%C3%B5es) e [Faixas de Qualidade](#7-faixas-de-qualidade) | Cauê            |
+| 0.4      | 17/08/2016 | [Descrições das Partes Interessadas e dos Usuários](#3-descri%C3%A7%C3%B5es-das-partes-interessadas-e-dos-usu%C3%A1rios) | Pablo           |
+| 0.5      | 17/08/2016 | [Visão Geral do Produto](#4-vis%C3%A3o-geral-do-produto)       | Gustavo         |
+| 0.6      | 17/08/2016 | [Recursos do Produto](#5-recursos-do-produto)                  | Jeferson        |
+| 1.0      | 21/08/2016 | Adaptação para a wiki do projeto e sumário interativo          | Luiz            |
+| 1.1      | 22/08/2016 | [Precedência e Prioridade](#8-preced%C3%AAncia-e-prioridade)   | Luiz            |
+| 1.2      | 22/08/2016 | [Requisitos de Documentação](#10-requisitos-de-documenta%C3%A7%C3%A3o) | Jeferson        |
+| 1.3      | 22/08/2016 | Revisão do documento de visão                                  | Cauê, Gustavo, Jeferson, Luiz e Pablo |
+| 1.4      | 24/08/2016 | Atualização do documento de visão na wiki                      | Cauê            |
 
 
 ##**Sumário**
