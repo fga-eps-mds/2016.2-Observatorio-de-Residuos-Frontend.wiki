@@ -27,6 +27,7 @@ O Plano de Gerenciamento de Comunicações detalha a maneira pela qual as comuni
 
 ## Descrição dos Processos e Procedimentos de Gerenciamento de Comunicações
 
+![](http://imgur.com/C8XVrny)
 
 ###Plano de Comunicação
 
@@ -74,7 +75,7 @@ Após a reunião, é elaborado um documento com tópicos representando, brevemen
 
 ***Google Hangouts:*** Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente. 
 
-****WhatsApp:**** Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.
+***WhatsApp:*** Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.
 
 ##Política de Reuniões
 
