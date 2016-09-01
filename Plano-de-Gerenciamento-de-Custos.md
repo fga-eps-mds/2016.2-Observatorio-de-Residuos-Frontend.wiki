@@ -15,7 +15,7 @@
 A política de versionamento desse documento segue o seguinte padrão: 
 * Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto. 
 * Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki. 
-* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do couch. 
+* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do coach. 
 
 | Data       | Versão | Descrição                                                                                                                                                                         | Autor            |
 |------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -52,15 +52,15 @@ Para obtenção do valor total por integrante de MDS e GPP (10 pessoas) consider
 	custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
 	R$ 15,30 * 10 horas/semana * 15 semanas = R$ 2295,84.
 
-Para obtenção do valor total dos couchs (2 pessoas) considerou-se que cada trabalhe em média 2 horas/semana e que o projeto tem uma duração de 15 semanas.
+Para obtenção do valor total dos coachs (2 pessoas) considerou-se que cada trabalhe em média 2 horas/semana e que o projeto tem uma duração de 15 semanas.
 
-	Custo médio por couch = 
+	Custo médio por coach = 
 	custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
 	R$ 15,30 * 2 horas/semana * 15 semanas = R$ 459,17.
 
 Abaixo pode se visualizar uma tabela com os dados referidos:
 
-| Custo Recurso Humano | MDS/GPP        | Couch              |
+| Custo Recurso Humano | MDS/GPP        | Coach              |
 |----------------------|----------------|--------------------|
 | Custo Aluno Anual    | R$   11.020,00 | R$       11.020,00 |
 | Tempo de curso       | 5              | 5                  |
@@ -91,8 +91,8 @@ Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrang
 | Cartolina               | Unidade           | 10         | R$0,75              | R$ 7,50      |
 | Fita Adesiva            | Unidade           | 1          | R$3,60              | R$ 3,60      |
 | *Recurso Humano*          |                   |            |                     |              |
-| Menbros da Equipe       | Pessoas           | 10         | R$2.295,83          | R$ 22.958,33 |
-| Menbros da Equipe       | Pessoas           | 2          | R$459,17            | R$ 918,33    |
+| Membros da Equipe       | Pessoas           | 10         | R$2.295,83          | R$ 22.958,33 |
+| Membros da Equipe       | Pessoas           | 2          | R$459,17            | R$ 918,33    |
 
 ## 4.	Definir orçamento
 O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo de Aquisições, portanto, temos:
@@ -112,7 +112,7 @@ O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo
 | Fita Adesiva              | R$ 3,60      |
 | *Recurso Humano*            |          |
 | Menbros da Equipe MDS/GPP | R$ 22958,33 |
-| Menbros da Equipe Couch   | R$ 918,33 |
+| Menbros da Equipe Coach   | R$ 918,33 |
 | *Total*                     | R$ 42027,95 |
 | *Reserva (10%)*             | R$ 4202,795 |
 | **Total Final**               | R$ 46230,74 |
