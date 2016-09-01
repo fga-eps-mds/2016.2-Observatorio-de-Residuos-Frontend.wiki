@@ -18,7 +18,7 @@ A política de versionamento desse documento segue o seguinte padrão:
 
 | Data       | Versão | Descrição                                                                                        | Autor            |
 |------------|--------|--------------------------------------------------------------------------------------------------|------------------|
-| 25/08/2016 | 0.1    | Criação do Objetivo do documento, Gerência de Reunições, Processo de Planejamento de Comunicaçõe | Lucas Amoêdo     |
+| 25/08/2016 | 0.1    | Criação do Objetivo do documento, Gerência de Reuniões, Processo de Planejamento de Comunicações | Lucas Amoêdo     |
 | 31/08/2016 | 1.0    | Validação e Postagem na Wiki                                                                     | Antonio Carvalho |
 
 ## Objetivo deste documento
