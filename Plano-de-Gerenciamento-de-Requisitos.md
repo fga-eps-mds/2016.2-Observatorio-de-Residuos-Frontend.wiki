@@ -52,7 +52,7 @@ O gerenciamento de mudanças será realizado durante a execução de todo o proj
 
 ##5. Rastreabilidade
 
-A rastreabilidade foi determinada de forma a estabelecer o vínculo de dependência entre os casos de uso do projeto com as necessidades do cliente, com o intuito de servir de informação auxiliar para a análise de impacto das mudanças. A rastreabilidade foi estipulada para servir de meio de identificação do impacto das mudanças no escopo, seguindo uma rastreabilidade vertical onde teria a visão do vinculo do problema, necessidades dos usuários e dos casos de uso do projeto.
+A rastreabilidade foi determinada de forma a estabelecer o vínculo de dependência dos casos de uso do projeto até as necessidades do cliente, com o intuito de servir de informação auxiliar para a análise de impacto das mudanças. A Matriz de Rastreabilidade foi estipulada para servir de meio de identificação do impacto das mudanças no escopo, seguindo uma rastreabilidade vertical onde teria a visão do vinculo do problema, necessidades dos usuários e dos casos de uso do projeto.
 
 
 
