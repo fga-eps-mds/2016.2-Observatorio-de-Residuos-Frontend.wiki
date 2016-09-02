@@ -2,12 +2,17 @@
 
 ## Sumário
 1. [Objetivos deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#1-objetivos-deste-documento)
-2. [Processos de Planejamento do Projeto]()
-<p>2.1. [Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#2-linha-de-base-do-escopo-do-projeto)</p>
-<p>2.2. [Prazo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#3-prazo)</p>
-<p>2.3. [Custo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#4-custos)</p>
-<p>2.3. [Comunicação]()</p>
-
+2. [Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#2-escopo)
+<p>2.1. [Declaração do escopo do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#21-declara%C3%A7%C3%A3o-de-escopo-do-projeto)</p>
+<p>2.3. [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#4-custos)</p>
+3. [Prazo do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#3-prazo-do-projeto)
+<p>3.1. [Cronograma do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#31-cronograma-do-projeto)</p>
+4. [Progresso do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#4-progresso-do-projeto)
+5. [Gestão de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#5-gest%C3%A3o-de-comunica%C3%A7%C3%A3o)
+<p>5.1. [Processos e procedimentos de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#51-processo-e-procedimentos-de-gerenciamento-de-comunica%C3%A7%C3%B5es)</p>
+<p>5.2. [Ferramentas de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#52-ferramentas-de-comunica%C3%A7%C3%A3o)</p>
+6. [Gestão de riscos]()
+7. [Gestão de mudança de escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#6-gest%C3%A3o-de-mudan%C3%A7a-de-escopo)
 
 ## Histórico da Revisão
 
@@ -68,5 +73,8 @@ Informações detalhadas acerca do processo de gerenciamento de comunicações d
 |Google Hangouts   |Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente.|
 |WhatsApp          | Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.|
 
-##6. Gestão de mudança de Escopo
+##6. Gestão de riscos
+
+##7. Gestão de mudança de escopo
+
 
