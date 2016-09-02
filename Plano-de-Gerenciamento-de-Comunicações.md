@@ -79,10 +79,10 @@ Após a reunião, é registrado um documento com tópicos representando, breveme
 ##4. Política de Reuniões
 Em ordem, como é executada a politica de reuniões do projeto.
 
-1º. As comunicações feitas através de reuniões, sejam presenciais ou não, são previamente planejadas. Elabora-se uma pauta baseada nas necessidades identificadas para a interação vigente. Esta pauta orienta a reunião a suprir tais necessidades.
+**1º.** As comunicações feitas através de reuniões, sejam presenciais ou não, são previamente planejadas. Elabora-se uma pauta baseada nas necessidades identificadas para a interação vigente. Esta pauta orienta a reunião a suprir tais necessidades.
 
-2º. Informações pertinentes à equipe de desenvolvimento são transmitidas pelos gerentes de projeto através de reuniões presenciais. São esclarecidas as atividades que precisam ser concluídas, bem como qualquer tipo de dúvidas.
+**2º.** Informações pertinentes à equipe de desenvolvimento são transmitidas pelos gerentes de projeto através de reuniões presenciais. São esclarecidas as atividades que precisam ser concluídas, bem como qualquer tipo de dúvidas.
 
-3º. Quando há a necessidade de transmitir ou coletar informações com o cliente do projeto, marca-se uma reunião presencial de acordo com a disponibilidade do cliente. Este é então atualizado do andamento do trabalho, ao mesmo tempo em que os gerentes de projeto recebe novo feedback, que pode ser útil para o gerenciamento de escopo.
+**3º.** Quando há a necessidade de transmitir ou coletar informações com o cliente do projeto, marca-se uma reunião presencial de acordo com a disponibilidade do cliente. Este é então atualizado do andamento do trabalho, ao mesmo tempo em que os gerentes de projeto recebe novo feedback, que pode ser útil para o gerenciamento de escopo.
 
-4º. Após realizada uma reunião, elabora-se uma ata contendo descrição das decisões tomadas. O documento fica disponibilizado para consulta por todos os membros da equipe.
+**4º.** Após realizada uma reunião, elabora-se uma ata contendo descrição das decisões tomadas. O documento fica disponibilizado para consulta por todos os membros da equipe.
