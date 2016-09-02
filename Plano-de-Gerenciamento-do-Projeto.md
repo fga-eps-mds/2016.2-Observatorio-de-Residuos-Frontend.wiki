@@ -2,12 +2,11 @@
 
 ## Sumário
 1. [Objetivos deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#1-objetivos-deste-documento)
-2. [Linha de base do escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#2-linha-de-base-do-escopo-do-projeto)
-<p>2.1. [Declaração de escopo do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#21-declara%C3%A7%C3%A3o-de-escopo-do-projeto)</p>
-<p>2.2. [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#22-estrutura-anal%C3%ADtica-do-projeto)</p>
-3. [Prazo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#3-prazo)
-<p>3.1. [Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#31-cronograma)</p>
-4. [Custo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#4-custos)
+2. [Processos de Planejamento do Projeto]()
+<p>2.1. [Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#2-linha-de-base-do-escopo-do-projeto)</p>
+<p>2.2. [Prazo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#3-prazo)</p>
+<p>2.3. [Custo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#4-custos)</p>
+<p>2.3. [Comunicação]()</p>
 
 
 ## Histórico da Revisão
@@ -20,36 +19,36 @@ A política de versionamento desse documento segue o seguinte padrão:
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
 |0.1         | 23/08/2016 | Criação do Documento                                           | Antonio         |
-|0.2         | 31/08/2016 | Objetivos, Linha de base do escopo, Prazo                      | Flávio          |
+|0.2         | 31/08/2016 | Objetivos, Escopo, Prazo                      | Flávio          |
 
 
 ##1. Objetivos deste documento
 Este documento tem por objetivo estabelecer a linha de gerenciamento, organização e procedimentos, referentes aos planos auxiliares do grande grupo de processos de planejamento, necessários para a execução do projeto do observatório de resíduos, documentando como os mesmos serão executados, controlados, monitorados e encerrados guiando a equipe ao longo do projeto.
 
-##2. Linha de base do Escopo do Projeto
+##2. Escopo 
 O gerenciamento do projeto contemplará todas as atividades da estrutura analítica do projeto, mapeado com as fases do PMBok organizadas entre os dois marcos principais do projeto do observatório de resíduos.
 
-###2.1 Declaração de escopo do projeto
+###2.1. Declaração de escopo do projeto
 Permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios com a comunidade através do aplicativo. Demais detalhes do mesmo podem ser encontrados no [Visão](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o) e [Termo de abertura](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Termo-de-Abertura) do projeto.
 
-###2.2 Estrutura Analítica do Projeto
+###2.2. Estrutura Analítica do Projeto
 ![EAP](http://i.imgur.com/97oiG5j.png).
 
-##3. Prazo
+##3. Prazo do projeto
 O prazo do projeto é completá-lo até o marco final do mesmo, no qual se encerra no dia da segunda Release, dia 28 de novembro do mesmo ano de início do projeto. Os principais marcos, documentos e fases presentes na EAP estão presentes no cronograma do projeto, seguindo de suas respectivas atividades relacionadas e datas de início e fim.
 
-###3.1 Cronograma
+###3.1. Cronograma do projeto
 O cronograma abaixo indica os marcos principais do projeto
 ![CronogramaAtual](http://i.imgur.com/n8u36Cn.png)
 
 Informações detalhadas de todas as atividades como recursos, sequenciamento e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma)
 
-##4. Custos
+##4. Progresso do Projeto
 O custo estimado para o projeto foi obtido através da estimativa de cada uma das atividades onde estão contemplados os recursos necessários e suas respectivas quantidades, sendo custos com recursos humanos, serviços, equipamentos e materiais. Todos os custos estimados para este projeto estão registrados no [Plano de gerenciamento de custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos) e serão controlados ao decorrer do projeto, onde ao final será relatado o resultado dos custos relativos no mesmo Plano. 
 
 Informações detalhadas acerca do gerenciamento de custos do projeto estão detalhados no [Plano de gerenciamento de custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos)
 
-##5. Comunicação
+##5. Gestão de Comunicação 
 As comunicação do projeto entre os gerentes do projeto, a equipe de desenvolvimento e as outras partes interessadas são planejadas, monitoradas e controladas, as mesmas são descritas no processo do gerenciamento de comunicações levantado para 
 esclarecer como as informações são geradas, transmitidas e organizadas pela equipe do projeto.
 
@@ -69,11 +68,5 @@ Informações detalhadas acerca do processo de gerenciamento de comunicações d
 |Google Hangouts   |Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente.|
 |WhatsApp          | Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.|
 
-
-
-
-
-##3. Como será medido o Progresso do Projeto
-
-##4. Gestão de mudança de Escopo
+##6. Gestão de mudança de Escopo
 
