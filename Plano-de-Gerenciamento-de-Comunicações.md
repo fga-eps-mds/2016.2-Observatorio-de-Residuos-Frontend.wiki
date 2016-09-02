@@ -1,12 +1,12 @@
 ## Sumário
 
-1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#objetivo-deste)
-2. [Descrição dos Processos e Procedimentos de Gerenciamento de Comunicações](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#descri%C3%A7%C3%A3o-dos-processos-e-procedimentos-de-gerenciamento-de-comunica%C3%A7%C3%B5es)
-<p>2.1. [Plano de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#plano-de-comunica%C3%A7%C3%A3o)</p>
-<p>2.2. [Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#gerenciamento-de-comunica%C3%A7%C3%A3o)</p>
-<p>2.3. [Controle de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#controle-de-comunica%C3%A7%C3%A3o)</p>
-3. [Ferramentas de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#ferramentas-de-comunica%C3%A7%C3%A3o)
-4. [Política das Reuniões](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#pol%C3%ADtica-de-reuni%C3%B5es)
+1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es/_edit#1-objetivo-deste-documento)
+2. [Descrição dos Processos e Procedimentos de Gerenciamento de Comunicações](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es/_edit#2--descri%C3%A7%C3%A3o-dos-processos-e-procedimentos-de-gerenciamento-de-comunica%C3%A7%C3%B5es)
+<p>2.1. [Plano de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es/_edit#21-plano-de-comunica%C3%A7%C3%A3o)</p>
+<p>2.2. [Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es/_edit#22-gerenciamento-de-comunica%C3%A7%C3%A3o)</p>
+<p>2.3. [Controle de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es/_edit#23-controle-de-comunica%C3%A7%C3%A3o)</p>
+3. [Ferramentas de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es/_edit#3-ferramentas-de-comunica%C3%A7%C3%A3o)
+4. [Política das Reuniões](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es/_edit#4-pol%C3%ADtica-de-reuni%C3%B5es)
 
 ## Histórico de Revisão
 
