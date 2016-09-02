@@ -7,6 +7,8 @@
 <p>2.2. [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#22-estrutura-anal%C3%ADtica-do-projeto)</p>
 3. [Prazo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#3-prazo)
 <p>3.1. [Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#31-cronograma)</p>
+4. [Custo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#4-custos)
+
 
 ## Histórico da Revisão
 
@@ -28,18 +30,45 @@ Este documento tem por objetivo estabelecer a linha de gerenciamento, organizaç
 O gerenciamento do projeto contemplará todas as atividades da estrutura analítica do projeto, mapeado com as fases do PMBok organizadas entre os dois marcos principais do projeto do observatório de resíduos.
 
 ###2.1 Declaração de escopo do projeto
-A principal função do aplicativo é permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, utilizando da câmera e localização do seu smartphone, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios, como projetos, com a comunidade através do aplicativo. Demais detalhes do mesmo podem ser encontrados no [Visão](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o) e [Termo de abertura](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Termo-de-Abertura) do projeto.
+Permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios com a comunidade através do aplicativo. Demais detalhes do mesmo podem ser encontrados no [Visão](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o) e [Termo de abertura](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Termo-de-Abertura) do projeto.
 
 ###2.2 Estrutura Analítica do Projeto
 ![EAP](http://i.imgur.com/97oiG5j.png).
 
 ##3. Prazo
-O prazo do projeto é completá-lo até o marco final do mesmo, no qual se encerra no dia da segunda Release, no dia 28 de novembro do mesmo ano de início do projeto. Os principais marcos, documentos e fases presentes na EAP estão presentes no cronograma do projeto, seguindo de suas respectivas atividades relacionadas e datas de início e fim.
+O prazo do projeto é completá-lo até o marco final do mesmo, no qual se encerra no dia da segunda Release, dia 28 de novembro do mesmo ano de início do projeto. Os principais marcos, documentos e fases presentes na EAP estão presentes no cronograma do projeto, seguindo de suas respectivas atividades relacionadas e datas de início e fim.
 
 ###3.1 Cronograma
+O cronograma abaixo indica os marcos principais do projeto
+![CronogramaAtual](http://i.imgur.com/n8u36Cn.png)
 
-##4. Comunicação
-##5. Custos
+Informações detalhadas de todas as atividades como recursos, sequenciamento e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma)
+
+##4. Custos
+O custo estimado para o projeto foi obtido através da estimativa de cada uma das atividades onde estão contemplados os recursos necessários e suas respectivas quantidades, sendo custos com recursos humanos, serviços, equipamentos e materiais. Todos os custos estimados para este projeto estão registrados no [Plano de gerenciamento de custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos) e serão controlados ao decorrer do projeto, onde ao final será relatado o resultado dos custos relativos no mesmo Plano. 
+
+Informações detalhadas acerca do gerenciamento de custos do projeto estão detalhados no [Plano de gerenciamento de custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos)
+
+##5. Comunicação
+As comunicação do projeto entre os gerentes do projeto, a equipe de desenvolvimento e as outras partes interessadas são planejadas, monitoradas e controladas, as mesmas são descritas no processo do gerenciamento de comunicações levantado para 
+esclarecer como as informações são geradas, transmitidas e organizadas pela equipe do projeto.
+
+###5.1. Processo e procedimentos de gerenciamento de comunicações
+
+![](http://i.imgur.com/C8XVrny.png)
+
+Informações detalhadas acerca do processo de gerenciamento de comunicações do projeto estão detalhados no [Plano de gerenciamento de comunicações](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es)
+
+###5.2. Ferramentas de comunicação
+
+|Ferramenta        | Descrição  |                               
+| -----            | -----      |                                              
+|Google Docs       |Ferramenta para a criação e edição de documentos de texto, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.|   
+|Google Sheets     |Ferramenta para a criação e edição de planilhas, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.|
+|Google Drive      |Ferramenta de armazenamento em nuvem, utilizada para divulgar informações pertinentes aos gerentes, ao time de desenvolvimento ou à ambas as partes.|
+|Google Hangouts   |Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente.|
+|WhatsApp          | Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.|
+
 
 
 
