@@ -4,7 +4,7 @@
 2. [Descrição dos Processos e Procedimentos de Gerenciamento de Comunicações](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#descri%C3%A7%C3%A3o-dos-processos-e-procedimentos-de-gerenciamento-de-comunica%C3%A7%C3%B5es)
 <p>2.1. [Plano de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#plano-de-comunica%C3%A7%C3%A3o)</p>
 <p>2.2. [Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#gerenciamento-de-comunica%C3%A7%C3%A3o)</p>
-<p>2.4. [Controle de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#controle-de-comunica%C3%A7%C3%A3o)</p>
+<p>2.3. [Controle de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#controle-de-comunica%C3%A7%C3%A3o)</p>
 3. [Ferramentas de Comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#ferramentas-de-comunica%C3%A7%C3%A3o)
 4. [Política das Reuniões](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#pol%C3%ADtica-de-reuni%C3%B5es)
 
@@ -21,15 +21,15 @@ A política de versionamento desse documento segue o seguinte padrão:
 | 25/08/2016 | 0.1    | Criação do Objetivo do documento, Gerência de Reuniões, Processo de Planejamento de Comunicações | Lucas Amoêdo     |
 | 31/08/2016 | 1.0    | Validação e Postagem na Wiki                                                                     | Antonio Carvalho |
 
-## Objetivo deste documento
+##1. Objetivo deste documento
 
 O Plano de Gerenciamento de Comunicações detalha a maneira pela qual as comunicações entre os gerentes do projeto, a equipe de desenvolvimento e as outras partes interessadas são planejadas, monitoradas, controladas e executadas. Este detalhamento objetiva esclarecer como as informações são geradas, transmitidas e organizadas pela equipe do projeto.
 
-## Descrição dos Processos e Procedimentos de Gerenciamento de Comunicações
+##2.  Descrição dos Processos e Procedimentos de Gerenciamento de Comunicações
 
 ![](http://i.imgur.com/C8XVrny.png)
 
-###Plano de Comunicação
+###2.1. Plano de Comunicação
 
 ####Identificação de Necessidades de Informação
 
@@ -47,7 +47,7 @@ Elabora-se um documento contendo tópicos diretamente relacionados às necessida
 
 ***Artefato Gerado:*** pauta de reunião.
 
-###Gerenciamento de Comunicação
+###2.2. Gerenciamento de Comunicação
 
 ####Envio de Mensagem Instantânea
 
@@ -57,32 +57,32 @@ Utiliza-se o aplicativo mobile Whatsapp para o envio de mensagens breves, avisos
 
 As partes interessadas reúnem-se em local e hora previamente estabelecidos. Ocorre comunicação verbal, que pode ser complementada por auxílios visuais, como gráficos e desenhos. Em caso de reuniões não presenciais, utiliza-se a aplicação Google Hangouts, onde os participantes fazem login no horário marcado e se engajam em bate-papo verbal.
 
-###Controle de Comunicação
+###2.3. Controle de Comunicação
 
 ####Elaboração da Ata de Reunião
 
-Após a reunião, é elaborado um documento com tópicos representando, brevemente, as decisões tomadas e assuntos abordados. Também indica-se o horário real de início e fim da reunião.
+Após a reunião, é registrado um documento com tópicos representando, brevemente, as decisões tomadas e assuntos abordados. Também indica-se a data o horário real de início e fim da reunião.
 
 ***Artefato Gerado:*** ata de reunião.	
 
-##Ferramentas de Comunicação
+##3. Ferramentas de Comunicação
 
-***Google Docs:*** Ferramenta para a criação e edição de documentos de texto, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.
+|Ferramenta        | Descrição  |                               
+| -----            | -----      |                                              
+|Google Docs       |Ferramenta para a criação e edição de documentos de texto, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.|   
+|Google Sheets     |Ferramenta para a criação e edição de planilhas, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.|
+|Google Drive      |Ferramenta de armazenamento em nuvem, utilizada para divulgar informações pertinentes aos gerentes, ao time de desenvolvimento ou à ambas as partes.|
+|Google Hangouts   |Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente.|
+|WhatsApp          | Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.|
 
-***Google Sheets:*** Ferramenta para a criação e edição de planilhas, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.
 
-***Google Drive:*** Ferramenta de armazenamento em nuvem, utilizada para divulgar informações pertinentes aos gerentes, ao time de desenvolvimento ou à ambas as partes.
+##4. Política de Reuniões
+Em ordem, como é executada a politica de reuniões do projeto.
 
-***Google Hangouts:*** Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente. 
+1º. As comunicações feitas através de reuniões, sejam presenciais ou não, são previamente planejadas. Elabora-se uma pauta baseada nas necessidades identificadas para a interação vigente. Esta pauta orienta a reunião a suprir tais necessidades.
 
-***WhatsApp:*** Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.
+2º. Informações pertinentes à equipe de desenvolvimento são transmitidas pelos gerentes de projeto através de reuniões presenciais. São esclarecidas as atividades que precisam ser concluídas, bem como qualquer tipo de dúvidas.
 
-##Política de Reuniões
+3º. Quando há a necessidade de transmitir ou coletar informações com o cliente do projeto, marca-se uma reunião presencial de acordo com a disponibilidade do cliente. Este é então atualizado do andamento do trabalho, ao mesmo tempo em que os gerentes de projeto recebe novo feedback, que pode ser útil para o gerenciamento de escopo.
 
-1. As comunicações feitas através de reuniões, sejam presenciais ou não, são previamente planejadas. Elabora-se uma pauta baseada nas necessidades identificadas para a interação vigente. Esta pauta orienta a reunião a suprir tais necessidades.
-
-2. Informações pertinentes à equipe de desenvolvimento são transmitidas pelos gerentes de projeto através de reuniões presenciais. São esclarecidas as atividades que precisam ser concluídas, bem como qualquer tipo de dúvidas.
-
-3. Quando há a necessidade de transmitir ou coletar informações com o cliente do projeto, marca-se uma reunião presencial de acordo com a disponibilidade do cliente. Este é então atualizado do andamento do trabalho, ao mesmo tempo em que os gerentes de projeto recebe novo feedback, que pode ser útil para o gerenciamento de escopo.
-
-5. Após realizada uma reunião, elabora-se uma ata contendo descrição das decisões tomadas. O documento fica disponibilizado para consulta por todos os membros da equipe.
+4º. Após realizada uma reunião, elabora-se uma ata contendo descrição das decisões tomadas. O documento fica disponibilizado para consulta por todos os membros da equipe.
