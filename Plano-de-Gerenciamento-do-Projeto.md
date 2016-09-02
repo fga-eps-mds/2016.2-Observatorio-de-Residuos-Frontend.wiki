@@ -11,7 +11,7 @@
 5. [Gestão de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#5-gest%C3%A3o-de-comunica%C3%A7%C3%A3o)
 <p>5.1. [Processos e procedimentos de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#51-processo-e-procedimentos-de-gerenciamento-de-comunica%C3%A7%C3%B5es)</p>
 <p>5.2. [Ferramentas de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#52-ferramentas-de-comunica%C3%A7%C3%A3o)</p>
-6. [Gestão de riscos]()
+6. [Gestão de riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#6-gest%C3%A3o-de-riscos)
 7. [Gestão de mudança de escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#6-gest%C3%A3o-de-mudan%C3%A7a-de-escopo)
 
 ## Histórico da Revisão
