@@ -21,3 +21,6 @@ Caue | Desenvolvedor |Desenvolver o sistema
 Pablo | Desenvolvedor |Desenvolver o sistema
 Gustavo | Desenvolvedor |Desenvolver o sistema
 Luiz | Desenvolvedor |Desenvolver o sistema
+
+## 3. Processos do gerenciamento das partes interessadas do projeto
+
