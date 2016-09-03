@@ -26,7 +26,7 @@
 * [[Plano de Gerenciamento de Qualidade]]
 * [[Plano de Gerenciamento de Recursos Humanos]]
 * [[Plano de Gerenciamento de Comunicações]]
-* [[Plano de Gerenciamento das Partes Interessadas]]
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [[Plano de Gerenciamento de Riscos]]
 
