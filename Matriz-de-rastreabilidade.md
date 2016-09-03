@@ -72,7 +72,7 @@ A política de versionamento desse documento segue o seguinte padrão:
 
 ##5. Matriz de rastreabilidade (Necessidades X Características)
 
-| ---------- | CH01 | CH02 | CH3 | CH4 | CH5 | CH6 | CH7 | CH8 |
+| --- | CH01 | CH02 | CH3 | CH4 | CH5 | CH6 | CH7 | CH8 |
 |------------|------|------|-----|-----|-----|-----|-----|-----|
 | NC01       |      |      | X   | X   |     |     |     |     |
 | NC02       | X    | X    |     |     |     |     |     |     |
@@ -82,7 +82,7 @@ A política de versionamento desse documento segue o seguinte padrão:
 
 ##6. Matriz de rastreabilidade (Característica X Casos de uso)
 
-| ------ | UC01 | UC02 | UC03 | UC04 | UC05 | UC06 | UC07 | UC08 | UC09 | UC10 | UC11 | UC12 | UC13 | UC14 | UC15 | UC16 | UC17 |
+| --- | UC01 | UC02 | UC03 | UC04 | UC05 | UC06 | UC07 | UC08 | UC09 | UC10 | UC11 | UC12 | UC13 | UC14 | UC15 | UC16 | UC17 |
 |--------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
 | CH01   | X    |      |      |      |      |      |      |      | X    | X    |      |      |      |      | X    |      |      |
 | CH02   |      |      |      |      |      | X    | X    | X    | X    | X    |      |      |      |      | X    |      |      |
@@ -95,6 +95,6 @@ A política de versionamento desse documento segue o seguinte padrão:
 
 ##7. Diagrama de Restreabilidade
 
-![](http://imgur.com/a/b2OYO)
+![](http://i.imgur.com/dWIyPa7.png)
 
 
