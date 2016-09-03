@@ -1,0 +1,100 @@
+## Sumário
+
+1. [Problema]
+2. [Necessidade]
+3. [Característica]
+4. [Caso de Uso]
+5. [Matriz de rastreabilidade (Necessidades X Características)]
+6. [Matriz de rastreabilidade (Característica X Casos de uso)]
+7. [Diagrama de Restreabilidade]
+
+## Histórico de Revisão
+
+A política de versionamento desse documento segue o seguinte padrão: 
+* Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto. 
+* Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki. 
+* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do coach. 
+
+| Data       | Versão | Descrição                                                                                                                                                                         | Autor            |
+|------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| 29/08/2016 | 0.1  | Problema, Necessidade, Características, Casos de Uso, Matriz de rastreabilidade (Necessidades X Características), Matriz de rastreabilidade (Característica X Casos de uso),  Diagrama de rastreabilidade| Flávio Costa |
+| 29/08/2016 | 1.0  | Formatação e Postagem na Wiki | Antonio Carvalho |
+
+## 1. Problema
+
+| ID  | O Problema                                                                                                | Afeta             | Cujo Impacto                                                                                                                                                                               | Uma boa Solução seria                                                |
+|-----|-----------------------------------------------------------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
+| P01 | O problema de descarte de resíduos sólidos de forma erronia pela população, fabricantes e distribuidores. | Todas as pessoas. | Causa doenças, poluição do solo, poluição do ar, poluição da água, entupimento das redes de drenagem, enchentes, degradação ambiental, depreciação imobiliária e a transmissão de doenças. | Uma ferramenta auxiliadora na gestão responsável de resíduos sólidos |
+
+## 2. Necessidade
+
+| ID   | Necessidade                                                      | Solução atual                                                 | Solução proposta                                                                                                      |
+|------|------------------------------------------------------------------|---------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| NC01 | Encontrar Pontos de Entrega Voluntária de resíduos.              | Buscas no google.                                             | Marcações geográficas dos pontos de entrega voluntários próximos através do celular para ampliar o acesso aos mesmos. |
+| NC02 | Falta de formas de denunciar problemas ambientais e de resíduos. | Reclame aqui e canais de televisão.                           | Marcações geográficas dos acidentes ambientais através do celular, acelerando o processo de reclamação.               |
+| NC03 | Falta de espaço para divulgação de projetos ambientais.          | Publicações na internet e Universidades.                      | Uma plataforma exclusiva para este tipo de projetos e divulgações.                                                    |
+| NC04 | Gerenciamento de usuários                                        | Perfis de usuário selecionáveis sem a necessidade de cadastro | Gestão de usuários para utilização de funcionalidades especificas do sistema.                                         |
+
+##3. Características 
+
+| ID   | Características                                                                                       |
+|------|-------------------------------------------------------------------------------------------------------|
+| CH01 | O sistema deverá permitir que o Usuário visualize os incidentes de resíduos sólidos nas proximidades. |
+| CH02 | O sistema deverá permitir que o Usuário cadastrado marque incidentes de resíduos próximos.            |
+| CH03 | O sistema deverá permitir que o Usuário visualize os Pontos de Entrega Voluntário.                    |
+| CH04 | O sistema deverá permitir que o Usuário cadastrado marque Pontos de Entrega Voluntário.               |
+| CH05 | O sistema deverá permitir que o Usuário visualize conteúdos publicados por outros usuários.           |
+| CH06 | O sistema deverá permitir que o Usuário contribua com conteúdos próprios.                             |
+| CH07 | O sistema deverá permitir que o Usuário crie um perfil de usuário cadastrado.                         |
+| CH08 | O sistema deverá permitir que o Administrador tenha total controle da aplicação.                      |
+
+##4. Casos de Uso
+
+| ID   | Casos de Uso                    |
+|------|---------------------------------|
+| UC01 | Visualizar Tô de Olho           |
+| UC02 | Visualizar Tô Contribuindo      |
+| UC03 | Visualizar PEV’s                |
+| UC04 | Criar cadastro                  |
+| UC05 | Fazer login                     |
+| UC06 | Informar incidentes             |
+| UC07 | Editar incidente                |
+| UC08 | Apagar incidente                |
+| UC09 | Monitorar incidentes            |
+| UC10 | Eu vi / não vi incidente        |
+| UC11 | Informar PEV´s                  |
+| UC12 | Editar PEV                      |
+| UC13 | Apagar PEV                      |
+| UC14 | Eu vi / não vi PEV              |
+| UC15 | Denunciar irregularidade        |
+| UC16 | Visualizar cadastro de usuários |
+| UC17 | Excluir cadastros               |
+
+##5. Matriz de rastreabilidade (Necessidades X Características)
+
+| ---------- | CH01 | CH02 | CH3 | CH4 | CH5 | CH6 | CH7 | CH8 |
+|------------|------|------|-----|-----|-----|-----|-----|-----|
+| NC01       |      |      | X   | X   |     |     |     |     |
+| NC02       | X    | X    |     |     |     |     |     |     |
+| NC03       |      |      |     |     | X   | X   |     |     |
+| NC04       |      |      |     |     |     |     | X   | X   |
+
+
+##6. Matriz de rastreabilidade (Característica X Casos de uso)
+
+| ------ | UC01 | UC02 | UC03 | UC04 | UC05 | UC06 | UC07 | UC08 | UC09 | UC10 | UC11 | UC12 | UC13 | UC14 | UC15 | UC16 | UC17 |
+|--------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
+| CH01   | X    |      |      |      |      |      |      |      | X    | X    |      |      |      |      | X    |      |      |
+| CH02   |      |      |      |      |      | X    | X    | X    | X    | X    |      |      |      |      | X    |      |      |
+| CH03   |      |      | X    |      |      |      |      |      |      |      | X    |      |      | X    | X    |      |      |
+| CH04   |      |      |      |      |      |      |      |      |      |      | X    | X    | X    | X    | X    |      |      |
+| CH05   |      | X    |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |
+| CH06   |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      | X    |
+| CH07   |      |      |      | X    | X    |      |      |      |      |      |      |      |      |      |      |      |      |
+| CH08   |      |      |      |      |      |      |      |      |      |      |      |      |      |      |      | X    | X    |
+
+##7. Diagrama de Restreabilidade
+
+![](http://imgur.com/a/b2OYO)
+
+
