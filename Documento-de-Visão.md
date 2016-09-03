@@ -1,53 +1,53 @@
 ##**Sumário**
 [1. Introdução](#1-introdu%C3%A7%C3%A3o)
 
-[1.1 Propósito](#11-prop%C3%B3sito)
+* [1.1 Propósito](#11-prop%C3%B3sito)
 
-[1.2 Escopo](#12-escopo)
+* [1.2 Escopo](#12-escopo)
 
-[1.3 Definições, Acrônimos e Abreviações](#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
+* [1.3 Definições, Acrônimos e Abreviações](#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
 
-[1.4 Referências](#14-refer%C3%AAncias)
+* [1.4 Referências](#14-refer%C3%AAncias)
 
-[1.5 Visão Geral](#15-vis%C3%A3o-geral)
+* [1.5 Visão Geral](#15-vis%C3%A3o-geral)
 
 [2. Posicionamento](#2-posicionamento)
 
-[2.1 Oportunidade de Negócios](#21-oportunidade-de-neg%C3%B3cios)
+* [2.1 Oportunidade de Negócios](#21-oportunidade-de-neg%C3%B3cios)
 
-[2.2 Instrução do Problema](#22-instru%C3%A7%C3%A3o-do-problema)
+* [2.2 Instrução do Problema](#22-instru%C3%A7%C3%A3o-do-problema)
 
-[2.3 Instrução de Posição do Produto](#23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)
+* [2.3 Instrução de Posição do Produto](#23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)
 
 [3. Descrições das Partes Interessadas e dos Usuários](#3-descri%C3%A7%C3%B5es-das-partes-interessadas-e-dos-usu%C3%A1rios)
 
-[3.1 Demografia dos Mercados](#31-demografia-dos-mercados)
+* [3.1 Demografia dos Mercados](#31-demografia-dos-mercados)
 
-[3.2 Resumo das Partes Interessadas](#32-resumo-das-partes-interessadas)
+* [3.2 Resumo das Partes Interessadas](#32-resumo-das-partes-interessadas)
 
-[3.3 Resumo dos Usuários](#33-resumo-dos-usu%C3%A1rios)
+* [3.3 Resumo dos Usuários](#33-resumo-dos-usu%C3%A1rios)
 
-[3.4 Ambiente do Usuário](#34-ambiente-do-usu%C3%A1rio)
+* [3.4 Ambiente do Usuário](#34-ambiente-do-usu%C3%A1rio)
 
-[3.5 Perfis das Partes Interessadas](#35-perfis-das-partes-interessadas)
+* [3.5 Perfis das Partes Interessadas](#35-perfis-das-partes-interessadas)
 
-[3.6 Perfis dos Usuários](#36-perfis-dos-usu%C3%A1rios)
+* [3.6 Perfis dos Usuários](#36-perfis-dos-usu%C3%A1rios)
 
-[3.7 Principais Necessidades dos Usuários ou das Partes Interessadas](#37-principais-necessidades-dos-usu%C3%A1rios-ou-das-partes-interessadas)
+* [3.7 Principais Necessidades dos Usuários ou das Partes Interessadas](#37-principais-necessidades-dos-usu%C3%A1rios-ou-das-partes-interessadas)
 
-[3.8 Alternativas e Concorrência](#38-alternativas-e-concorr%C3%AAncia)
+* [3.8 Alternativas e Concorrência](#38-alternativas-e-concorr%C3%AAncia)
 
 [4. Visão Geral do Produto](#4-vis%C3%A3o-geral-do-produto)
 
-[4.1 Perspectiva do Produto](#41-perspectiva-do-produto)
+* [4.1 Perspectiva do Produto](#41-perspectiva-do-produto)
 
-[4.2 Resumo das Capacidades](#42-resumo-dos-recursos)
+* [4.2 Resumo das Capacidades](#42-resumo-dos-recursos)
 
-[4.3 Suposições e Dependências](#43-suposi%C3%A7%C3%B5es-e-depend%C3%AAncias)
+* [4.3 Suposições e Dependências](#43-suposi%C3%A7%C3%B5es-e-depend%C3%AAncias)
 
-[4.4 Custo e Preço](#44-custos-e-pre%C3%A7os)
+* [4.4 Custo e Preço](#44-custos-e-pre%C3%A7os)
 
-[4.5 Licenciamento e Instalação](#45-licenciamento-e-instala%C3%A7%C3%A3o)
+* [4.5 Licenciamento e Instalação](#45-licenciamento-e-instala%C3%A7%C3%A3o)
 
 [5. Recursos do Produto](#5-recursos-do-produto)
 
@@ -59,23 +59,23 @@
 
 [9. Requisitos do Produto](#9-requisitos-do-produto)
 
-[9.1 Padrões Aplicáveis](#91-padr%C3%B5es-aplic%C3%A1veis)
+* [9.1 Padrões Aplicáveis](#91-padr%C3%B5es-aplic%C3%A1veis)
 
-[9.2 Requisitos do Sistema](#92-requisitos-do-sistema)
+* [9.2 Requisitos do Sistema](#92-requisitos-do-sistema)
 
-[9.3 Requisitos de Desempenho](#93-requisitos-de-desempenho)
+* [9.3 Requisitos de Desempenho](#93-requisitos-de-desempenho)
 
-[9.4 Requisitos Ambientais](#94-requisitos-ambientais)
+* [9.4 Requisitos Ambientais](#94-requisitos-ambientais)
 
 [10. Requisitos de Documentação](#10-requisitosde-documenta%C3%A7%C3%A3o)
 
-[10.1 Leia-me](#101-leia-me)
+* [10.1 Leia-me](#101-leia-me)
 
-[10.2 Ajuda On-line](#102-ajuda-on-line)
+* [10.2 Ajuda On-line](#102-ajuda-on-line)
 
-[10.3 Guias de Instalação](#103-guias-de-instala%C3%A7%C3%A3o)
+* [10.3 Guias de Instalação](#103-guias-de-instala%C3%A7%C3%A3o)
 
-[10.4 Rotulação e Embalagem](#104-rotula%C3%A7%C3%A3o-e-embalagem)
+* [10.4 Rotulação e Embalagem](#104-rotula%C3%A7%C3%A3o-e-embalagem)
 
 ##**Histórico de Versões**
 
