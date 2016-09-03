@@ -10,3 +10,14 @@ Descreve como serão gerenciados todos os recursos humanos enjangados no projeto
 
 ## 2. Equipe do Projeto
 
+Nome | Função / Papel | Responsabilidades / Expectativas
+-----| -------------- | ------------------------------------ 
+Antônio Carvalho | Gerente | Controle e monitoramento do projeto
+Flávio Costa | Gerente | Controle e monitoramento do projeto
+Lucas Amoêdo | Gerente | Controle e monitoramento do projeto
+Leonardo Sagmeister | Gerente | Controle e monitoramento do projeto
+Vitor Nere | Gerente | Controle e monitoramento do projeto
+Caue | Desenvolvedor |Desenvolver o sistema
+Pablo | Desenvolvedor |Desenvolver o sistema
+Gustavo | Desenvolvedor |Desenvolver o sistema
+Luiz | Desenvolvedor |Desenvolver o sistema
