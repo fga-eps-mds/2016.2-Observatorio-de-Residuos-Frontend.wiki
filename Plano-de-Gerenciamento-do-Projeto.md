@@ -49,9 +49,7 @@ O cronograma abaixo indica os marcos principais do projeto
 Informações detalhadas de todas as atividades como recursos, sequenciamento e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma)
 
 ##4. Progresso do Projeto
-O custo estimado para o projeto foi obtido através da estimativa de cada uma das atividades onde estão contemplados os recursos necessários e suas respectivas quantidades, sendo custos com recursos humanos, serviços, equipamentos e materiais. Todos os custos estimados para este projeto estão registrados no [Plano de gerenciamento de custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos) e serão controlados ao decorrer do projeto, onde ao final será relatado o resultado dos custos relativos no mesmo Plano. 
-
-Informações detalhadas acerca do gerenciamento de custos do projeto estão detalhados no [Plano de gerenciamento de custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos)
+Será medido através do gerenciamento do valor agregado e seus indicadores de prazo e custo e semáforos para indicar o progresso do projeto.
 
 ##5. Gestão de Comunicação 
 As comunicação do projeto entre os gerentes do projeto, a equipe de desenvolvimento e as outras partes interessadas são planejadas, monitoradas e controladas, as mesmas são descritas no processo do gerenciamento de comunicações levantado para 
@@ -74,6 +72,8 @@ Informações detalhadas acerca do processo de gerenciamento de comunicações d
 |WhatsApp          | Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.|
 
 ##6. Gestão de riscos
+
+
 
 ##7. Gestão de mudança de escopo
 
