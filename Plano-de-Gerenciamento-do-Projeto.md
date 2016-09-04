@@ -13,18 +13,14 @@
 <p>5.2. [Ferramentas de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#52-ferramentas-de-comunica%C3%A7%C3%A3o)</p>
 6. [Gestão de riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#6-gest%C3%A3o-de-riscos)
 7. [Gestão de mudança de escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#7-gest%C3%A3o-de-mudan%C3%A7a-de-escopo)
-
+<p>7.1 [controle de mudanças]()</p>
 ## Histórico da Revisão
-
-A política de versionamento desse documento segue o seguinte padrão: 
-* Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto. 
-* Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki. 
-* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do coach. 
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
 |0.1         | 23/08/2016 | Criação do Documento                                           | Antonio         |
 |0.2         | 31/08/2016 | Objetivos, Escopo, Prazo                      | Flávio          |
+|1.0         | 31/08/2016 | Mudança de escopo                       | Flávio          |
 
 
 ##1. Objetivos deste documento
@@ -76,5 +72,20 @@ Informações detalhadas acerca do processo de gerenciamento de comunicações d
 
 
 ##7. Gestão de mudança de escopo
+Mudanças no escopo são esperadas no projeto, uma avaliação prévia dos impactos causados por essas mudanças deverá ser feito afim de administrá-las ao decorrer do projeto. O monitoramento e analise dos impactos das mudanças no escopo serão efetuados de acordo com as fases do ciclo de vida do projeto, sendo essas as fases de iniciação, planejamento e execução. 
 
+| **Fase**         | **Impacto**  | **Descrição**   | 
+| -----            | -----        | -----           | 
+|Iniciação         | Baixo        | De impacto menor as mudanças ocorridas na fase de iniciação do projeto, pois tanto o cronograma quanto as estimativas de custos não foram atualizadas.| 
+|Planejamento      | Alto         | As mudanças ocorridas durante a fase de planejamento do projeto devido a exigência de um planejamento adicional ou replanejamento do projeto, representando um impacto maior no cronograma e nos custos do projeto.|
+|Execução          | Alto         |  Uma vez iniciado os trabalhos do projeto, na fase de execução, todas as mudanças do escopo irão aumentar drasticamente os custos além de atrasar o cronograma.|
 
+##7.1 Controle de mudanças
+Todas as mudanças do escopo solicitadas serão comunicadas e as devidas ações corretivas recomendadas serão aplicadas no projeto. Mudanças feitas nos documentos são descritas no histórico de versionamento presente no mesmo, seguindo a política de versionamento estipulada para o projeto. 
+
+####Política de versionamento
+
+A política de versionamento desse documento segue o seguinte padrão: 
+* Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto. 
+* Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki. 
+* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do coach. 
