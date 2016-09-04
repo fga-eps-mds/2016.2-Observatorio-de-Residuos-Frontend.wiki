@@ -3,5 +3,3 @@
 <a href="https://twitter.com/observatoriores">
 <img src ="https://s3.postimg.io/gxi4j77cj/tweetbtn.png">
 </a>
-
-Centralizar Footer!
