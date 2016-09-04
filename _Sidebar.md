@@ -1,4 +1,4 @@
-![](http://icons.iconarchive.com/icons/robinweatherall/recycling/256/recycle-2-icon.png)
+![](https://s15.postimg.org/447xuoz5n/pirate.png)
 
 ## **Sobre**
 * [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
