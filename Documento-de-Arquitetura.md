@@ -133,7 +133,7 @@ Alguns casos de uso são relevantes para a arquitetura do produto, são eles:
 * **ADM001** - Verificar usuário como especial
 * **ADM002** - Excluir e modificar cadastros
 
-![Case Use Diagram](http://placehold.it/480x360)
+![Case Use Diagram](https://s15.postimg.io/hmapiaror/Use_Case_Diagram0.png)
 
 Figura 2: Diagrama de Caso de Uso
 
