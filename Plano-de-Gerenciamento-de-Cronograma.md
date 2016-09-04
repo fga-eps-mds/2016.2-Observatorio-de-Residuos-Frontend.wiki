@@ -30,3 +30,17 @@ A política de versionamento desse documento segue o seguinte padrão:
 
 
 ##1. Objetivos deste documento
+##2. Processo de Gerenciamento do Tempo
+###2.1. Planejar o Gerenciamento do Cronograma
+###2.2. Definir Atividades
+###2.3. Sequenciar Atividades
+###2.4. Estimar Recurso
+###2.5. Estimar Duração
+###2.6. Desenvolver Cronograma
+####2.6.1. Principais Marcos
+###2.7. Controlar Cronograma
+####2.7.1. Avanço Físico
+####2.7.2. Tarefas Atrasadas
+##3. Matriz de Responsabilidades
+##4. Cronograma
+###4.1. Gráfico de Gantter
