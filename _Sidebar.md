@@ -4,7 +4,7 @@
 * [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
 * [[Primeiros Passos]]
 * [[Requisitos Recomendados]]
-* [[Licença de Código Livre]]
+* [Licença de Código Livre](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/blob/master/LICENSE)
 * [Contato] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Contato)
 
 ## **Funcionalidades**
