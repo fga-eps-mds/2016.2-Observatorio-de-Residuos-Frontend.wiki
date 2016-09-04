@@ -122,16 +122,16 @@ O observatório de resíduos estará disponível no seu site e no aplicativo, pe
 ##4. Visão de Casos de Uso     
 ###4.1 Realizações de Casos de Uso
 Alguns casos de uso são relevantes para a arquitetura do produto, são eles:
-* **VIS001** - Consultar o banco de dados relacionado ao ‘Tô de olho’
-* **VIS002** - Consultar o banco de dados relacionado ao ‘Tô contribuindo’
-* **VIS003** - Consultar o banco de dados relacionado aos ‘P.E.Vs’
-* **VIS004** - Criar cadastro sem vínculos, com Facebook ou com conta do Google
-* **CAD001** - Fazer login, com conta previamente criada
-* **CAD002** - Informar incidente - ‘Tô de olho’
-* **CAD003** - Informar ‘P.E.Vs’
-* **CAD004** - Denunciar irregularidades
-* **ADM001** - Verificar usuário como especial
-* **ADM002** - Excluir e modificar cadastros
+* **UC001** - Consultar o banco de dados relacionado ao ‘Tô de olho’
+* **UC002** - Consultar o banco de dados relacionado ao ‘Tô contribuindo’
+* **UC003** - Consultar o banco de dados relacionado aos ‘P.E.Vs’
+* **UC004** - Criar cadastro sem vínculos, com Facebook ou com conta do Google
+* **UC001** - Fazer login, com conta previamente criada
+* **UC002** - Informar incidente - ‘Tô de olho’
+* **UC003** - Informar ‘P.E.Vs’
+* **UC004** - Denunciar irregularidades
+* **UC001** - Verificar usuário como especial
+* **UC002** - Excluir e modificar cadastros
 
 ![Case Use Diagram](https://s15.postimg.io/hmapiaror/Use_Case_Diagram0.png)
 
