@@ -13,9 +13,9 @@ O Observatório de Resíduos Recicláveis foi criado em 2009, como uma iniciativ
 
 O projeto desenvolvido neste repositório tem como objetivo criar uma aplicação móvel que aproxime o cidadão da abertura de um incidente em suas proximidades; de forma clara, simples e rápida. A versão pública tem lançamento previsto para **Dezembro de 2016** com suas principais funcionalidades, são elas:
 
-* [[Tô de olho]]: Onde o usuário pode identificar problemas de resíduos dispostos irregularmente em um mapa, alertando outros cidadãos.
-* [[Tô contribuindo]]: Permite compartilhar projetos e experiências de sucesso na coleta, segregação, reutilização e reciclagem.
-* [[Pontos de Entrega Voluntária]]: Mapa de pontos de coleta de diferentes tipos de resíduos, para descarte correto.
+* [Tô de olho](http://www.observatorioderesiduos.unb.br/): Onde o usuário pode identificar problemas de resíduos dispostos irregularmente em um mapa, alertando outros cidadãos.
+* [Tô contribuindo](http://www.observatorioderesiduos.unb.br/): Permite compartilhar projetos e experiências de sucesso na coleta, segregação, reutilização e reciclagem.
+* [Pontos de Entrega Voluntária](http://www.observatorioderesiduos.unb.br/): Mapa de pontos de coleta de diferentes tipos de resíduos, para descarte correto.
 
 Conheça mais em: [[Primeiros Passos]]
 
