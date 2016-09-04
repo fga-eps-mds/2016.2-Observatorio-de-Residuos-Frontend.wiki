@@ -10,8 +10,10 @@
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
-|0.1         | 02/08/2016 | Criação do Documento                                           | Flávio          |
-|0.2         | 03/08/2016 | Objetivos, Equipe do projeto                                   | Flávio          |
+|0.1         | 01/09/2016 | Criação do Documento                                           | Flávio          |
+|0.2         | 03/09/2016 | Objetivos, Equipe do projeto                                   | Flávio          |
+|1.0         | 04/09/2016 | Formatação e Postagem na Wiki                                   | Flávio e Antonio  |
+
 
 ## 1. Objetivos do documento
 
