@@ -14,6 +14,7 @@
 6. [Gestão de riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#6-gest%C3%A3o-de-riscos)
 7. [Gestão de mudança de escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#7-gest%C3%A3o-de-mudan%C3%A7a-de-escopo)
 <p>7.1 [controle de mudanças](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#71-controle-de-mudan%C3%A7as)</p>
+
 ## Histórico da Revisão
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
