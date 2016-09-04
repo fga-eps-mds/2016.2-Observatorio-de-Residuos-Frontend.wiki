@@ -6,12 +6,7 @@
 2. [Equipe do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-equipe-do-projeto)
 3. [Processos do gerenciamento das partes interessadas do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#3-processos-do-gerenciamento-das-partes-interessadas-do-projeto)
 
-## Histórico da Revisão
-
-A política de versionamento desse documento segue o seguinte padrão: 
-* Versões 0.X - Representam o desenvolvimento do documento fora da wiki, nesse período o documento ainda está em sua versão beta, incompleto. 
-* Versão 1.0 - Representa a versão estável do documento e, consequentemente, sua postagem na wiki. 
-* Versões 1.X - As versões subsequentes representam mudanças no documento após a validação do coach. 
+## Histórico da Revisão 
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
@@ -38,6 +33,10 @@ Luiz | Desenvolvedor |Desenvolver o sistema
 
 ## 3. Processos do gerenciamento das partes interessadas do projeto
 
-![PGPI](http://i.imgur.com/Jd1g0Ju.png)
+**Identificar partes interessadas:** Identificação das partes interessadas no projeto assim como verificar seus interesses, envolvimento e impacto no sucesso do mesmo. Gerando o artefato de registro das partes interessadas.
 
+**Planejar o gerenciamento das partes interessadas:** Reuniões com as partes interessadas afim de garantir o suporte no projeto.
 
+**Gerenciar o engajamento das partes interessadas:** Comunicar e interagir com as partes interessadas para atender suas necessidades e solucionar as questões quando ocorrem.
+
+**Controlar as partes interessadas:** Monitorar as partes interessadas.
