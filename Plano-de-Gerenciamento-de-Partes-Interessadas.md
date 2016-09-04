@@ -3,7 +3,7 @@
 ## Sumário
 
 1. [Objetivos do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#1-objetivos-do-documento)
-2. [Equipe do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-equipe-do-projeto)
+2. [Papeis e responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-equipe-do-projeto)
 3. [Processos do gerenciamento das partes interessadas do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#3-processos-do-gerenciamento-das-partes-interessadas-do-projeto)
 
 ## Histórico da Revisão 
@@ -17,7 +17,7 @@
 
 Descreve como serão gerenciados todos os recursos humanos enjangados no projeto, e agrega todos os detalhes referentes aos mesmos.
 
-## 2. Equipe do Projeto
+## 2. Papeis e responsabilidades
 
 Nome | Função / Papel | Responsabilidades / Expectativas
 -----| -------------- | ------------------------------------ 
