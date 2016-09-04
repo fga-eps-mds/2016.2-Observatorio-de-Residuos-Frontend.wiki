@@ -15,9 +15,7 @@ O projeto desenvolvido neste repositório tem como objetivo criar uma aplicaçã
 
 * [Tô de olho](http://www.observatorioderesiduos.unb.br/): Onde o usuário pode identificar problemas de resíduos dispostos irregularmente em um mapa, alertando outros cidadãos.
 * [Tô contribuindo](http://www.observatorioderesiduos.unb.br/): Permite compartilhar projetos e experiências de sucesso na coleta, segregação, reutilização e reciclagem.
-* [Pontos de Entrega Voluntária](http://www.observatorioderesiduos.unb.br/): Mapa de pontos de coleta de diferentes tipos de resíduos, para descarte correto.
-
-Conheça mais em: [[Primeiros Passos]]
+* [Pontos de Entrega Voluntária](http://www.observatorioderesiduos.unb.br/): Mapa de pontos de coleta de diferentes tipos de resíduos, para descarte correto.]
 
 ##**Aplicação Web** ![Notebook](http://icons.iconarchive.com/icons/custom-icon-design/pretty-office-10/24/Laptop-icon.png)
 
