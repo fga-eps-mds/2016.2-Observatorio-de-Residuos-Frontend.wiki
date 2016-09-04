@@ -38,3 +38,6 @@ Luiz | Desenvolvedor |Desenvolver o sistema
 
 ## 3. Processos do gerenciamento das partes interessadas do projeto
 
+![PGPI](http://i.imgur.com/Jd1g0Ju.png)
+
+
