@@ -11,6 +11,7 @@ A política de versionamento desse documento segue o seguinte padrão:
 | 0.2        | 24/09/2016 | Primeira versão                                                | Jeferson        |
 | 0.3        | 30/09/2016 | Segunda versão                                                 | Jeferson        |
 | 1.0        | 31/09/2016 | Versão estável                                                 | Cauê            |
+| 1.1        | 03/09/2016 | Nova versão                                                    | Jeferson        |
 
 # Diagrama de caso de uso
-<a href="http://pt-br.tinypic.com?ref=s4qljp" target="_blank"><img src="http://i64.tinypic.com/s4qljp.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://pt-br.tinypic.com?ref=2qipvlx" target="_blank"><img src="http://i67.tinypic.com/2qipvlx.png" border="0" alt="Image and video hosting by TinyPic"></a>
