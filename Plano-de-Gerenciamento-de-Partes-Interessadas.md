@@ -3,7 +3,7 @@
 ## Sumário
 
 1. [Objetivos do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#1-objetivos-do-documento)
-2. [Papeis e responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-equipe-do-projeto)
+2. [Papeis e responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-papeis-e-responsabilidades)
 3. [Processos do gerenciamento das partes interessadas do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#3-processos-do-gerenciamento-das-partes-interessadas-do-projeto)
 
 ## Histórico da Revisão 
