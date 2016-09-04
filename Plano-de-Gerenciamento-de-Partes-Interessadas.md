@@ -33,6 +33,8 @@ Luiz | Desenvolvedor |Desenvolver o sistema
 
 ## 3. Processos do gerenciamento das partes interessadas do projeto
 
+![PGPI](http://i.imgur.com/684vTDn.png)
+
 **Identificar partes interessadas:** Identificação das partes interessadas no projeto assim como verificar seus interesses, envolvimento e impacto no sucesso do mesmo. Gerando o artefato de registro das partes interessadas.
 
 **Planejar o gerenciamento das partes interessadas:** Reuniões com as partes interessadas afim de garantir o suporte no projeto.
