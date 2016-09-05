@@ -45,23 +45,23 @@ Monitorar as partes interessadas.
 
 ## 3. Registro dos Interessados
 
-| Interessado                         | Papel no Projeto     |
-|-------------------------------------|----------------------|
-| Antônio Carvalho de Oliveira Junior | Gerente do Projeto   |
-| Cauê Mateus Oliveira                | Desenvolvedor Mobile |
-| Flávio da Costa Paixão              | Gerente do Projeto   |
-| Gabriel Viana                       | Suporte              |
-| Gustavo Vieira Braz Gonçalve        | Desenvolvedor Mobile |
-| Jeferson Alves Ferreira             | Desenvolvedor Mobile |
-| João Henrique                       | Suporte              |
-| Lucas Amoêdo                        | Gerente do Projeto   |
-| Leonardo Sagmeister de Melo         | Gerente do Projeto   |
-| Luiz Guilherme Santos da Silva      | Desenvolvedor Mobile |
-| Maria Vitória                       | Cliente              |
-| Pablo Diego da Silva                | Desenvolvedor Mobile |
-| Rodrigo Dadamos                     | Desenvolvedor Web    |
-| Talison                             | Desenvolvedor Web    |
-| Vitor Nere                          | Gerente do Projeto   |
+| Interessado                         | Equipe  | Papel no Projeto     |
+|-------------------------------------|---------|----------------------|
+| Antônio Carvalho de Oliveira Junior | MDS     | Gerente do Projeto   |
+| Cauê Mateus Oliveira                | MDS     | Desenvolvedor Mobile |
+| Flávio da Costa Paixão              | GPP     | Gerente do Projeto   |
+| Gabriel Viana                       | Coach   | Suporte              |
+| Gustavo Vieira Braz Gonçalve        | MDS     | Desenvolvedor Mobile |
+| Jeferson Alves Ferreira             | MDS     | Desenvolvedor Mobile |
+| João Henrique                       | Coach   | Suporte              |
+| Lucas Amoêdo                        | GPP     | Gerente do Projeto   |
+| Leonardo Sagmeister de Melo         | GPP     | Gerente do Projeto   |
+| Luiz Guilherme Santos da Silva      | MDS     | Desenvolvedor Mobile |
+| Maria Vitória                       | Cliente | Cliente              |
+| Pablo Diego da Silva                | MDS     | Desenvolvedor Mobile |
+| Rodrigo Dadamos                     | ---     | Desenvolvedor Web    |
+| Talison                             | ---     | Desenvolvedor Web    |
+| Vitor Nere                          | GPP     | Gerente do Projeto   |
 
 ###3.1 Poder no Projeto x Poder no Produto x Interesse x Conhecimento x Acessibilidade
 
