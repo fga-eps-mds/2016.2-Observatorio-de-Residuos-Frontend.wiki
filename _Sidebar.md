@@ -1,4 +1,4 @@
-![](https://s15.postimg.org/447xuoz5n/pirate.png)
+![Imgur](http://i.imgur.com/oz4VhZN.png)
 
 ## **Sobre**
 * [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
