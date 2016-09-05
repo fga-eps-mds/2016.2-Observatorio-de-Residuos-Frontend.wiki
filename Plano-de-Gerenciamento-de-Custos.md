@@ -2,10 +2,10 @@
 
 1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#1---objetivo-deste-documento)
 2. [Descrição do Processo de Gerência de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#2---descri%C3%A7%C3%A3o-do-processo-de-gerencia-de-custos)
-<p>2.1 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#21-planejar-o-gerenciamento-dos-custos)</p>
-<p>2.2 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#22-estimar-custos)</p>
-<p>2.3 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#23-determinar-or%C3%A7amento)</p>
-<p>2.4 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#24-controlar-os-custos)</p>
+<p>2.1 [Planejar o Gerenciamento dos Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#21-planejar-o-gerenciamento-dos-custos)</p>
+<p>2.2 [Estimar custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#22-estimar-custos)</p>
+<p>2.3 [Determinar orçamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#23-determinar-or%C3%A7amento)</p>
+<p>2.4 [ Controlar os custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#24-controlar-os-custos)</p>
 3. [Estimativa de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#3---estimativa-de-custos)
 <p>3.1 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
 <p>3.2 [Custo com Aquisições: Serviços, Equipamentos e Materiais]()</p>
