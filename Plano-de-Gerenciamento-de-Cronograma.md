@@ -148,15 +148,18 @@ Geralmente as causas de oscilações são estimativas mau feitas e recurso da eq
 
 Para padronização do controle de avanço físico das atividades do projeto, fica estabelecido o seguinte critério:
 
-| Status | Atividade                 |
-|--------|---------------------------|
-| 0%     | Não iniciada              |
-| 50%    | Iniciada e não finalizada |
-| 100%   | Concluída                 |
+| Status | Atividade                                  |
+|--------|--------------------------------------------|
+| 0%     | Não iniciada                               |
+| 20%    | Iniciada                                   |
+| 40%    | Com razoável evolução após o início        |
+| 60%    | Ligeiramente acima da metade do trabalho   |
+| 80%    | Faltando pequenos ajustes para a conclusão |
+| 100%   | Concluída                                  |
 
 ####2.7.2. Tarefas Atrasadas
 
-Em caso de atraso em alguma atividade, dependendo da gravidade, mandar uma mensagem instantanea para a equipe ou organizar reuniões emergenciais seguindo o processo estabelecido no Plano de Gerenciamento de Comunicação. Em casos assim, deverá ser definido um plano de ação de acordo com a situação da atividade.
+Em caso de atraso em alguma atividade, dependendo da gravidade, mandar uma mensagem instantânea para a equipe ou organizar reuniões emergenciais seguindo o processo estabelecido no Plano de Gerenciamento de Comunicação. Em casos assim, deverá ser definido um plano de ação de acordo com a situação da atividade.
 No caso de atividades ligadas ao caminho crítico do projeto, deverá ser feita uma reunião emergencial para tomadas de decisões que evitem ou minimizem os impactos negativos do atraso.
 
 ##3. Matriz de Responsabilidades
