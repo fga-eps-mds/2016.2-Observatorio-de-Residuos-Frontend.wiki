@@ -30,7 +30,7 @@ Descreve como serão gerenciados todos os recursos humanos enjangados no projeto
 ![PGPI](http://i.imgur.com/U7nnwHZ.png)
 
 ### 2.1 Identificar partes interessadas
-Identificação das partes interessadas no projeto assim como verificar seus interesses, envolvimento e impacto no sucesso do mesmo. Gerando o artefato de [Registro das partes interessadas]().
+Identificação das partes interessadas no projeto assim como verificar seus interesses, envolvimento e impacto no sucesso do mesmo. Gerando o artefato de Registro das partes interessadas.
 
 ### 2.2 Planejar o gerenciamento das partes interessadas
 Reuniões com as partes interessadas afim de garantir o suporte no projeto. Gerando o Planejamento das partes interessadas.
