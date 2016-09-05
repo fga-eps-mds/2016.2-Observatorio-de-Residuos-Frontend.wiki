@@ -2,6 +2,10 @@
 
 1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#1---objetivo-deste-documento)
 2. [Descrição do Processo de Gerência de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#2---descri%C3%A7%C3%A3o-do-processo-de-gerencia-de-custos)
+<p>2.1 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
+<p>2.2 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
+<p>2.3 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
+<p>2.4 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
 3. [Estimativa de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#3---estimativa-de-custos)
 <p>3.1 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
 <p>3.2 [Custo com Aquisições: Serviços, Equipamentos e Materiais]()</p>
@@ -27,10 +31,14 @@ O gerenciamento dos custos gira em torno do custo de todos os recursos necessár
 
 ![](http://i.imgur.com/ebi0zGD.png)
 
-* Planejar o Gerenciamento dos Custos:  Estabelece todas as políticas, procedimentos e documentação necessária, com o objetivo de planejar, gerenciar, executar e controlar os custos do projeto. Gerando como artefato o Plano de Gerenciamento de custos.
-* Estimar custos: Atividade de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade. Gerando como artefato a estimativa de custos.
-* Determinar orçamento: Atividade em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
-* Controlar os custos: Atividade de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos. Dentro dessa atividade realiza-se analise de desempenho e gerência do valor agregado, gerando como artefato o desempenho do trabalho e a previsões de custos. Quando algum tipo de mudança é identificada, uma solicitação de mudança é realizado e caso aprovado é realizado uma nova estimativa de custos.
+### 2.1 Planejar o Gerenciamento dos Custos
+Estabelecer todas as políticas, procedimentos e documentação necessária, com o objetivo de planejar, gerenciar, executar e controlar os custos do projeto. Gerando como artefato o Plano de Gerenciamento de custos.
+### 2.2 Estimar custos
+Atividade de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade. Gerando como artefato a estimativa de custos.
+###2.3 Determinar orçamento
+Atividade em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
+###2.4 Controlar os custos
+Atividade de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos. Dentro dessa atividade realiza-se analise de desempenho e gerência do valor agregado, gerando como artefato o desempenho do trabalho e a previsões de custos. Quando algum tipo de mudança é identificada, uma solicitação de mudança é realizado e caso aprovado é realizado uma nova estimativa de custos.
 
 ## 3.	Estimativa de Custos
 O processo de estimar os custos do projeto envolve analisar os custos de todas as atividades executadas no projeto, dentro do espaço de tempo previsto, considerando os fatores que influenciam seu custo, como recursos humanos, serviços, equipamentos e materiais.
