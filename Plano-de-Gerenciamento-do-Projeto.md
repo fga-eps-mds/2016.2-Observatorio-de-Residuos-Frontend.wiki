@@ -1,10 +1,10 @@
 # Plano de Gerenciamento do Projeto
 
 ## Sumário
-1. [Objetivos deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#1-objetivos-deste-documento)
+1. [Objetivos deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#1-objetivos-deste-documento)
 2. [Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#2-escopo)
 <p>2.1. [Declaração do escopo do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#21-declara%C3%A7%C3%A3o-de-escopo-do-projeto)</p>
-<p>2.3. [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#4-custos)</p>
+<p>2.3. [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#22-estrutura-anal%C3%ADtica-do-projeto)</p>
 3. [Prazo do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#3-prazo-do-projeto)
 4. [Progresso do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#4-progresso-do-projeto)
 5. [Gestão de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#5-gest%C3%A3o-de-comunica%C3%A7%C3%A3o)
