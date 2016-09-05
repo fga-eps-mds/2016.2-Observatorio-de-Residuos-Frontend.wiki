@@ -38,7 +38,7 @@ Permitir a participação da sociedade no controle de descarte de resíduos e ca
 ##3. Prazo do projeto
 O prazo do projeto é completá-lo até o marco final do mesmo, no qual se encerra no dia da segunda Release, dia 28 de novembro do mesmo ano de início do projeto. Os principais marcos, documentos e fases presentes na EAP estão presentes no cronograma do projeto, seguindo de suas respectivas atividades relacionadas e datas de início e fim.
 
-Informações detalhadas de todas as atividades como recursos, sequenciamento e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma)
+Informações detalhadas de todas as atividades como recursos, sequenciamento e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#4-cronograma)
 
 ##4. Progresso do Projeto
 Será medido através do gerenciamento do valor agregado e seus indicadores de prazo e custo e semáforos para indicar o progresso do projeto.
