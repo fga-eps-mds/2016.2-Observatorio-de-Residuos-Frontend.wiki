@@ -13,7 +13,7 @@
 <p>2.7.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#272-tarefas-atrasadas)</p>
 3. [Matriz de Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#3-matriz-de-responsabilidades)
 4. [Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#4-cronograma)
-<p>4.1. [Caminho Crítico do Projeto]()</p>
+<p>4.1. [Caminho Crítico do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#41-caminho-cr%C3%ADtico-do-projeto)</p>
 
 ## Histórico da Revisão
 
@@ -254,6 +254,7 @@ A tabela a seguir mostra todos atividades do projeto relacionadas com suas respe
 
 Abaixo pode-se visualizar o fluxo de atividades gerado pela ferramenta Gantter.
 
+[Clique aqui para visualizar amplificado](http://i.imgur.com/xtSue4R.png)
 ![](http://i.imgur.com/xtSue4R.png)
 
 ###4.1. Caminho Crítico do Projeto
