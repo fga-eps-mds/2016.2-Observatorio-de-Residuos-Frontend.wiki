@@ -25,11 +25,12 @@ Segundo o PMBOK, o gerenciamento dos custos do projeto envolve planejar, estimar
 
 O gerenciamento dos custos gira em torno do custo de todos os recursos necessários para completar as atividades do projeto. Tendo como base o PMBOK, foram definidos as seguinte atividades para garantir a gerência dos custos:
 
-![](http://i.imgur.com/mHcSyPY.png)
+![](http://i.imgur.com/ebi0zGD.png)
 
-* Estimar custos: Processo de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade.
-* Determinar orçamento: Processo em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
-* Controlar os custos: Processo de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos.
+* Planejar o Gerenciamento dos Custos:  Estabelece todas as políticas, procedimentos e documentação necessária, com o objetivo de planejar, gerenciar, executar e controlar os custos do projeto. Gerando como artefato o Plano de Gerenciamento de custos.
+* Estimar custos: Atividade de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade. Gerando como artefato a estimativa de custos.
+* Determinar orçamento: Atividade em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
+* Controlar os custos: Atividade de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos. Dentro dessa atividade realiza-se analise de desempenho e gerência do valor agregado, gerando como artefato o desempenho do trabalho e a previsões de custos. Quando algum tipo de mudança é identificada, uma solicitação de mudança é realizado e caso aprovado é realizado uma nova estimativa de custos.
 
 ## 3.	Estimativa de Custos
 O processo de estimar os custos do projeto envolve analisar os custos de todas as atividades executadas no projeto, dentro do espaço de tempo previsto, considerando os fatores que influenciam seu custo, como recursos humanos, serviços, equipamentos e materiais.
