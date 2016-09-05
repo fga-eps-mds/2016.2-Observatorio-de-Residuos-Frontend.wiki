@@ -21,7 +21,7 @@
 O presente documento possui como principal tarefa realizar a descrição de todos os papéis envolvidos com o desenvolvimento do projeto, bem como suas respectivas responsabilidades e relações hierárquicas. Além disso, deverá também fornecer informações do modelo de mobilização pessoal, dos processos de recursos humanos e das necessidades de treinamento envolvidos no projeto.
 
 ## 2. Processos de recursos humanos
-	No presente projeto, serão utilizados os seguintes processos de recursos humanos:
+No presente projeto, serão utilizados os seguintes processos de recursos humanos:
 
 ![](http://i.imgur.com/VSd6yBx.png)
 
