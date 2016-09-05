@@ -35,12 +35,19 @@ Luiz | Desenvolvedor |Desenvolver o sistema
 
 ## 3. Processos do gerenciamento das partes interessadas do projeto
 
-![PGPI](http://i.imgur.com/Hi73FPa.png)
+![PGPI](http://i.imgur.com/U7nnwHZ.png)
 
-**Identificar partes interessadas:** Identificação das partes interessadas no projeto assim como verificar seus interesses, envolvimento e impacto no sucesso do mesmo. Gerando o artefato de registro das partes interessadas.
+### 3.1 Identificar partes interessadas
+Identificação das partes interessadas no projeto assim como verificar seus interesses, envolvimento e impacto no sucesso do mesmo. Gerando o artefato de [Registro das partes interessadas]().
 
-**Planejar o gerenciamento das partes interessadas:** Reuniões com as partes interessadas afim de garantir o suporte no projeto.
+### 3.2 Planejar o gerenciamento das partes interessadas
+Reuniões com as partes interessadas afim de garantir o suporte no projeto. Gerando o Planejamento das partes interessadas.
 
-**Gerenciar o engajamento das partes interessadas:** Comunicar e interagir com as partes interessadas para atender suas necessidades e solucionar as questões quando ocorrem.
+### 3.3 Gerenciar o engajamento das partes interessadas:
+Comunicar e interagir com as partes interessadas para atender suas necessidades e solucionar as questões quando ocorrem. Pode haver mudanças durante essa atividade, caso ocorra deverá ser atualizada o Registro das partes interessadas.
 
-**Controlar as partes interessadas:** Monitorar as partes interessadas.
+### 3.4 Controlar as partes interessadas
+Monitorar as partes interessadas.
+
+
+
