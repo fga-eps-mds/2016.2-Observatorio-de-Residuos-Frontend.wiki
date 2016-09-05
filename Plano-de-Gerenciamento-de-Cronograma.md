@@ -13,7 +13,7 @@
 <p>2.7.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#272-tarefas-atrasadas)</p>
 3. [Matriz de Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#3-matriz-de-responsabilidades)
 4. [Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#4-cronograma)
-<p>4.1. [Gráfico de Gantter](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#41-gr%C3%A1fico-de-gantter)</p>
+<p>4.1. [Caminho Crítico do Projeto]()</p>
 
 ## Histórico da Revisão
 
@@ -141,8 +141,7 @@ O cronograma do projeto foi desenvolvido a partir da análise da saída da ativi
 | Planejamento - Iteração 1 | 22/08/2016 | Empresa Terceirizada                           |
 | Planejamento - Iteração 2 | 28/08/2016 | Empresa Terceirizada                           |
 | Planejamento - Iteração 3 | 28/11/2014 | Equipes dos postos de coleta                   |
-|                           |            |                                                |
-| Entrega                   | 25/09/2016 | Equipes de Desenvolvimento e Gestão do Projeto |
+| Entrega - Iteração 1      | 25/09/2016 | Equipes de Desenvolvimento e Gestão do Projeto |
 | Documento final           | 06/12/2014 | Gerente de Projeto                             |
 
 ###2.7. Controlar Cronograma
@@ -177,9 +176,10 @@ No caso de atividades ligadas ao caminho crítico do projeto, deverá ser feita 
 | Análise de variação                                 | R   | I   | I       |
 
 ##4. Cronograma
-Em breve
-###4.1. Gráfico de Gantter
-Como complemento do cronograma acima. A seguir pode-se visualizar o Gráfico de Gantt, que permite a visualização das dependências entre as atividades e caminho crítico do projeto.
 
-Em breve
+###4.1. Caminho Crítico do Projeto
+
+Como complemento do cronograma acima. O diagrama a seguir permite a visualização do caminho crítico do projeto.
+
+![](http://i.imgur.com/4uaPx5h.png)
 
