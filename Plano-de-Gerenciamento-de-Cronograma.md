@@ -254,7 +254,7 @@ A tabela a seguir mostra todos atividades do projeto relacionadas com suas respe
 
 Abaixo pode-se visualizar o fluxo de atividades gerado pela ferramenta Gantter.
 
-
+![](http://i.imgur.com/xtSue4R.png)
 
 ###4.1. Caminho Crítico do Projeto
 
