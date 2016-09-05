@@ -6,7 +6,6 @@
 <p>2.1. [Declaração do escopo do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#21-declara%C3%A7%C3%A3o-de-escopo-do-projeto)</p>
 <p>2.3. [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto/_edit#4-custos)</p>
 3. [Prazo do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#3-prazo-do-projeto)
-<p>3.1. [Cronograma do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#31-cronograma-do-projeto)</p>
 4. [Progresso do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#4-progresso-do-projeto)
 5. [Gestão de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#5-gest%C3%A3o-de-comunica%C3%A7%C3%A3o)
 <p>5.1. [Processos e procedimentos de gerenciamento de comunicação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#51-processo-e-procedimentos-de-gerenciamento-de-comunica%C3%A7%C3%B5es)</p>
@@ -38,10 +37,6 @@ Permitir a participação da sociedade no controle de descarte de resíduos e ca
 
 ##3. Prazo do projeto
 O prazo do projeto é completá-lo até o marco final do mesmo, no qual se encerra no dia da segunda Release, dia 28 de novembro do mesmo ano de início do projeto. Os principais marcos, documentos e fases presentes na EAP estão presentes no cronograma do projeto, seguindo de suas respectivas atividades relacionadas e datas de início e fim.
-
-###3.1. Cronograma do projeto
-O cronograma abaixo indica os marcos principais do projeto
-![CronogramaAtual](http://i.imgur.com/n8u36Cn.png)
 
 Informações detalhadas de todas as atividades como recursos, sequenciamento e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma)
 
