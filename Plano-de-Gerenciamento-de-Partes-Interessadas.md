@@ -9,6 +9,8 @@
 <p>2.3. [Gerenciar o engajamento das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#33-gerenciar-o-engajamento-das-partes-interessadas)</p>
 <p>2.4. [Controlar as partes interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#34-controlar-as-partes-interessadas)</p>
 3. [Papeis e responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-papeis-e-responsabilidades)
+<p>3.1. [Poder no Projeto x Poder no Produto x Interesse x Conhecimento x Acessibilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#31-poder-no-projeto-x-poder-no-produto-x-interesse-x-conhecimento-x-acessibilidade)</p>
+<p>3.2. [Tratamento aos Interessado: Poder x Interesse](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#31-tratamento-aos-interessado-poder-x-interesse)</p>
 
 ## Histórico da Revisão 
 
@@ -59,7 +61,7 @@ Monitorar as partes interessadas.
 | Talison                             | Desenvolvedor Web    |
 | Vitor Nere                          | Gerente do Projeto   |
 
-###3.1 Poder no PROJETO x Poder no Produto x Interesse x Conhecimento x Acessibilidade
+###3.1 Poder no Projeto x Poder no Produto x Interesse x Conhecimento x Acessibilidade
 
 ![](http://i.imgur.com/Fcu95ov.png)
 
