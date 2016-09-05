@@ -8,7 +8,7 @@
 <p>2.2. [ Planejar o gerenciamento das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#32-planejar-o-gerenciamento-das-partes-interessadas)</p>
 <p>2.3. [Gerenciar o engajamento das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#33-gerenciar-o-engajamento-das-partes-interessadas)</p>
 <p>2.4. [Controlar as partes interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#34-controlar-as-partes-interessadas)</p>
-3. [Papeis e responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-papeis-e-responsabilidades)
+3. [Registro dos Interessado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-registro-dos-interessados)
 <p>3.1. [Poder no Projeto x Poder no Produto x Interesse x Conhecimento x Acessibilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#31-poder-no-projeto-x-poder-no-produto-x-interesse-x-conhecimento-x-acessibilidade)</p>
 <p>3.2. [Tratamento aos Interessado: Poder x Interesse](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#31-tratamento-aos-interessado-poder-x-interesse)</p>
 
@@ -20,6 +20,8 @@
 |0.2         | 03/09/2016 | Objetivos, Equipe do projeto                                   | Flávio          |
 |1.0         | 04/09/2016 | Formatação e Postagem na Wiki                                  | Flávio e Antonio|
 |1.1         | 04/09/2016 | Processos do gerenciamento das partes interessadas do projeto  | Flávio          |
+|1.2         | 05/09/2016 | Registro dos Interessados, gráficos  | Antonio          |
+
 
 ## 1. Objetivos do documento
 
@@ -41,7 +43,7 @@ Comunicar e interagir com as partes interessadas para atender suas necessidades 
 ### 2.4 Controlar as partes interessadas
 Monitorar as partes interessadas.
 
-## 3. Papeis e responsabilidades
+## 3. Registro dos Interessados
 
 | Interessado                         | Papel no Projeto     |
 |-------------------------------------|----------------------|
