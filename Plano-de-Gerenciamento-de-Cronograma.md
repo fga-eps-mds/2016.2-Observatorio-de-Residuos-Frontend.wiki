@@ -172,14 +172,14 @@ No caso de atividades ligadas ao caminho crítico do projeto, deverá ser feita 
 
 ##4. Cronograma
 
-A tabela a seguir mostra todos atividades do projeto relacionadas com suas respectivas datas de inicio, termino, predecessor e responsável. Essa tabela foi extraída do Gantter.
+A tabela a seguir mostra todos atividades do projeto relacionadas com suas respectivas datas de inicio, término, predecessor e responsável. Essa tabela foi extraída do Gantter.
 
-| ID | Rastreabilidade | Nome da Atividade                                | Data de Inico | Dara de Término | Predecessor    | Envolvidos                                                                   |
+| ID | WBS | Nome da Atividade                                | Data de Inicio | Dara de Término | Predecessor    | Envolvidos                                                                   |
 |----|-----------------|--------------------------------------------------|---------------|-----------------|----------------|------------------------------------------------------------------------------|
-| 1  | 1               | Observatório de Resíduos                         | 08/08/2016    | 25/09/2016      | ---            | ---                                                                          |
-| 2  | 1.1             | Primeira Release                                 | 08/08/2016    | 25/09/2016      | ---            | ---                                                                          |
-| 3  | 1.1.1           | Inicialização                                    | 08/08/2016    | 14/08/2016      | ---            | ---                                                                          |
-| 4  | 1.1.1.1         | Iteração 1                                       | 08/08/2016    | 14/08/2016      | ---            | ---                                                                          |
+| 1  | 1               | **Observatório de Resíduos**                         | 08/08/2016    | 25/09/2016      | ---            | ---                                                                          |
+| 2  | 1.1             | **Primeira Release**                                 | 08/08/2016    | 25/09/2016      | ---            | ---                                                                          |
+| 3  | 1.1.1           | **Inicialização**                                    | 08/08/2016    | 14/08/2016      | ---            | ---                                                                          |
+| 4  | 1.1.1.1         | **Iteração 1**                                       | 08/08/2016    | 14/08/2016      | ---            | ---                                                                          |
 | 5  | 1.1.1.1.1       | Viabilidade do Projeto                           | 08/08/2016    | 10/08/2016      | ---            | Vitor,Flávio,Lucas,Antonio,Luiz                                              |
 | 6  | 1.1.1.1.2       | Abertura do projeto                              | 10/08/2016    | 10/08/2016      | 5              | Leonardo,Vitor,Flávio,Lucas,Antonio,Cauê,Luiz,Gustavo,Jeferson,Pablo         |
 | 7  | 1.1.1.1.3       | Definir Tecnologia                               | 10/08/2016    | 11/08/2016      | 6              | Leonardo,Vitor,Flávio,Lucas,Antonio,Cauê,Luiz,Gustavo,Jeferson,Pablo         |
@@ -188,8 +188,8 @@ A tabela a seguir mostra todos atividades do projeto relacionadas com suas respe
 | 10 | 1.1.1.1.6       | Cronograma Preliminar do Projeto                 | 13/08/2016    | 14/08/2016      | 8              | Leonardo,Vitor,Flávio,Lucas,Antonio                                          |
 | 11 | 1.1.1.1.7       | Reunião de validação de requisitos               | 13/08/2016    | 14/08/2016      | 8,9            | Leonardo,Vitor,Flávio,Lucas                                                  |
 | 12 | 1.1.1.1.8       | Reunião Alinhamento 1                            | 14/08/2016    | 14/08/2016      | 11             | Leonardo,Vitor,Flávio,Lucas,Antonio,Cauê,Luiz,Gustavo,Jeferson,Pablo         |
-| 13 | 1.1.2           | Planejamento                                     | 15/08/2016    | 09/09/2016      | ---            | ---                                                                          |
-| 14 | 1.1.2.1         | Iteração 1                                       | 15/08/2016    | 22/08/2016      | ---            | ---                                                                          |
+| 13 | 1.1.2           | **Planejamento**                                     | 15/08/2016    | 09/09/2016      | ---            | ---                                                                          |
+| 14 | 1.1.2.1         | **Iteração 1**                                       | 15/08/2016    | 22/08/2016      | ---            | ---                                                                          |
 | 15 | 1.1.2.1.1       | Elaborar EAP                                     | 15/08/2016    | 16/08/2016      | 11             | Leonardo,Vitor,Flávio,Lucas,Antonio                                          |
 | 16 | 1.1.2.1.2       | Plano de Gerenciamento de Projeto                | 16/08/2016    | 20/08/2016      | 11,15          | Leonardo,Vitor,Flávio,Lucas,Antonio                                          |
 | 17 | 1.1.2.1.3       | Documento de Visão                               | 16/08/2016    | 21/08/2016      | 11             | Cauê,Luiz,Gustavo,Jeferson,Pablo                                             |
@@ -197,7 +197,7 @@ A tabela a seguir mostra todos atividades do projeto relacionadas com suas respe
 | 19 | 1.1.2.1.5       | Reunião Alinhamento 2                            | 20/08/2016    | 20/08/2016      | 16,18          | Leonardo,Vitor,Flávio,Lucas,Antonio,Cauê,Luiz,Gustavo,Jeferson,Pablo         |
 | 20 | 1.1.2.1.6       | Validação dos Documentos de MDS                  | 21/08/2016    | 22/08/2016      | 19             | Leonardo,Flávio                                                              |
 | 21 | 1.1.2.1.7       | Validação Documentação GPP                       | 21/08/2016    | 22/08/2016      | 19             | Vitor,Antonio                                                                |
-| 22 | 1.1.2.2         | Iteração 2                                       | 22/08/2016    | 30/08/2016      | ---            | ---                                                                          |
+| 22 | 1.1.2.2         | **Iteração 2**                                       | 22/08/2016    | 30/08/2016      | ---            | ---                                                                          |
 | 23 | 1.1.2.2.1       | Plano de Gerenciamento de Recursos Humanos       | 22/08/2016    | 25/08/2016      | 16             | Leonardo                                                                     |
 | 24 | 1.1.2.2.2       | Plano de Gerenciamento de Comunicação            | 22/08/2016    | 25/08/2016      | 16             | Lucas                                                                        |
 | 25 | 1.1.2.2.3       | Plano de Gerenciamento de Partes Interessadas    | 22/08/2016    | 25/08/2016      | 16             | Vitor                                                                        |
@@ -210,7 +210,7 @@ A tabela a seguir mostra todos atividades do projeto relacionadas com suas respe
 | 32 | 1.1.2.2.10      | Validação Documentação GPP                       | 27/08/2016    | 28/08/2016      | ---            | Vitor,Flávio                                                                 |
 | 33 | 1.1.2.2.11      | Desenvolver Tutoriais da Tecnologia              | 27/08/2016    | 28/08/2016      | ---            | Lucas                                                                        |
 | 34 | 1.1.2.2.12      | Dojo de Ionic                                    | 27/08/2016    | 28/08/2016      | ---            | Leonardo,Vitor,Flávio,Lucas,Antonio,Cauê,Luiz,Gustavo,Jeferson,Pablo         |
-| 35 | 1.1.2.3         | Iteração 3                                       | 27/08/2016    | 09/09/2016      | ---            | ---                                                                          |
+| 35 | 1.1.2.3         | **Iteração 3**                                       | 27/08/2016    | 09/09/2016      | ---            | ---                                                                          |
 | 36 | 1.1.2.3.1       | Especificação Suplementar                        | 27/08/2016    | 28/08/2016      | 17             | Luiz,Gustavo                                                                 |
 | 37 | 1.1.2.3.2       | Elaborar Matriz de Rastreabilidade de Requisitos | 27/08/2016    | 28/08/2016      | ---            | Flávio,Lucas,Antonio                                                         |
 | 38 | 1.1.2.3.3       | Plano de Gerenciamento de Aquisições             | 27/08/2016    | 29/08/2016      | 16,27          | Antonio                                                                      |
@@ -226,8 +226,8 @@ A tabela a seguir mostra todos atividades do projeto relacionadas com suas respe
 | 48 | 1.1.2.3.13      | Reunião Alinhamento 4                            | 02/09/2016    | 02/09/2016      | 45             | Leonardo,Vitor,Flávio,Lucas,Antonio,Cauê,Luiz,Gustavo,Jeferson,Pablo         |
 | 49 | 1.1.2.3.14      | Validação dos Documentos de MDS                  | 02/09/2016    | 03/09/2016      | ---            | Leonardo,Flávio                                                              |
 | 50 | 1.1.2.3.15      | Validação Documentação GPP                       | 02/09/2016    | 03/09/2016      | ---            | Lucas,Antonio                                                                |
-| 51 | 1.1.3           | Desenvolvimento                                  | 04/09/2016    | 20/09/2016      | ---            | ---                                                                          |
-| 52 | 1.1.3.1         | Iteração 1                                       | 04/09/2016    | 20/09/2016      | ---            | ---                                                                          |
+| 51 | 1.1.3           | **Desenvolvimento**                                  | 04/09/2016    | 20/09/2016      | ---            | ---                                                                          |
+| 52 | 1.1.3.1         | **Iteração 1**                                       | 04/09/2016    | 20/09/2016      | ---            | ---                                                                          |
 | 53 | 1.1.3.1.1       | Criar Cadastro                                   | 04/09/2016    | 06/09/2016      |                | Cauê,Luiz                                                                    |
 | 54 | 1.1.3.1.2       | Fazer Login                                      | 04/09/2016    | 06/09/2016      | 48             | Leonardo,Gustavo,Jeferson                                                    |
 | 55 | 1.1.3.1.3       | Preparar ambiente para Release 2 - Parte 1       | 04/09/2016    | 06/09/2016      | ---            | Vitor,Flávio,Lucas                                                           |
@@ -246,8 +246,8 @@ A tabela a seguir mostra todos atividades do projeto relacionadas com suas respe
 | 68 | 1.1.3.1.16      | Denunciar incidentes - Tô de olho                | 16/09/2016    | 18/09/2016      | 60,64,65       | Cauê,Gustavo                                                                 |
 | 69 | 1.1.3.1.17      | Finalizar / Editar incidente - Tô de olho        | 18/09/2016    | 20/09/2016      | 60,64,65       | Luiz,Pablo                                                                   |
 | 70 | 1.1.3.1.18      | Refinamento de layout                            | 18/09/2016    | 20/09/2016      | 60,64,65       | Cauê,Jeferson                                                                |
-| 71 | 1.1.4           | Entrega                                          | 20/09/2016    | 25/09/2016      | ---            | ---                                                                          |
-| 72 | 1.1.4.1         | Iteração 1                                       | 20/09/2016    | 25/09/2016      | ---            | ---                                                                          |
+| 71 | 1.1.4           | **Entrega**                                          | 20/09/2016    | 25/09/2016      | ---            | ---                                                                          |
+| 72 | 1.1.4.1         | **Iteração 1**                                       | 20/09/2016    | 25/09/2016      | ---            | ---                                                                          |
 | 73 | 1.1.4.1.1       | Publicação da aplicação                          | 20/09/2016    | 22/09/2016      | 66,7           | Vitor,Lucas,Cauê,Gustavo,Pablo                                               |
 | 74 | 1.1.4.1.2       | Preparação para Entrega                          | 20/09/2016    | 22/09/2016      | ---            | Leonardo,Flávio,Antonio,Luiz,Jeferson                                        |
 | 75 | 1.1.4.1.3       | Entrega                                          | 24/09/2016    | 25/09/2016      | 73,74          | Leonardo,Vitor,Flávio,Lucas,Antonio,Cauê,Luiz,Gustavo,Jeferson,Pablo         |
