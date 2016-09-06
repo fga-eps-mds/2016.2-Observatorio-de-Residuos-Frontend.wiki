@@ -33,7 +33,6 @@ O PMBOK define o Plano de Gerenciamento do Tempo como item necessário para real
 
 ![](http://i.imgur.com/9bMEcB8.png)
 
-
 ###2.1. Planejar o Gerenciamento do Cronograma
 
 O objetivo do planejar o gerenciamento do cronograma é estabelecer políticas, os procedimentos e documentação necessária para planejar, desenvolver, gerenciar, executar e controlar o cronograma do projeto. Essa atividade gera o plano de gerenciamento de cronograma.
@@ -41,6 +40,7 @@ O objetivo do planejar o gerenciamento do cronograma é estabelecer políticas, 
 ###2.2. Definir Atividades
 
 Para a identificação preliminar das atividades teve-se com base o documento de escopo, que especifica as entregas do projeto. A partir dele, coletou-se dados a partir da EAP, com o objetivo de maior assertividade e confiabilidade, por meio da decomposição dos pacotes de trabalho da EAP para poder extrair as atividades. Essa atividade gera a primeira versão do documento de atividades.
+[Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Atividades) para visualizar as atividades 
 
 ###2.3. Sequenciar Atividades
 
