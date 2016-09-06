@@ -85,6 +85,8 @@ Abaixo pode-se visualizar o fluxo de atividades gerado pela ferramenta Gantter.
 
 ### Versões Anteriores do Projeto
 
-[Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkeVRfbjlwVU1CVkE) para visualizar a Versão 3.0 do Cronograma
-[Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkUHllOWZJb3JWcEU) para visualizar a Versão 2.0 do Cronograma
-[Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkR1ZXQXVkZzVqN3c) para visualizar a Versão 1.0 do Cronograma
+[Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkeVRfbjlwVU1CVkE) para visualizar a Versão 3.0 do Cronograma.
+
+[Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkUHllOWZJb3JWcEU) para visualizar a Versão 2.0 do Cronograma.
+
+[Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkR1ZXQXVkZzVqN3c) para visualizar a Versão 1.0 do Cronograma.
