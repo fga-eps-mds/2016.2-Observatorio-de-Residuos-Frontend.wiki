@@ -5,7 +5,7 @@
 
 * [1.2 Escopo](#12-escopo)
 
-* [1.3 Definições, Acrônimos e Abreviações](#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
+* [1.3 Definições, Acrônimos e Abreviações] (#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
 
 * [1.4 Referências](#14-refer%C3%AAncias)
 
@@ -27,19 +27,19 @@
 
 * [5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)
 
-[[6. Visão de Processos]](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-processos)
+[6. Visão de Processos] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-processos)
 
 [7. Visão de Implantação](#7-vis%C3%A3o-de-implanta%C3%A7%C3%A3o)
 
-[[8. Visão de Implementação]](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#8-vis%C3%A3o-da-implementa%C3%A7%C3%A3o)
+[8. Visão de Implementação] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#8-vis%C3%A3o-da-implementa%C3%A7%C3%A3o)
 
-* [[8.1 Visão Geral]](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#81-vis%C3%A3o-geral)
+* [8.1 Visão Geral](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#81-vis%C3%A3o-geral)
 
-* [[8.2 Camadas]](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#82-camadas)
+* [8.2 Camadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#82-camadas)
 
-[[9. Visão de Dados]](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#9-vis%C3%A3o-de-dados)
+[9. Visão de Dados](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#9-vis%C3%A3o-de-dados)
 
-[[10. Tamanho e Desempenho]](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#10-tamanho-e-desempenho)
+[10. Tamanho e Desempenho](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#10-tamanho-e-desempenho)
 
 [11. Qualidade](#11-qualidade)
 
