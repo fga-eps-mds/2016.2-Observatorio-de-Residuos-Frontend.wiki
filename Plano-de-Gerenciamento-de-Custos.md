@@ -15,7 +15,7 @@
 7. [Resultados do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#7---resultados-do-projeto)
 
 ## Histórico de Revisão
-
+[Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
 | Data       | Versão | Descrição                                                                                                                                                                         | Autor            |
 |------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
 | 29/08/2016 | 0.1  | Objetivo deste documento, descrição do processo de gerência de custos, estimativa de custos, definir orçamento, controlar custos, interpretação dos custos, resultados do projeto | Antonio Carvalho |
