@@ -55,7 +55,10 @@ Controle de Qualidade
    
 | Cód. EAP | Entrega | Critérios de aceitação | Quando será verificado |
 | ---      | ---     | ---                    | ---                    |
-| 4.1      | Tô de Olho | 1. 100% dos casos de uso definidos para o sistema desenvolvidos. 2. Zero erros gramaticais nas tela de usuário. 3. Todos os testes unitários passando. 4. Cobertura de teste no mínimo em 30%. |Ao término do desenvolvimento da Release 1 |
+| 4.1      | Tô de Olho | 1. 100% dos casos de uso definidos para o sistema desenvolvidos.  
+2. Zero erros gramaticais nas tela de usuário.  
+3. Todos os testes unitários passando.  
+4. Cobertura de teste no mínimo em 30%. |Ao término do desenvolvimento da Release 1 |
 6.1
 Tô Contribuindo
 1.                  100% dos casos de uso definidos para o sistema desenvolvidos.
