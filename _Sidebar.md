@@ -26,7 +26,7 @@
 * [[Plano de Gerenciamento de Recursos Humanos]]
 * [[Plano de Gerenciamento de Comunicações]]
    * [[Primeira Reunião de Alinhamento GPP/MDS]] 
-   * [[Segunda Reunião de Alinhamento GPP/MDS 1ª Parte]] 
+   * [Segunda Reunião de Alinhamento GPP/MDS 1ª Parte](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Segunda-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AAParte)
    * [[Primeira Reunião com o Cliente]] 
    * [[Segunda Reunião de Alinhamento GPP/MDS 2ª Parte]] 
    * [[Segunda Reunião com o Cliente]] 
