@@ -42,7 +42,7 @@ O prazo do projeto é completá-lo até o marco final do mesmo, no qual se encer
 Informações detalhadas de todas as atividades como recursos, sequenciamento e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#4-cronograma)
 
 ##4. Progresso do Projeto
-Será medido através do gerenciamento do valor agregado e seus indicadores de prazo e custo e semáforos para indicar o progresso do projeto.
+Será medido através do gerenciamento do valor agregado para a estimar a duração de cada atividade presente no projeto. Mais informações acerca da estimativa de duração do projeto estão no [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#25-estimar-dura%C3%A7%C3%A3o)
 
 ##5. Gestão de Comunicação 
 As comunicação do projeto entre os gerentes do projeto, a equipe de desenvolvimento e as outras partes interessadas são planejadas, monitoradas e controladas, as mesmas são descritas no processo do gerenciamento de comunicações levantado para 
@@ -62,11 +62,11 @@ Informações detalhadas acerca do processo de gerenciamento de comunicações d
 |Google Sheets     |Ferramenta para a criação e edição de planilhas, com a possibilidade de edição simultânea por parte de vários membros. Há uma ferramenta de bate-papo que pode ser utilizada para a comunicação instantânea entre os membros da equipe trabalhando em um mesmo documento.|
 |Google Drive      |Ferramenta de armazenamento em nuvem, utilizada para divulgar informações pertinentes aos gerentes, ao time de desenvolvimento ou à ambas as partes.|
 |Google Hangouts   |Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente.|
-|WhatsApp          | Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.|
+|WhatsApp          |Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.|
+|Slack             |Aplicativo mobile de comunicação textual instantânea, utilizado num primeiro momento do projeto para troca de mensagens rápidas. Para criar um hábito de utilizar está ferramenta que será bastante demandada durante a segunda etapa do projeto.|
 
 ##6. Gestão de riscos
-
-
+O controle dos risco levantados para esse projeto garantido tando pelos gestores do projeto quanto pelos desenvolvedores dos mesmo, onde a equipe de gerencia do projeto após a identificação dos riscos, planeja a gestão de riscos, coordenar ações para prevenção de riscos, auxiliar a equipe do projeto a se recuperar de um risco de impacto negativo. A equipe de desenvolvimento garante a qualidade do produto, mantém um bom nível de desempenho do produto, contornar riscos relacionado ao nível técnico do trabalho.
 
 ##7. Gestão de mudança de escopo
 Mudanças no escopo são esperadas no projeto, uma avaliação prévia dos impactos causados por essas mudanças deverá ser feito afim de administrá-las ao decorrer do projeto. O monitoramento e analise dos impactos das mudanças no escopo serão efetuados de acordo com as fases do ciclo de vida do projeto, sendo essas as fases de iniciação, planejamento e execução. 
