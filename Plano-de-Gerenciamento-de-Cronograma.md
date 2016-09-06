@@ -43,14 +43,13 @@ Para a identificação preliminar das atividades teve-se com base o documento de
 
 ###2.3. Sequenciar Atividades
 
-O documento de atividades gerado na atividade anterior serve de insumo para essa. Nessa atividade as atividades são sequencias de acordo com necessidades identificadas, como por exemplo, a dependência entre eles e a fase de realização do mesmo. Essa atividade geral como saída o documento de atividades sequenciados. As atividades sequenciadas pode ser visualizadas no item 4 desse documento.
-
+O documento de atividades gerado na atividade anterior serve de insumo para essa. Nessa atividade as atividades são sequencias de acordo com necessidades identificadas, como por exemplo, a dependência entre eles e a fase de realização do mesmo. Essa atividade geral como saída o documento de atividades sequenciados. Essa atividade atualiza o documento de atividades.
 
 [Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Atividades) para visualizar o artefato Atividades. 
 
 ###2.4. Estimar Recurso
 
-Essa atividade visa estimar todos os recursos necessários para a execução de cada atividade criada e sequenciada anteriormente no documento de atividades, determinando elemento como o tipo e a quantidade de material, pessoas, equipamentos e/ou suprimentos. As recurso humano necessário para cada atividade pode ser visualizadas no item 4 desse documento.
+Essa atividade visa estimar todos os recursos necessários para a execução de cada atividade criada e sequenciada anteriormente no documento de atividades, determinando elemento como o tipo e a quantidade de material, pessoas, equipamentos e/ou suprimentos. Essa atividade atualiza o documento de atividades.
 
 [Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Atividades) para visualizar o artefato Atividades. 
 
