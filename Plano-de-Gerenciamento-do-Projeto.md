@@ -22,6 +22,7 @@
 |0.1         | 23/08/2016 | Criação do Documento                                           | Antonio         |
 |0.2         | 31/08/2016 | Objetivos, Escopo, Prazo, Comunicação                      | Flávio          |
 |1.0         | 31/08/2016 | Mudança de escopo                       | Flávio          |
+|1.1         | 06/08/2016 | Riscos e Progresso do projeto                      | Flávio          |
 
 
 ##1. Objetivos deste documento
