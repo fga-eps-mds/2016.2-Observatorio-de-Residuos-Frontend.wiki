@@ -1,5 +1,13 @@
 # Plano de gerenciamento de Qualidade
- 
+
+1. [Objetivo deste Documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#1-objetivo-deste-documento)  
+2. [Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#2-gerenciamento-da-qualidade)
+<p>2.1. [Processos de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#21-processos-de-gerenciamento-da-qualidade)</p>  
+<p>2.2. [Requisitos de sucesso do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#22-requisitos-de-sucesso-do-projeto)</p>  
+<p>2.3. [Métricas de Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#23-métricas-de-qualidade)</p>  
+<p>2.4. [Ferramentas de Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#24-ferramentas-de-qualidade)</p>  
+<p>2.5. [Entregas do Projeto e Critérios de Aceitação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#25-entregas-do-projeto-e-critérios-de-aceitação)</p>  
+
 ##Histórico da Revisão 
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
 
@@ -9,7 +17,7 @@
 | 03/09/2016 | 0.2    | Definição das Entregas do Projeto e Critérios de Aceitação | Vitor Nere       |
 | 06/09/2016 | 0.3    | Definição das Ferramentas e das Métricas de Qualidade      | Lucas Amoêdo     | 
 
-#1. Objetivo do Plano de Gerenciamento da Qualidade do Projeto  
+#1. Objetivo deste Documento  
 
   O Plano de gerenciamento da qualidade define requisitos e padrões da qualidade aplicáveis do projeto e as suas entregas e descreve como será verificado a conformidade das entregas respeitando a política de qualidade da empresa.
   
