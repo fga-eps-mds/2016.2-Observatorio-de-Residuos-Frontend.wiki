@@ -9,7 +9,7 @@
 5. [Rastreabilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#5-rastreabilidade)
 
 ## Histórico de versão
-
+[Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
 | 0.1      | 25/08/2016 | Criação do Documento                                             | Flávio          |
