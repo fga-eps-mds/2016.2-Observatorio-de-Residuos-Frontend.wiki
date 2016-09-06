@@ -37,12 +37,7 @@ Controle de Qualidade
 |     | Churn                     | Métrica informativa, que representa a quantidade que um mesmo arquivo foi alterado em um dado período de tempo. | Subjetivo. Arquivos alterados com frequência podem estar sujeitos à problemas de qualidade. | Prestar atenção em arquivos com Churn alto. |
 |     | Complexidade Ciclomática  | Representa a quantidade de pontos de decisão em um bloco de código. Estruturas condicionais (if, else) e de repetição (for, while) contribuem para aumentar a complexidade ciclomática. | Subjetivo. Quanto menor a complexidade de um bloco de código, melhor. | Refatorar código. |
 |     | Duplicação de Código      | Partes idênticas, ou muito similares, de código identificadas em um mesmo arquivo ou arquivo diferente. | Código duplicado deve sempre ser corrigido, salvo raros casos em que há uma justificativa para sua existência. | Refatorar código. |
-
-
-Cobertura de Código
-Representa a quantidade do código que foi testada por casos de teste. 
-30% ou mais, durante a primeira entrega (release) do produto; 90% ou mais, durante a última release do produto.
-Utilizar ferramentas para encontrar código não testado; produzir casos de teste.
+|     | Cobertura de Código       | Representa a quantidade do código que foi testada por casos de teste. | 30% ou mais, durante a primeira entrega (release) do produto; 90% ou mais, durante a última release do produto. | Utilizar ferramentas para encontrar código não testado; produzir casos de teste. |
   
 2.4      Ferramentas de Qualidade
 As ferramentas a seguir serão usadas para a verificação e assegurabilidade da qualidade do produto.
