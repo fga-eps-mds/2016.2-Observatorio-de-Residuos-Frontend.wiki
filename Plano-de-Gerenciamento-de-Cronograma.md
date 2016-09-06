@@ -63,7 +63,8 @@ Para determinar a duração de cada atividade utilizou-se como base a estimativa
 
 Fórmula:
 	Prazo esperado = ( PO + 4 x PMP + PP ) / 6
-Essa atividade atualiza o documento de atividades e abaixo pode-se conferir a aplicação do método nas atividades do presente projeto.
+
+Essa atividade atualiza o documento de atividades e no link abaixo pode-se conferir a aplicação do método nas atividades do presente projeto.
 
 [Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Atividades) para visualizar o artefato Atividades. 
 
