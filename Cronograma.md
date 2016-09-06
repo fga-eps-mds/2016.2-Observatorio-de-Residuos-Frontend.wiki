@@ -90,3 +90,10 @@ Abaixo pode-se visualizar o fluxo de atividades gerado pela ferramenta Gantter.
 [Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkUHllOWZJb3JWcEU) para visualizar a Versão 2.0 do Cronograma.
 
 [Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkR1ZXQXVkZzVqN3c) para visualizar a Versão 1.0 do Cronograma.
+
+##Caminho Crítico do Projeto
+
+Como complemento do cronograma acima. O diagrama a seguir permite a visualização do caminho crítico do projeto.
+
+[Clique aqui para visualizar amplificado](http://i.imgur.com/4uaPx5h.png)
+![](http://i.imgur.com/4uaPx5h.png)
