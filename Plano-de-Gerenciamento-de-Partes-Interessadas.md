@@ -13,6 +13,7 @@
 <p>3.2. [Tratamento aos Interessado: Poder x Interesse](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#31-tratamento-aos-interessado-poder-x-interesse)</p>
 
 ## Histórico da Revisão 
+[Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
