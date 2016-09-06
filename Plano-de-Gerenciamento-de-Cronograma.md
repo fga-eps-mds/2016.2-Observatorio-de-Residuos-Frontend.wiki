@@ -7,7 +7,7 @@
 <p>2.4. [Estimar Recurso](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#24-estimar-recurso)</p>
 <p>2.5. [Estimar Duração](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#25-estimar-dura%C3%A7%C3%A3o)</p>
 <p>2.6. [Desenvolver Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#26-desenvolver-cronograma)</p>
-	<p>2.6.1 [Principais Marcos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#27-controlar-cronograma)</p>
+<p>2.6.1 [Principais Marcos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#27-controlar-cronograma)</p>
 <p>2.7 [Controlar Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#27-controlar-cronograma)</p>
 <p>2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#271-avan%C3%A7o-f%C3%ADsico)</p>
 <p>2.7.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#272-tarefas-atrasadas)</p>
@@ -73,6 +73,8 @@ Essa atividade atualiza o documento de atividades e abaixo pode-se conferir a ap
 ###2.6. Desenvolver Cronograma
 
 O cronograma do projeto foi desenvolvido a partir da análise da saída da atividade anterior, que vinha sendo atualizado desde a atividade de definir as atividades. O Gantter foi utilizado como ferramenta de apoio para o desenvolvimento do cronograma.
+
+[Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma) para visualizar o artefato cronograma
 
 ####2.6.1. Principais Marcos
 
