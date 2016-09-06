@@ -1,5 +1,3 @@
-# Plano de Gerenciamento de Partes Interessadas
-
 ## Sumário
 
 1. [Objetivos do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#1-objetivos-do-documento)
