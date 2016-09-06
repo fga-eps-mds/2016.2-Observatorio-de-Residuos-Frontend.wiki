@@ -83,7 +83,7 @@ Abaixo pode-se visualizar o fluxo de atividades gerado pela ferramenta Gantter.
 [Clique aqui para visualizar amplificado](http://i.imgur.com/xtSue4R.png)
 ![](http://i.imgur.com/xtSue4R.png)
 
-### Versões Anteriores do Projeto
+### Versões Anteriores do Cronograma
 
 [Clique aqui](https://drive.google.com/open?id=0B8aYp9MlukvkeVRfbjlwVU1CVkE) para visualizar a Versão 3.0 do Cronograma.
 
