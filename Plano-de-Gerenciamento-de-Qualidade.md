@@ -39,36 +39,17 @@ Controle de Qualidade
 |     | Duplicação de Código      | Partes idênticas, ou muito similares, de código identificadas em um mesmo arquivo ou arquivo diferente. | Código duplicado deve sempre ser corrigido, salvo raros casos em que há uma justificativa para sua existência. | Refatorar código. |
 |     | Cobertura de Código       | Representa a quantidade do código que foi testada por casos de teste. | 30% ou mais, durante a primeira entrega (release) do produto; 90% ou mais, durante a última release do produto. | Utilizar ferramentas para encontrar código não testado; produzir casos de teste. |
   
-2.4      Ferramentas de Qualidade
-As ferramentas a seguir serão usadas para a verificação e assegurabilidade da qualidade do produto.
+##2.4. Ferramentas de Qualidade  
+  
+  As ferramentas a seguir serão usadas para a verificação e assegurabilidade da qualidade do produto.
  
-Ferramenta
-Descrição da aplicação
-Quando aplicar
-Responsável
-Code Climate
- 
-Verifica cobertura, complexidade e duplicação de código.
- 
-Automaticamente aplicado sempre que ocorre atualização nas branches do repositório do produto.
-Gerente do Projeto
-Jasmine
- 
-Possibilita o desenvolvimento de testes unitários para AngularJS.
-Código deve ser testado antes da atualização de cada branch do repositório do produto.
-Gerente e Desenvolvedor do Projeto
-RSpec
-Possibilita o desenvolvimento de testes unitários para Ruby on Rails
-Código deve ser testado antes da atualização de cada branch do repositório do produto.
-Gerente e Desenvolvedor do Projeto
-SimpleCov
-Ferramenta de analise de cobertura de código para Ruby on Rails. 
-Uma vez a cada dois dias, ou imediatamente antes da realização de um merge entre branches.
-Gerente do Projeto
-Karma Coverage
-Ferramenta de análise de cobertura de código que pode ser usada para AngularJS.
-Uma vez a cada dois dias, ou imediatamente antes da realização de um merge entre branches.
-Gerente do Projeto
+| Ferramenta   | Descrição da aplicação                                   | Quando aplicar | Responsável |
+| ---          | ---                                                      | ---            | ---         |
+| Code Climate | Verifica cobertura, complexidade e duplicação de código. | Automaticamente aplicado sempre que ocorre atualização nas branches do repositório do produto. | Gerente do Projeto |
+| Jasmine      | Possibilita o desenvolvimento de testes unitários para AngularJS. | Código deve ser testado antes da atualização de cada branch do repositório do produto. | Gerente e Desenvolvedor do Projeto |
+| RSpec        | Possibilita o desenvolvimento de testes unitários para Ruby on Rails | Código deve ser testado antes da atualização de cada branch do repositório do produto. | Gerente e Desenvolvedor do Projeto |
+| SimpleCov    | Ferramenta de analise de cobertura de código para Ruby on Rails. | Uma vez a cada dois dias, ou imediatamente antes da realização de um merge entre branches. | Gerente do Projeto |
+| Karma Coverage | Ferramenta de análise de cobertura de código que pode ser usada para AngularJS. | Uma vez a cada dois dias, ou imediatamente antes da realização de um merge entre branches. | Gerente do Projeto |
  
  
 
