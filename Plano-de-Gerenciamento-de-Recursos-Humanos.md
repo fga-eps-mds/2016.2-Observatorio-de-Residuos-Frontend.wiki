@@ -9,6 +9,7 @@
 3. [Matriz de responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#3-matriz-de-responsabilidades)
 
 ## Histórico de versão
+[Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
 
 | **Versão** | **Data**   | **Descrição da mudança** | **Responsável** |
 | -----      | -----      | -----                    | -----           |
