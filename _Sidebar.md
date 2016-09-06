@@ -21,6 +21,9 @@
    * [[Matriz de rastreabilidade]] 
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto)
 * [[Plano de Gerenciamento de Cronograma]]
+   * [[Atividades]] 
+   * [[Cronograma]] 
+   * [[Horas Trabalhadas]] 
 * [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos)
 * [[Plano de Gerenciamento de Qualidade]]
 * [[Plano de Gerenciamento de Recursos Humanos]]
