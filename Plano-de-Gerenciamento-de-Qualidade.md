@@ -1,8 +1,7 @@
 # Plano de gerenciamento de Qualidade
  
-**Versão 1.0**   
-
 ##Histórico da Revisão 
+[Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
 
 | Data       | Versão | Descrição                                                  | Autor            |  
 | ---        | ---    | ---                                                        | ---              |
