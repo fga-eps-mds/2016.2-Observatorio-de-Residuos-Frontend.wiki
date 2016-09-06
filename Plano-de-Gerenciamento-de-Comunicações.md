@@ -9,6 +9,7 @@
 4. [Política das Reuniões](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%B5es#4-pol%C3%ADtica-de-reuni%C3%B5es)
 
 ## Histórico de Revisão
+[Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
 
 | Data       | Versão | Descrição                                                                                        | Autor            |
 |------------|--------|--------------------------------------------------------------------------------------------------|------------------|
