@@ -37,7 +37,7 @@ Identificação das partes interessadas no projeto assim como verificar seus int
 Reuniões com as partes interessadas afim de garantir o suporte no projeto. Gerando o Planejamento das partes interessadas.
 
 ### 2.3 Gerenciar o engajamento das partes interessadas
-Comunicar e interagir com as partes interessadas para atender suas necessidades e solucionar as questões quando ocorrem. Pode haver mudanças durante essa atividade, caso ocorra deverá ser atualizada o Registro das partes interessadas.
+Comunicar e interagir com as partes interessadas para atender suas necessidades e solucionar as questões quando ocorrem. Pode haver mudanças durante essa atividade, caso ocorra deverá ser atualizada o Planejamento das partes interessadas.
 
 ### 2.4 Controlar as partes interessadas
 Monitorar as partes interessadas.
