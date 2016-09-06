@@ -12,8 +12,6 @@
 <p>2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#271-avan%C3%A7o-f%C3%ADsico)</p>
 <p>2.7.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#272-tarefas-atrasadas)</p>
 3. [Matriz de Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#3-matriz-de-responsabilidades)
-4. [Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#4-cronograma)
-<p>4.1. [Caminho Crítico do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#41-caminho-cr%C3%ADtico-do-projeto)</p>
 
 ## Histórico da Revisão
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
