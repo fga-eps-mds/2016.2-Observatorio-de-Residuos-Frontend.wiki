@@ -122,10 +122,3 @@ No caso de atividades ligadas ao caminho crítico do projeto, deverá ser feita 
 | Análise de variação                                 | R   | I   | I       |
 
 
-###4.1. Caminho Crítico do Projeto
-
-Como complemento do cronograma acima. O diagrama a seguir permite a visualização do caminho crítico do projeto.
-
-[Clique aqui para visualizar amplificado](http://i.imgur.com/4uaPx5h.png)
-![](http://i.imgur.com/4uaPx5h.png)
-
