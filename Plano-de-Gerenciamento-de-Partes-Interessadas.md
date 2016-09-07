@@ -19,6 +19,7 @@
 |1.0         | 04/09/2016 | Formatação e Postagem na Wiki                                  | Flávio e Antonio|
 |1.1         | 04/09/2016 | Processos do gerenciamento das partes interessadas do projeto  | Flávio          |
 |1.2         | 05/09/2016 | Registro dos Interessados, gráficos  | Antonio          |
+|1.3         | 07/09/2016 | Gráficos atualizados, processo atualizado  | Antonio          |
 
 
 ## 1. Objetivos do documento
