@@ -6,13 +6,10 @@
 <p>2.2 [Estimar custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#22-estimar-custos)</p>
 <p>2.3 [Determinar orçamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#23-determinar-or%C3%A7amento)</p>
 <p>2.4 [ Controlar os custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#24-controlar-os-custos)</p>
-3. [Estimativa de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#3---estimativa-de-custos)
-<p>3.1 [Custo com Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#32-custo-de-aquisi%C3%A7%C3%B5es-servi%C3%A7os-equipamentos-e-materiais)</p>
-<p>3.2 [Custo com Aquisições: Serviços, Equipamentos e Materiais]()</p>
-4. [Definir Orçamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#4---definir-or%C3%A7amento)
-5. [Controlar Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#5---controlar-custos)
-6. [Interpretação dos Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#6---interpreta%C3%A7%C3%A3o-dos-custos)
-7. [Resultados do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#7---resultados-do-projeto)
+3. [Definir Orçamento]()
+4. [Controlar Custos]()
+5. [Interpretação dos Custos]()
+6. [Resultados do Projeto]()
 
 ## Histórico de Revisão
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
@@ -44,9 +41,7 @@ Atividade em que se soma todos os custos estimados, com o objetivo de obter uma 
 ###2.4 Controlar os custos
 Atividade de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos. Dentro dessa atividade realiza-se analise de desempenho e gerência do valor agregado, gerando como artefato o desempenho do trabalho e a previsões de custos. Quando algum tipo de mudança é identificada, uma solicitação de mudança é realizado e caso aprovado é realizado uma nova estimativa de custos.
 
-## 3.	Estimativa de Custos
-
-## 4.	Definir orçamento
+## 3.	Definir orçamento
 O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo de Aquisições, portanto, temos:
 
 | Descrição                 | Custo    |
@@ -69,10 +64,10 @@ O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo
 | *Reserva (10%)*             | R$ 4202,795 |
 | **Total Final**               | R$ 46230,74 |
 
-## 5.	Controlar custos
+## 4.	Controlar custos
 O Controle de custos do projeto deve ser realizado ao decorrer do projeto. Dessa forma possíveis problemas encontrados durante a execução do projeto podem ser analisados e minimizados em fases posteriores, evitando assim problemas mais graves ao fim do projeto. 
 
-## 6.	Interpretação dos custos
+## 5.	Interpretação dos custos
 Para obter um controle de custo eficiente, o grupo deve coletar as horas de trabalho de cada integrante, separando por atividade e atribuindo esse valor a elas. Com este valor em horas calcula-se a duração real de uma atividade e compara-se ao planejado.
 
 A tabela a seguir apresenta os índices de custo que este projeto utiliza.
@@ -87,6 +82,6 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 | SPI       | Indice de Desempenho de Prazos      | BCWP / BCWS                                              | SPI > 1; Adiantado / SPI = 1; Custo conforme planejado / SPI < 1; Atrasado                                           |
 | CPI       | Indice de Desempenho dos Custos     | BCWP / ACWP                                              | CPI > 1; Mais baixo que o planejado / CPI = 1; Custo conforme o planejado / CPI < 1; Custo mais alto que o planejado |
 
-## 7.	Resultados do projeto
+## 6.	Resultados do projeto
 
 **EM BREVE**
