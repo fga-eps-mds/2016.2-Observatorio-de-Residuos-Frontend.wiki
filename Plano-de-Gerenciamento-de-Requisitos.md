@@ -25,7 +25,7 @@ Este documento tem por objetivo descrever o plano de gerenciamento de requisitos
 
 ##2. Gerenciamento dos requisitos
 
-O gerenciamento de requisitos do projeto se encontra no plano de gerenciamento de requisitos, o qual é desenvolvido e  aprovado na fase de planejamento do projeto, englobando os principais processos dos requisitos com o objetivo de orientar a equipe do projeto com relação a como esses processos serão executados, controlados, monitorados e finalizados. 
+O gerenciamento de requisitos do projeto se encontra no plano de gerenciamento de requisitos, o qual é desenvolvido na fase de planejamento do projeto, englobando os principais processos dos requisitos com o objetivo de orientar a equipe do projeto com relação a como esses processos serão executados, controlados, monitorados e finalizados. 
 
 ##2.1. Planejamento da gerencia de requisitos
 
