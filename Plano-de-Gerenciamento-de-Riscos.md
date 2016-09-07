@@ -27,7 +27,8 @@ Este documento tem como objetivo levantar os riscos envolvidos no projeto, class
 
 #3. Estrutura Analítica dos Riscos
 A Estrutura Analítica dos Riscos (EAR) define a classificação mais comum de riscos por tipo, e serve como um guia durante o levantamento de riscos do projeto. (Fonte: PMBOK)  
-
+  
+![](http://i.imgur.com/nBgADgD.png)
 #4. Definição de Probabilidade e Impacto dos Riscos
 
 Para a definição de níveis de probabilidade de concretização de risco, foi utilizada a seguinte tabela:  
