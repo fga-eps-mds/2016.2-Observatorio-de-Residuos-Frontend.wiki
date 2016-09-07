@@ -19,8 +19,9 @@
 | 0.1      | 22/08/2016 | Criação e formatação do documento, e criação do objetivo do plano | Antonio Carvalho|  
 | 0.2      | 27/08/2016 | Elaboração dos campos de Objetivo, Atividades do Gerenciamento, Documentos Padronizados, Elaboração da EAP | Lucas Amoêdo | 
 | 0.3      | 29/08/2016 | Revisão das atividades do processo de gerenciamento de escopo. | Lucas Amoêdo |
-| 1.0      | 07/08/2016 | Justificativa do projeto e Expectativas do cliente . | Flávio Costa |
-
+| 1.0      | 07/08/2016 | Postagem na wiki | Flávio Costa |
+| 1.1      | 07/08/2016 | Justificativa do projeto e Expectativas do cliente | Flávio Costa |
+| 1.2      | 07/08/2016 | Atualização do processo | Flávio Costa |
 
 ## 1. Objetivo deste documento
 
