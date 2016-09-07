@@ -1,6 +1,6 @@
 | Atividades                                        | Estimativa Duração | Duração Real |
 |---------------------------------------------------|--------------------|--------------|
-|** Iteração 1**                                    |---                 |---           |
+|**Iteração 1**                                    |---                 |---           |
 | Viabilidade do Projeto (Planejamento)             | 14.3               | 14.28        |
 | Abertura do projeto e primeiro encontro de equipe | 11.297             | 11.30        |
 | Definir Tecnologia                                | 11.297             | 4.33         |
@@ -9,7 +9,7 @@
 | Reunião de elicitação de requisitos               | 3.575              | 0.00         |
 | Reunião de validação de requisitos                | 3.575              | 0.00         |
 | Reunião Alinhamento 1                             | 7.15               | 11.25        |
-| **Iteração 2  **                                      |                    |              |
+| **Iteração 2**                                      |                    |              |
 | Elaborar EAP                                      | 10.725             | 0.00         |
 | Documento de Visão                                | 35.75              | 25.42        |
 | PG - Escopo                                       | 17.875             | 7.83         |
@@ -17,7 +17,7 @@
 | Reunião Alinhamento 2                             | 7.15               | 17.00        |
 | Validação dos Documentos de MDS                   | 2.86               | 0.00         |
 | Validação Documentação GPP                        | 2.86               | 0.00         |
-| **Iteração 3  **                                      |                    |              |
+| **Iteração 3**                                      |                    |              |
 | PG - Requisitos                                   | 8.58               | 5.25         |
 | PG - Recursos Humanos                             | 5.005              | 4.00         |
 | PG - Comunicação                                  | 5.005              | 3.78         |
@@ -64,7 +64,7 @@
 | Desenvolvimento de teste Unitario                 | 42.9               | 0.00         |
 | Controle e monitoramento                          | 34.32              | 22.63        |
 | Preparar ambiente para 2ª fase do projeto         | 21.45              | 0.00         |
-| **Iteração 6 **                                       |                    |              |
+| **Iteração 6**                                       |                    |              |
 | Publicação da aplicação                           | 14.3               | 0.00         |
 | Preparação para Entrega                           | 14.3               | 0.00         |
 
