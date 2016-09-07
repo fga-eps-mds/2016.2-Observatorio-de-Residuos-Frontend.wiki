@@ -53,7 +53,7 @@
 ## **Desenvolvimento**
 * [[Aplicação para Dispositivos Móveis]]
 * [Aplicação Web] (http://observatorioderesiduos.unb.br/)
-* [[Políticas de git]]
+* [Políticas de Repositório](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Pol%C3%ADtica-de-Reposit%C3%B3rio)
 
 ## **Ferramentas**
 * [Ionic Framework] (http://ionicframework.com/)
