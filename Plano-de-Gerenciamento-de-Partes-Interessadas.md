@@ -69,7 +69,7 @@ Monitorar as partes interessadas.
 
 ###3.1 Tratamento aos Interessado: Poder x Interesse
 
-![](http://i.imgur.com/QPuiDOQ.png)
+![](http://i.imgur.com/spy6Gvh.png)
 
 
 
