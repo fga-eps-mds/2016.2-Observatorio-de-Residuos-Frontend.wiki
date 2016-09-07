@@ -28,7 +28,7 @@
 | 1.1      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
 | 1.2      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto, Oportunidade de Negócio| Flávio |
 | 1.3      | 23/08/2016 | Custos                                                         | Antônio         |
- 
+| 1.4      | 07/09/2016 | Atualização de Custos                                                         | Antônio         | 
 
 ##1. Objetivos do projeto
 
@@ -100,11 +100,11 @@ Comunicação feita em reuniões presenciais entre a equipe de gestão e a equip
 Tipo         | Descrição | Subtotal 
 ------       | ----------- | ----------
 Equipamentos | Aquisição de todo e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto | R$ 17.490,00
-Serviços     | Aquisição de serviços necessários para elaboração do projeto (Internet) | R$ 575,00
+Serviços     | Aquisição de serviços necessários para elaboração do projeto (Internet e conta para publicação na Play Store) | R$ 665,00
 Material     | Material de escritório necessário no decorrer da disciplina (Post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva) | R$ 86,28
 Recursos Humanos | Custo estimado de todos integrantes da equipe, tendo como base o [Relatório de Gestão 2015 - UnB] (http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf)  | R$ 23.876,67 
-Total | Somatório dos equipamentos, servições, material e recursos humanos | R$ 42.027,95 
-Total + Reserva | Reserva de 10% como margem de segurança do projeto | R$ 46.230,74 
+Total | Somatório dos equipamentos, servições, material e recursos humanos | R$ 42.210,79 
+Total + Reserva | Reserva de 10% como margem de segurança do projeto | R$ 46.318,74 
 
 ##11. Autoridades e Responsabilidades (Principais envolvidos)
 
