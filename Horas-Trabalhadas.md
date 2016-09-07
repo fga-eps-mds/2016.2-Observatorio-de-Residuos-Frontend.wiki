@@ -61,3 +61,5 @@
 | Controle e monitoramento                          | 3          | 28.60            | 0.00%                    | 22.63          | 0.00                | 22.63      |
 | Publicação da aplicação                           | 10         | 42.90            | 0.00%                    | 0.00           | 0.00                | 0.00       |
 | Preparação para Entrega                           | 10         | 34.32            | 0.00%                    | 0.00           | 0.00                | 0.00       |
+
+Tabela extraída dia 06/09/2016
