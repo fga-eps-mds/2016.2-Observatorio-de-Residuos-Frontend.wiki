@@ -8,10 +8,11 @@
 <p>5.3. [Gerencial](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#53-gerencial)</p>
 
 ##Histórico da Revisão
-| Data     | Versão | Descrição | Autor |
-|----------|--------|-----------|-------|
-| 03/09/16 | 0.1    | Elaboração do Objetivo, da Estrutura Analítica dos Riscos, identificação dos riscos, definição de probabilidade e impacto dos riscos | Lucas Amoêdo, Leonardo Sagmeister |
-| 04/09/16 | 0.2    | Refinamento da Estrutura Analítica dos Riscos, finalização das descrições dos riscos identificados | Lucas Amoêdo | 
+| Data  | Versão | Descrição | Autor |
+|-------|--------|-----------|-------|
+| 03/09 | 0.1    | Elaboração do Objetivo, da Estrutura Analítica dos Riscos, identificação dos riscos, definição de probabilidade e impacto dos riscos | Lucas Amoêdo, Leonardo Sagmeister |
+| 04/09 | 0.2    | Refinamento da Estrutura Analítica dos Riscos, finalização das descrições dos riscos identificados | Lucas Amoêdo |
+| 07/09 | 1.0    | Formatação e postagem do documento à wiki | Leonardo Sagmeister |
 
 #1. Objetivos do Documento  
 
