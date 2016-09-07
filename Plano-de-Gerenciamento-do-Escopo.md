@@ -15,6 +15,8 @@
 | 0.1      | 22/08/2016 | Criação e formatação do documento, e criação do objetivo do plano | Antonio Carvalho|  
 | 0.2      | 27/08/2016 | Elaboração dos campos de Objetivo, Atividades do Gerenciamento, Documentos Padronizados, Elaboração da EAP | Lucas Amoêdo | 
 | 0.3      | 29/08/2016 | Revisão das atividades do processo de gerenciamento de escopo. | Lucas Amoêdo |
+| 1.0      | 07/08/2016 | Justificativa do projeto e Expectativas do cliente . | Flávio Costa |
+
 
 ## 1. Objetivo deste documento
 
@@ -44,7 +46,13 @@ Valida-se com o cliente o escopo definido. A validação é feita em reunião pr
 ### 2.5. Controlar e Monitorar Escopo
 Uma vez definido o escopo, ele deve ser controlado durante todo o restante do projeto, no intuito de evitar que ele seja aumentado ou reduzido sem necessidade.
 
-## 3. Premissas e Restrições
+## 3. Justificativa do projeto
+Resíduos representam riscos ao meio ambiente e à sociedade. É pouco prático para um cidadão acessar a aplicação web através de um computador desktop para informar a localização de um resíduo encontrado. Uma aplicação mobile agilizará este processo, tornando-o dinâmico e rápido.
+
+## 4. Expectativas do Cliente
+Expectativa de ter um produto final que auxilie a sociedade a manter o meio ambiente conservado através do descarte correto de resíduos.
+
+## 5. Premissas e Restrições
 
 **Premissas**
 * É assumido que será possível a comunicação entre a equipe de desenvolvimento e os clientes;
@@ -56,7 +64,7 @@ Uma vez definido o escopo, ele deve ser controlado durante todo o restante do pr
 * Prazo de entrega limitado
 * Número de membros da equipe limitado
 
-## 4. Documentos Padronizados de Escopo
+## 6. Documentos Padronizados de Escopo
 **Termo de Abertura do Projeto:** Descreve, em alto nível, o escopo definido, exibindo uma estrutura em tópicos para o imediato  percebimento das características do produto.
 
 **Documento de Visão:** Detalha o escopo, descrevendo as funcionalidades do produto, tais como foram especificadas em conjunto com o cliente.
