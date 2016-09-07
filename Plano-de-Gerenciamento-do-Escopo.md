@@ -27,28 +27,27 @@
 Este documento descreve o processo de Gerenciamento de Escopo do projeto, listando as atividades envolvidas no planejamento, definição, validação, documentação e controle do escopo.
 
 ## 2. Processo de Gerenciamento do Escopo
-![PGE](http://i.imgur.com/geYcEec.png)
+![PGE](http://i.imgur.com/MwwsmaO.png)
 
-### 2.1. Elicitar Requisitos
-É realizada uma reunião entre as partes interessadas, onde as ideias iniciais do projeto são transmitidas e discutidas. As necessidades e expectativas associadas ao projeto são levantadas e agrupadas na forma de requisitos. 
+### 2.1. Planejar Gerenciamento do Escopo
 
-### 2.2. Definir o Escopo
+Planejar o gerenciamento do escopo é a definição e documentação de como a equipe do projeto definirá, validará e controlará o escopo. O artefato gerado é o Plano de Gerenciamento de Escopo.
+
+### 2.2. Coletar Requisitos
+
+É realizada uma reunião entre as partes interessadas, onde as ideias iniciais do projeto são transmitidas e discutidas. As necessidades e expectativas associadas ao projeto são levantadas e agrupadas na forma de requisitos. Essa atividade gera como artefato a [matriz de rastreabilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Matriz-de-rastreabilidade).
+
+### 2.3. Definir o Escopo
 Os requisitos são agrupados, refinados e analisados. Eles definem o escopo do projeto.
 
-### 2.3. Planejar Atividades
-São definidas as atividades que devem ser cumpridas para que as necessidades e expectativas relacionadas ao projeto sejam entregues. Utiliza-se da experiência dos envolvidos, além de reuniões entre os gestores, para se definir quais atividades são relevantes e quanto tempo será gasto nelas. Elabora-se assim o Cronograma do Projeto e a Estrutura Analítica do Projeto (EAP).
-
-A EAP criada é decomposta em Entregas (releases), e cada release é decomposta em Fases, definidas de acordo com o PMBoK.
-
-**Artefatos Gerados:** 
-* Cronograma
-* Estrutura Analítica do Projeto
+### 2.4. Criar EAP
+Criar a EAP é o processo em que se subdivide todos os produtos e o trabalho do projeto em componentes menores, tornando-os mais gerenciáveis. É algo fundamental, visto que fornece uma visão estruturada do que será entregue, o que facilita o entendimento das partes interessadas em relação ao que deve ser feito (escopo) no projeto, além de servir como base no planejamento das outras áreas de conhecimento. Essa atividade gera como artefato a [EAP](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto).
 
 ### 2.4. Validar Escopo
 Valida-se com o cliente o escopo definido. A validação é feita em reunião presencial, onde o escopo definido é mostrado e detalhadamente explicado pelos gestores do projeto. Espera-se, então, pelo feedback do cliente.
 
 ### 2.5. Controlar e Monitorar Escopo
-Uma vez definido o escopo, ele deve ser controlado durante todo o restante do projeto, no intuito de evitar que ele seja aumentado ou reduzido sem necessidade.
+Uma vez definido o escopo, ele deve ser controlado durante todo o restante do projeto, essa atividade busca verificar o andamento do escopo do projeto e produto e gerencia alterações na linha de base de escopo.
 
 ## 3. Justificativa do projeto
 Resíduos representam riscos ao meio ambiente e à sociedade. É pouco prático para um cidadão acessar a aplicação web através de um computador desktop para informar a localização de um resíduo encontrado. Uma aplicação mobile agilizará este processo, tornando-o dinâmico e rápido.
