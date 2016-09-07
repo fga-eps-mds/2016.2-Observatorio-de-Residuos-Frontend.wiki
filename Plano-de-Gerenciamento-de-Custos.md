@@ -35,14 +35,16 @@ O gerenciamento dos custos gira em torno do custo de todos os recursos necessár
 ### 2.1 Planejar o Gerenciamento dos Custos
 Estabelecer todas as políticas, procedimentos e documentação necessária, com o objetivo de planejar, gerenciar, executar e controlar os custos do projeto. Gerando como artefato o Plano de Gerenciamento de custos.
 ### 2.2 Estimar custos
-Atividade de concepção de estimativas de custos dos recursos necessários ao projeto como um todo e cada atividade. Gerando como artefato a estimativa de custos.
+Atividade de concepção de estimar os custos do projeto envolve analisar os custos de todas as atividades executadas no projeto, dentro do espaço de tempo previsto, considerando os fatores que influenciam seu custo, como recursos humanos, serviços, equipamentos e materiais. Gerando como artefato a estimativa de custos. 
+
+[Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Estimativa-de-Custo) para visualizar o artefato Estimativa de Custos
+
 ###2.3 Determinar orçamento
 Atividade em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
 ###2.4 Controlar os custos
 Atividade de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos. Dentro dessa atividade realiza-se analise de desempenho e gerência do valor agregado, gerando como artefato o desempenho do trabalho e a previsões de custos. Quando algum tipo de mudança é identificada, uma solicitação de mudança é realizado e caso aprovado é realizado uma nova estimativa de custos.
 
 ## 3.	Estimativa de Custos
-O processo de estimar os custos do projeto envolve analisar os custos de todas as atividades executadas no projeto, dentro do espaço de tempo previsto, considerando os fatores que influenciam seu custo, como recursos humanos, serviços, equipamentos e materiais.
 
 ## 4.	Definir orçamento
 O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo de Aquisições, portanto, temos:
