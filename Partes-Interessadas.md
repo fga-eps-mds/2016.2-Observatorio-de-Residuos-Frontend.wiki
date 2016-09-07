@@ -1,4 +1,4 @@
-## Fazer um titulo
+## Influência no Projeto
 | Interessado                         | Cargo                | Papel no Projeto     | Poder no Projeto | Poder no Produto | Interesse | Conhecimento | Acessibilidade |
 |-------------------------------------|----------------------|----------------------|------------------|------------------|-----------|--------------|----------------|
 | Antônio Carvalho de Oliveira Junior | Gerente              | Gerente do Projeto   | 5                | 4                | 5         | 4            | 5              |
@@ -18,7 +18,7 @@
 | Talison                             | Desenvolvedor Web    | Desenvolvedor Web    | 2                | 1                | 5         | 4            | 4              |
 | Vitor Nere                          | Gerente              | Gerente do Projeto   | 5                | 4                | 5         | 4            | 5              |
 
-## Fazer um titulo
+## Expectativas e Ações
 
 | Interessado                         | Principais expectativas                                                                                                                             | Influência potencial no projeto | Fase de maior interesse no ciclo de vida | Matriz              | Ação                                                                                                          |
 |-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|------------------------------------------|---------------------|---------------------------------------------------------------------------------------------------------------|
