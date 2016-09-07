@@ -30,7 +30,7 @@ Descreve como serão gerenciados todos os recursos humanos enjangados no projeto
 ![Imgur](http://i.imgur.com/CbLT6cg.png)
 
 ### 2.1 Identificar partes interessadas
-Identificação das partes interessadas no projeto assim como verificar seus interesses, envolvimento e impacto no sucesso do mesmo. Gerando o artefato de Registro das partes interessadas.
+Identificação das partes interessadas no projeto assim como verificar seus interesses, envolvimento e impacto no sucesso do mesmo. Gerando o artefato de [Registro das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Registro-das-Partes-Interessadas).
 
 ### 2.2 Planejar o gerenciamento das partes interessadas
 Reuniões com as partes interessadas afim de garantir o suporte no projeto. Gerando o Planejamento das partes interessadas.
