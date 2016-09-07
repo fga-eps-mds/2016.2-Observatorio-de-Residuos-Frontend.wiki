@@ -14,7 +14,7 @@
 | 04/09/16 | 0.2    | Refinamento da Estrutura Analítica dos Riscos, finalização das descrições dos riscos identificados |
 Lucas Amoêdo | 
 
-#1. Objetivos deste Documento  
+#1. Objetivos do Documento  
 
 Este documento tem como objetivo levantar os riscos envolvidos no projeto, classificá-los quanto ao tipo, analisá-los qualitativa e quantitativamente, definir as responsabilidades dos membros do projeto diante dos riscos, e  propor estratégias e ações para contorná-los.
 
