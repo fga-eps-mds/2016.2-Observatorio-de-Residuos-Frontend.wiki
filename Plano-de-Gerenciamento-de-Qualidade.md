@@ -15,7 +15,8 @@
 | ---        | ---    | ---                                                        | ---              |
 | 23/08/2016 | 0.1    | Criação e Fomatação do Documento                           | Antonio Carvalho |
 | 03/09/2016 | 0.2    | Definição das Entregas do Projeto e Critérios de Aceitação | Vitor Nere       |
-| 06/09/2016 | 0.3    | Definição das Ferramentas e das Métricas de Qualidade      | Lucas Amoêdo     | 
+| 06/09/2016 | 0.3    | Definição das Ferramentas e das Métricas de Qualidade      | Lucas Amoêdo     |
+| 06/09/2016 | 1.1    | Definição dos Objetivos do Documento e do Gerenciamento da Qualidade | Leonardo Sagmeister | 
 
 #1. Objetivo deste Documento  
 
