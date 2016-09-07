@@ -1,4 +1,11 @@
-# Plano de Gerenciamento de Riscos  
+1. [Objetivo do Documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#1-objetivo-do-documento)
+2. [Papéis e Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#2-papéis-e-responsabilidades)
+3. [Estrutura Analítica dos Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#3-estrutura-analítica-dos-riscos)
+4. [Definição de Probabilidade e Impacto dos Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#4-definição-de-probabilidade-e-impacto-dos-riscos)
+5. [Técnicas e Ferramentas para o Planejamento de Resposta ao Risco](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#5-técnicas-e-ferramentas-para-o-planejamento-de-riscos)
+5.1. [Técnico](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#51-técnico)
+5.2. [Organizacional](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#52-organizacional)
+5.3. [Gerencial](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#53-gerencial)
 
 ##Histórico da Revisão
 | Data     | Versão | Descrição | Autor |
