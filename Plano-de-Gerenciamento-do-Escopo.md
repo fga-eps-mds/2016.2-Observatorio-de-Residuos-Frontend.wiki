@@ -68,6 +68,6 @@ Expectativa de ter um produto final que auxilie a sociedade a manter o meio ambi
 * Número de membros da equipe limitado
 
 ## 6. Documentos Padronizados de Escopo
-**Termo de Abertura do Projeto:** Descreve, em alto nível, o escopo definido, exibindo uma estrutura em tópicos para o imediato  percebimento das características do produto.
+**[Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Termo-de-Abertura):** Descreve, em alto nível, o escopo definido, exibindo uma estrutura em tópicos para o imediato  percebimento das características do produto.
 
-**Documento de Visão:** Detalha o escopo, descrevendo as funcionalidades do produto, tais como foram especificadas em conjunto com o cliente.
+**[Documento de Visão](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o):** Detalha o escopo, descrevendo as funcionalidades do produto, tais como foram especificadas em conjunto com o cliente.
