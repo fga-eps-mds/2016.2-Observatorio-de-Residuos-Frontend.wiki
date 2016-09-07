@@ -63,6 +63,8 @@ Monitorar as partes interessadas.
 | Talison                             | Desenvolvedor Web    | Desenvolvedor Web    |
 | Vitor Nere                          | Gerente              | Gerente do Projeto   |
 
+O registro dos interessados mais detalhado encontra-se em seu respectivo documento presente na wiki. Pode acessá-lo clicando [aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Partes-Interessadas)
+
 ###3.1 Poder no Projeto x Poder no Produto x Interesse x Conhecimento x Acessibilidade
 
 ![](http://i.imgur.com/5uFs6q7.png)
