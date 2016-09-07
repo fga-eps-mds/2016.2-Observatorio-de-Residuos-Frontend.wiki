@@ -33,7 +33,7 @@ Abaixo pode se visualizar uma tabela com os dados referidos:
 ## Custo de aquisições: serviços, equipamentos e materiais
 Cada integrante da equipe possui seu próprio notebook para uso exclusivo do mesmo. Como cada membro já possui um notebook de sua escolha e personalizado, realizou-se uma pesquisa de mercado em busca de um notebook com configurações medianas, para ser considerado como base para o cálculo do projeto, o modelo escolhido um Dell Inspiron 14 5000 no valor de R$ 1.749,00. 
 
-Os custos relacionado a serviços foi considerado a Internet Fixa da operadora Vivo com velocidade de 25 mb/s no valor de R$ 115,00. E por último, o custo com materiais, que incluem materiais como post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva (materiais esses utilizados na fase ágil do projeto) no valor de R$ 86,26. 
+Os custos relacionado a serviços foi considerado a Internet Fixa da operadora Vivo com velocidade de 25 mb/s no valor de R$ 115,00 e o custo para a publicação da aplicação na loja de aplicativos do Android, a Play Store. E por último, o custo com materiais, que incluem materiais como post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva (materiais esses utilizados na fase ágil do projeto) no valor de R$ 86,26. 
 
 Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrangendo o tempo total do projeto. Informações disponíveis também no [Plano de Gerenciamento de Aquisições] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es#3-aquisi%C3%A7%C3%B5es-do-projeto).
 
