@@ -15,8 +15,8 @@
 ## **Documentação**
 ###Gerência de Projeto
 * [Termo de Abertura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Termo-de-Abertura)
-* [EAP - Estrutura Analítica do Projeto] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 * [[Plano de gerenciamento do Escopo]]
+   * [EAP - Estrutura Analítica do Projeto] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 * [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos)
    * [[Matriz de rastreabilidade]] 
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto)
