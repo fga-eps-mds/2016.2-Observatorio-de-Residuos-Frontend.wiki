@@ -21,7 +21,7 @@
 |0.1         | 03/09/2016 | Objetivo deste documento, Processo de Gerenciamento do Tempo, Matriz Responsabilidade e Cronograma, Caminho Crítico, Cronograma                                          | Antonio Carvalho        |
 |0.2         | 04/09/2016 | Principais Marcos, Avanço Físico                      | Vitor Nere         |
 |1.0         | 04/09/2016 | Formatação e Postagem na Wiki                   | Antonio Carvalho        |
-
+|1.1         | 07/09/2016 | Processo Atualizado             | Antonio Carvalho        |
 
 ##1. Objetivos deste documento
 
