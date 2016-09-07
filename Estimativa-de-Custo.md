@@ -28,6 +28,7 @@ Abaixo pode se visualizar uma tabela com os dados referidos:
 | Horas/ semana        | 10             | 2                  |
 | Semanas de trabalho  | 15             | 15                 |
 | Total por membro     | R$ 2295,84     | R$ 459,17          |
+| Total da Equipe      | R$ 22.958,33 |R$ 918,33    |
 
 ## Custo de aquisições: serviços, equipamentos e materiais
 Cada integrante da equipe possui seu próprio notebook para uso exclusivo do mesmo. Como cada membro já possui um notebook de sua escolha e personalizado, realizou-se uma pesquisa de mercado em busca de um notebook com configurações medianas, para ser considerado como base para o cálculo do projeto, o modelo escolhido um Dell Inspiron 14 5000 no valor de R$ 1.749,00. 
@@ -42,6 +43,7 @@ Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrang
 | Computadores/Notebook   | Unidade           | 10         | R$ 1.749,00         | R$ 17.490,00 |
 | *Serviços*                |                   |            |                     |              |
 | Internet 25 Mbps (Vivo) | Mês               | 5          | R$115,00            | R$ 575,00    |
+| Publicação na Play Store | Unidade               | 1          | R$80,00            | R$ 80,00    |
 | *Material*                |                   |            |                     |              |
 | Post-it                 | Bloco             | 2          | R$10,99             | R$ 21,98     |
 | Canetinha               | Conjunto          | 2          | R$9,90              | R$ 19,80     |
@@ -49,6 +51,4 @@ Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrang
 | Pincel Atômico          | Unidade           | 6          | R$3,90              | R$ 23,40     |
 | Cartolina               | Unidade           | 10         | R$0,75              | R$ 7,50      |
 | Fita Adesiva            | Unidade           | 1          | R$3,60              | R$ 3,60      |
-| *Recurso Humano*          |                   |            |                     |              |
-| Membros da Equipe       | Pessoas           | 10         | R$2.295,83          | R$ 22.958,33 |
-| Membros da Equipe       | Pessoas           | 2          | R$459,17            | R$ 918,33    |
+
