@@ -35,9 +35,9 @@
   Os processos principais desenvolvidos pela atividade de gerenciamento de qualidade são:  
   > * Planejar o Gerenciamento de Qualidade  
   > Responsável por identificar requisitos e padrões;
-  > * Realizar a Garantia da Qualidade  
-  > Processo de auditoria dos requisitos de qualidade;
-  > * Realizar Controle de Qualidade  
+  > * Realizar a Garantia da Qualidade (monitorar)  
+  > Processo no qual são realizadas as medições de qualidade definidas no planejamento;
+  > * Realizar Controle de Qualidade (controlar)  
   > Processo responsável pela tomada de decisões e pelo mantimento da atividade de qualidade.
  
 ##2.2. Requisitos de sucesso do projeto  
