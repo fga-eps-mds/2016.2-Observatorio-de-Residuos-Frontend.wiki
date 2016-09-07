@@ -35,7 +35,6 @@ O gerenciamento do projeto contemplará todas as atividades da estrutura analít
 Permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios com a comunidade através do aplicativo. Demais detalhes do mesmo podem ser encontrados no [Visão](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o) e [Termo de abertura](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Termo-de-Abertura) do projeto.
 
 ###2.2. Estrutura Analítica do Projeto
-![EAP](http://i.imgur.com/97oiG5j.png)
 
 Todas as versões podem ser encontradas clicando [aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 
