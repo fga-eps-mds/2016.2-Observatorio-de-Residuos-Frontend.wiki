@@ -39,3 +39,18 @@ Após receber a solicitação da aquisição necessária para o projeto, avalia-
 Etapa de encerramento das contratos de serviços e arquivamento da documentação.
 
 ## 3. Aquisições do Projeto
+
+| Descrição               | Unidade de Medida | Quantidade | Custo Unitário (R$) | Subtotal     |
+|-------------------------|-------------------|------------|---------------------|--------------|
+| *Equipamentos*            |                   |            |                     |              |
+| Computadores/Notebook   | Unidade           | 10         | R$ 1.749,00         | R$ 17.490,00 |
+| *Serviços*                |                   |            |                     |              |
+| Internet 25 Mbps (Vivo) | Mês               | 5          | R$115,00            | R$ 575,00    |
+| Publicação na Play Store | Unidade               | 1          | R$80,00            | R$ 80,00    |
+| *Material*                |                   |            |                     |              |
+| Post-it                 | Bloco             | 2          | R$10,99             | R$ 21,98     |
+| Canetinha               | Conjunto          | 2          | R$9,90              | R$ 19,80     |
+| Canetas                 | Unidade           | 10         | R$1,00              | R$ 10,00     |
+| Pincel Atômico          | Unidade           | 6          | R$3,90              | R$ 23,40     |
+| Cartolina               | Unidade           | 10         | R$0,75              | R$ 7,50      |
+| Fita Adesiva            | Unidade           | 1          | R$3,60              | R$ 3,60      |
