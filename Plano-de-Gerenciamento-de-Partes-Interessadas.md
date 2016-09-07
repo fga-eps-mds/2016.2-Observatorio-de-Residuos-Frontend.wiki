@@ -44,29 +44,32 @@ Monitorar as partes interessadas.
 
 ## 3. Registro dos Interessados
 
-| Interessado                         | Equipe  | Papel no Projeto     |
-|-------------------------------------|---------|----------------------|
-| Antônio Carvalho de Oliveira Junior | MDS     | Gerente do Projeto   |
-| Cauê Mateus Oliveira                | MDS     | Desenvolvedor Mobile |
-| Flávio da Costa Paixão              | GPP     | Gerente do Projeto   |
-| Gabriel Viana                       | Coach   | Suporte              |
-| Gustavo Vieira Braz Gonçalve        | MDS     | Desenvolvedor Mobile |
-| Jeferson Alves Ferreira             | MDS     | Desenvolvedor Mobile |
-| João Henrique                       | Coach   | Suporte              |
-| Lucas Amoêdo                        | GPP     | Gerente do Projeto   |
-| Leonardo Sagmeister de Melo         | GPP     | Gerente do Projeto   |
-| Luiz Guilherme Santos da Silva      | MDS     | Desenvolvedor Mobile |
-| Maria Vitória                       | Cliente | Cliente              |
-| Pablo Diego da Silva                | MDS     | Desenvolvedor Mobile |
-| Rodrigo Dadamos                     | ---     | Desenvolvedor Web    |
-| Talison                             | ---     | Desenvolvedor Web    |
-| Vitor Nere                          | GPP     | Gerente do Projeto   |
+| Interessado                         | Cargo                | Papel no Projeto     |
+|-------------------------------------|----------------------|----------------------|
+| Antônio Carvalho de Oliveira Junior | Gerente              | Gerente do Projeto   |
+| Carla Silva Rocha Aguiar            | Professor            | Supervisor           |
+| Cauê Mateus Oliveira                | Desenvolvedor Mobile | Desenvolvedor Mobile |
+| Flávio da Costa Paixão              | Gerente              | Gerente do Projeto   |
+| Gabriel Viana                       | Coach                | Suporte              |
+| Gustavo Vieira Braz Gonçalve        | Desenvolvedor Mobile | Desenvolvedor Mobile |
+| Jeferson Alves Ferreira             | Desenvolvedor Mobile | Desenvolvedor Mobile |
+| João Henrique                       | Coach                | Suporte              |
+| Lucas Amoêdo                        | Gerente              | Gerente do Projeto   |
+| Leonardo Sagmeister de Melo         | Gerente              | Gerente do Projeto   |
+| Luiz Guilherme Santos da Silva      | Desenvolvedor Mobile | Desenvolvedor Mobile |
+| Maria Vitória                       | Cliente              | Cliente              |
+| Pablo Diego da Silva                | Desenvolvedor Mobile | Desenvolvedor Mobile |
+| Rodrigo Dadamos                     | Desenvolvedor Web    | Desenvolvedor Web    |
+| Talison                             | Desenvolvedor Web    | Desenvolvedor Web    |
+| Vitor Nere                          | Gerente              | Gerente do Projeto   |
 
 ###3.1 Poder no Projeto x Poder no Produto x Interesse x Conhecimento x Acessibilidade
 
+![](http://i.imgur.com/5uFs6q7.png)
 
 ###3.1 Tratamento aos Interessado: Poder x Interesse
 
+![](http://i.imgur.com/QPuiDOQ.png)
 
 
 
