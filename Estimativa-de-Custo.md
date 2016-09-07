@@ -35,7 +35,7 @@ Cada integrante da equipe possui seu próprio notebook para uso exclusivo do mes
 
 Os custos relacionado a serviços foi considerado a Internet Fixa da operadora Vivo com velocidade de 25 mb/s no valor de R$ 115,00. E por último, o custo com materiais, que incluem materiais como post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva (materiais esses utilizados na fase ágil do projeto) no valor de R$ 86,26. 
 
-Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrangendo o tempo total do projeto.
+Abaixo pode-se conferir uma tabela detalhada com os valores acima citados abrangendo o tempo total do projeto. Informações disponíveis também no [plano de gerenciamento de aquisições] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es#3-aquisi%C3%A7%C3%B5es-do-projeto)
 
 | Descrição               | Unidade de Medida | Quantidade | Custo Unitário (R$) | Subtotal     |
 |-------------------------|-------------------|------------|---------------------|--------------|
