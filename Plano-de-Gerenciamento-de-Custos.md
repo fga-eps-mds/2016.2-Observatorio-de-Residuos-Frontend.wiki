@@ -6,9 +6,9 @@
 <p>2.2 [Estimar custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#22-estimar-custos)</p>
 <p>2.3 [Determinar orçamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#23-determinar-or%C3%A7amento)</p>
 <p>2.4 [ Controlar os custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#24-controlar-os-custos)</p>
-3. [Definir Orçamento]()
-4. [Interpretação dos Custos]()
-5. [Resultados do Projeto]()
+3. [Definir Orçamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#3---definir-or%C3%A7amento)
+4. [Interpretação dos Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#4---interpreta%C3%A7%C3%A3o-dos-custos)
+5. [Resultados do Projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos#5---resultados-do-projeto)
 
 ## Histórico de Revisão
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
