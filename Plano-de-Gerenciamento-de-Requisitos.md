@@ -24,7 +24,7 @@
 Este documento tem por objetivo descrever o plano de gerenciamento de requisitos do projeto mobile do Observatório de resíduos. Descrevendo como os requisitos serão analisados, documentados e gerenciados do início ao fim desse projeto, sendo este documento um componente do plano de gerenciamento do projeto.
 
 ##2. Processo de gerenciamento dos requisitos
-![PGR](http://i.imgur.com/LTXE81j.jpg)
+![PGR](http://i.imgur.com/UMQHChh.jpg)
 
 O gerenciamento de requisitos do projeto se encontra no plano de gerenciamento de requisitos, o qual é desenvolvido na fase de planejamento do projeto, englobando os principais processos dos requisitos com o objetivo de orientar a equipe do projeto com relação a como esses processos serão executados, controlados, monitorados e finalizados. 
 
