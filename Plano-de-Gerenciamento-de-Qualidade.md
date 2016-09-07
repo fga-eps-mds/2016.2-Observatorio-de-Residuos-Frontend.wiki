@@ -16,7 +16,7 @@
 | 23/08/2016 | 0.1    | Criação e Fomatação do Documento                           | Antonio Carvalho |
 | 03/09/2016 | 0.2    | Definição das Entregas do Projeto e Critérios de Aceitação | Vitor Nere       |
 | 06/09/2016 | 0.3    | Definição das Ferramentas e das Métricas de Qualidade      | Lucas Amoêdo     |
-| 06/09/2016 | 1.1    | Definição dos Objetivos do Documento e do Gerenciamento da Qualidade | Leonardo Sagmeister | 
+| 06/09/2016 | 1.1    | Definição dos Objetivos do Documento, Gerenciamento da Qualidade, Processos Gerenciamento da Qualidade e Requisitos de Qualidade | Leonardo Sagmeister | 
 
 #1. Objetivo deste Documento  
 
@@ -70,3 +70,8 @@
 | 6.1      | Tô Contribuindo | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 90%. | Ao término do desenvolvimento da Release 2 |
 | 6.1      | Ponto de Entrega Voluntária | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 90%. | Ao término do desenvolvimento da Release 2 |
  
+#3. Garantia de Qualidade do Projeto  
+  
+  Nesta parte do documento são definidas atividades de melhoria contínua utilizadas no decorrer do prjeto.  
+
+##3.1. Processos de Melhoria Contínua
