@@ -4,7 +4,7 @@
 2. [Processos do gerenciamento das partes interessadas do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2-processos-do-gerenciamento-das-partes-interessadas-do-projeto)
 <p>2.1. [Identificar partes interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#21-identificar-partes-interessadas)</p>
 <p>2.2. [ Planejar o gerenciamento das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#22-planejar-o-gerenciamento-das-partes-interessadas)</p>
-<p>2.3. [Controlar e Monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#23-gerenciar-o-engajamento-das-partes-interessadas)</p>
+<p>2.3. [Controlar e Monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#23-monitorar-e-controlar)</p>
 3. [Registro dos Interessado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#3-registro-dos-interessados)
 <p>3.1. [Poder no Projeto x Poder no Produto x Interesse x Conhecimento x Acessibilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#31-poder-no-projeto-x-poder-no-produto-x-interesse-x-conhecimento-x-acessibilidade)</p>
 <p>3.2. [Tratamento aos Interessado: Poder x Interesse](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#31-tratamento-aos-interessado-poder-x-interesse)</p>
