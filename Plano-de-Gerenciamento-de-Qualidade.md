@@ -38,7 +38,7 @@
  
 ##2.2. Requisitos de sucesso do projeto  
   
-  O projeto será considerado um sucesso se atender a todos os critérios de aceitação das entregas, respeitar as restrições e cumprir o cronograma de execução e principalmente atender os requisitos e padrões de qualidade detalhados no plano de projeto.
+  Para que o projeto possa ser considerado um sucesso, é necessário primeiramente definir as condições para isto. Os requisitos de sucesso do presente projeto estão apresentados na sessão abaixo.  
            
 ##2.3. Métricas de Qualidade
   
