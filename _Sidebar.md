@@ -35,7 +35,7 @@
    * [[Segunda Reunião de Alinhamento GPP/MDS 2ª Parte]] 
    * [[Segunda Reunião com o Cliente]] 
    * [[Terceira Reunião de Alinhamento GPP/MDS]] 
-   * [[Quarta Reunião de Alinhamento GPP/MDS]] 
+   * [[Quarta Reunião de Alinhamento GPP/MDS 1ª Parte]] 
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
    * [[Partes Interessadas]] 
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
