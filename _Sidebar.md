@@ -25,6 +25,7 @@
    * [[Cronograma]] 
    * [[Horas Trabalhadas]] 
 * [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Custos)
+   * [[Estimativa de Custo]] 
 * [[Plano de Gerenciamento de Qualidade]]
 * [[Plano de Gerenciamento de Recursos Humanos]]
 * [[Plano de Gerenciamento de Comunicações]]
