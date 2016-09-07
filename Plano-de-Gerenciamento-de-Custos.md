@@ -82,4 +82,14 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 ## 5.	Resultados do projeto
 
 ![](http://i.imgur.com/M7tiGY5.png)
+
 O gráfico compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
+
+| Iteração | Variação do Custo (CV) | Variação do Cronograma (SV) | Índice de Desempenho de Prazos (SPI) | Índice de Desempenho dos Custos (CPI) |
+|----------|------------------------|-----------------------------|--------------------------------------|---------------------------------------|
+| 1        | -$59.68                | -$486.59                    | 0.540                                | 0.905                                 |
+| 2        | -$43.41                | -$893.54                    | 0.659                                | 0.975                                 |
+| 3        | $330.58                | -$701.00                    | 0.836                                | 1.102                                 |
+| 4        | $203.54                | -$1,009.50                  | 0.829                                | 1.043                                 |
+
+A tabela compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
