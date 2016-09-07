@@ -215,7 +215,8 @@ Para desenvolvedores, também é requerido os framework Ionic e Ruby on Rails; u
 | ----------- | ------------- | ------------------ |
 | Encontrar Pontos de Entrega Voluntária de resíduos. | Buscas no google. | Marcações geográficas dos PEV’s próximos através do celular para ampliar o acesso aos mesmos. |
 | Falta de formas de denunciar problemas ambientais e de resíduos. | Reclame aqui e canais de televisão. | Marcações geográficas dos acidentes ambientais através do celular, acelerando o processo de reclamação. |
-| Falta de espaço para divulgação de projetos ambientais. | Publicações na internet e Universidades. | Uma plataforma exclusiva para este tipo de projetos e divulgações. |                
+| Falta de espaço para divulgação de projetos ambientais. | Publicações na internet e Universidades. | Uma plataforma exclusiva para este tipo de projetos e divulgações. |    
+|Gerenciamento de usuários.|Perfis de usuário selecionáveis sem a necessidade de cadastro.|Gestão de usuários para utilização de funcionalidades específicas do sistema.|            
 
 ###3.8 Alternativas e Concorrência     
 Não é de conhecimento nenhum aplicativo semelhante em funcionamento.        
@@ -284,15 +285,32 @@ O layout da aplicação móvel utilizado segue os padrões estabelecidos pelo Go
 A aplicação móvel tem como base estrutural, de marca e design o website criado para o projeto e tem como objetivo ser uma aplicação de fácil acesso, gratuito, open-source e de simples utilização.
 
 Os requisitos recomendados para Android são:
-* Android 2.2 ou superior;
-* Memória RAM de 512mb;
-* 50mb de espaço interno;
-* Serviço de localização e GPS.
 
-E para iOS são os seguintes:
-* iPhone 4s ou superior;
-* iOS 7 ou superior;
-* 50mb de espaço interno.
+<table style="width:100%">
+  <tr>
+     <th>ID</th>
+     <th>Requisito</th>
+  </tr> 
+  <tr>
+     <td>RQ01</td>
+     <td>Android 2.2 ou superior</td>
+  </tr>
+  <tr>
+     <td>RQ02</td>
+     <td>Memória RAM de 512mb</td>
+  </tr>
+  <tr>
+     <td>RQ03</td>
+     <td>50mb de espaço interno</td>
+  </tr>
+  <tr>
+     <td>RQ04</td>
+     <td>Serviço de localização e GPS</td>
+  </tr>
+  <td>RQ04</td>
+     <td>Câmera</td>
+  </tr>
+</table>
 
 Esses requisitos estão sujeitos à alteração.     
      
@@ -304,7 +322,7 @@ O software a ser utilizado pelo usuário, para boa interação com a comunidade 
 
 Se ao utilizar a aplicação forem notificadas irregularidades, como erros ou bugs, entre em contato conosco pelos métodos citados no tópico 10.2 Ajuda On-line.
 
-Eventualmente, ao localizar um ponto de entrega voluntária ou qualquer outra funcionalidade da aplicação, não transporte materiais tóxicos ou de transporte não autorizado; como lixo hospitalar, material radioativo e aparelhos desconhecidos sem uma autorização formal da entidade responsável em sua região.     
+Eventualmente, ao localizar um ponto de entrega voluntária ou qualquer outra funcionalidade da aplicação, não transporte materiais tóxicos ou de transporte não autorizado; como lixo hospitalar, material radioativo e aparelhos desconhecidos sem uma autorização formal da entidade responsável em sua região. 
 
 ##10. Requisitos de Documentação               
 ###10.1 Leia-me  
