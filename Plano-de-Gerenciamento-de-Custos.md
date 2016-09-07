@@ -26,7 +26,7 @@ Segundo o PMBOK, o gerenciamento dos custos do projeto envolve planejar, estimar
 
 O gerenciamento dos custos gira em torno do custo de todos os recursos necessários para completar as atividades do projeto. Tendo como base o PMBOK, foram definidos as seguinte atividades para garantir a gerência dos custos:
 
-![](http://i.imgur.com/ebi0zGD.png)
+![](http://i.imgur.com/O0vgCzk.png)
 
 ### 2.1 Planejar o Gerenciamento dos Custos
 Estabelecer todas as políticas, procedimentos e documentação necessária, com o objetivo de planejar, gerenciar, executar e controlar os custos do projeto. Gerando como artefato o Plano de Gerenciamento de custos.
