@@ -64,11 +64,9 @@ Monitorar as partes interessadas.
 
 ###3.1 Poder no Projeto x Poder no Produto x Interesse x Conhecimento x Acessibilidade
 
-![](http://i.imgur.com/Fcu95ov.png)
 
 ###3.1 Tratamento aos Interessado: Poder x Interesse
 
-![](http://i.imgur.com/53OIZHc.png)
 
 
 
