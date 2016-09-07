@@ -12,6 +12,8 @@
 6. [Documentos Padronizados de Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#6-documentos-padronizados-de-escopo)
 
 ## Histórico de Revisões
+[Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
+
  **Versão** | **Data**   | **Descrição da mudança** | **Responsável** |
 | -----      | -----      | -----                    | -----           |
 | 0.1      | 22/08/2016 | Criação e formatação do documento, e criação do objetivo do plano | Antonio Carvalho|  
