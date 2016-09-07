@@ -57,8 +57,8 @@ O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo
 | Cartolina                 | R$ 7,50      |
 | Fita Adesiva              | R$ 3,60      |
 | *Recurso Humano*            |          |
-| Menbros da Equipe MDS/GPP | R$ 22958,33 |
-| Menbros da Equipe Coach   | R$ 918,33 |
+| Membros da Equipe MDS/GPP | R$ 22958,33 |
+| Membros da Equipe Coach   | R$ 918,33 |
 | *Total*                     | R$ 42027,95 |
 | *Reserva (10%)*             | R$ 4202,795 |
 | **Total Final**               | R$ 46230,74 | 
@@ -68,15 +68,15 @@ Para obter um controle de custo eficiente, o grupo deve coletar as horas de trab
 
 A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 
-| Indicador | Descrição                           | Fómula                                                   | Parâmetros                                                                                                           |
+| Indicador | Descrição                           | Fórmula                                                   | Parâmetros                                                                                                           |
 |-----------|-------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
 | BCWP      | Custo Orçado do Trabalho Executado. | Percentagem do Projeto Realizado x Custo Total Planejado | Não há                                                                                                               |
 | ACWP      | Custo Real do Trabalho Realizado.   | Horas Reais Gastas x Valor de Trabalho por hora          | Não há                                                                                                               |
 | BCWS      | Valor Planejado                     | Horas Planejadas x Valor de Trabalho por hora            | Não há                                                                                                               |
 | CV        | Variação do Custo do Projeto        | BCWP - ACWP                                              | CV > 0; Valor agregado abaixo do planejado / CV< 0; Valor agregado inferior ao que se gastou.                        |
 | SV        | Variação do Cronograma              | BCWP - BCWS                                              | SV > 0; Projeto Adiantado / SV < 0; Projeto Atrasado                                                                 |
-| SPI       | Indice de Desempenho de Prazos      | BCWP / BCWS                                              | SPI > 1; Adiantado / SPI = 1; Custo conforme planejado / SPI < 1; Atrasado                                           |
-| CPI       | Indice de Desempenho dos Custos     | BCWP / ACWP                                              | CPI > 1; Mais baixo que o planejado / CPI = 1; Custo conforme o planejado / CPI < 1; Custo mais alto que o planejado |
+| SPI       | Índice de Desempenho de Prazos      | BCWP / BCWS                                              | SPI > 1; Adiantado / SPI = 1; Custo conforme planejado / SPI < 1; Atrasado                                           |
+| CPI       | Índice de Desempenho dos Custos     | BCWP / ACWP                                              | CPI > 1; Mais baixo que o planejado / CPI = 1; Custo conforme o planejado / CPI < 1; Custo mais alto que o planejado |
 
 ## 5.	Resultados do projeto
 
