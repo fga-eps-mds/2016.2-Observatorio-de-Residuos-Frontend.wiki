@@ -27,7 +27,7 @@
 Este documento descreve o processo de Gerenciamento de Escopo do projeto, listando as atividades envolvidas no planejamento, definição, validação, documentação e controle do escopo.
 
 ## 2. Processo de Gerenciamento do Escopo
-![PGE](http://i.imgur.com/YpKxJvD.png)
+![PGE](http://i.imgur.com/x3WgcfX.png)
 
 ### 2.1. Planejar Gerenciamento do Escopo
 
