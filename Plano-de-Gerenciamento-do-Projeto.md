@@ -1,5 +1,3 @@
-# Plano de Gerenciamento do Projeto
-
 ## Sumário
 1. [Objetivos deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#1-objetivos-deste-documento)
 2. [Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#2-escopo)
