@@ -69,9 +69,3 @@
 | 4.1      | Tô de Olho | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 30%. | Ao término do desenvolvimento da Release 1  |
 | 6.1      | Tô Contribuindo | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 90%. | Ao término do desenvolvimento da Release 2 |
 | 6.1      | Ponto de Entrega Voluntária | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 90%. | Ao término do desenvolvimento da Release 2 |
- 
-#3. Garantia de Qualidade do Projeto  
-  
-  Nesta parte do documento são definidas atividades de melhoria contínua utilizadas no decorrer do prjeto.  
-
-##3.1. Processos de Melhoria Contínua
