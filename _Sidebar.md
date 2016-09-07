@@ -53,6 +53,7 @@
 ## **Desenvolvimento**
 * [[Aplicação para Dispositivos Móveis]]
 * [Aplicação Web] (http://observatorioderesiduos.unb.br/)
+* [[Políticas de git]]
 
 ## **Ferramentas**
 * [Ionic Framework] (http://ionicframework.com/)
