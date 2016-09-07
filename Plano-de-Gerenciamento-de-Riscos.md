@@ -1,1 +1,129 @@
-...
+# Plano de Gerenciamento de Riscos  
+
+##Histórico da Revisão
+| Data     | Versão | Descrição | Autor |
+|----------|--------|-----------|-------|
+| 03/09/16 | 0.1    | Elaboração do Objetivo, da Estrutura Analítica dos Riscos, identificação dos riscos, definição de probabilidade e impacto dos riscos | Lucas Amoêdo, Leonardo Sagmeister |
+| 04/09/16 | 0.2    | Refinamento da Estrutura Analítica dos Riscos, finalização das descrições dos riscos identificados |
+Lucas Amoêdo | 
+
+#1. Objetivos deste Documento  
+
+Este documento tem como objetivo levantar os riscos envolvidos no projeto, classificá-los quanto ao tipo, analisá-los qualitativa e quantitativamente, definir as responsabilidades dos membros do projeto diante dos riscos, e  propor estratégias e ações para contorná-los.
+
+#2. Papéis e Responsabilidades
+  
+| Papel  | Responsabilidade |
+|--------|------------------|
+| Gestor | Identificar riscos com impactos negativos ao projeto, planejar uma eficiente gerência de riscos, coordenar ações para prevenção e mitigação de riscos, auxiliar a equipe do projeto a se recuperar de um risco de impacto negativo. |
+| Desenvolvedor | Garantir qualidade do produto, diminuir a complexidade do trabalho, manter um bom nível de desempenho do produto, contornar riscos relacionado ao nível técnico do trabalho. |
+
+#3. Estrutura Analítica dos Riscos
+A Estrutura Analítica dos Riscos (EAR) define a classificação mais comum de riscos por tipo, e serve como um guia durante o levantamento de riscos do projeto. (Fonte: PMBOK)  
+
+#4. Definição de Probabilidade e Impacto dos Riscos
+
+Para a definição de níveis de probabilidade de concretização de risco, foi utilizada a seguinte tabela:  
+
+| Probabilidade | % de Certeza |
+|---------------|--------------|
+| Baixa         | 0 ~ 30       |
+| Média         | 30 ~ 60      |
+| Alta          | > 60         |
+
+A seguinte matriz foi utilizada para mapear a criticidade dos riscos, comparando sua probabilidade com seu impacto:
+
+| Probabilidade / Impacto | Baixa   | Média   | Alta  |
+|-------------------------|---------|---------|-------|
+| Baixo                   | Pequena | Pequena | Média |
+| Médio                   | Pequena | Média   | Alta  |
+| Alto                    | Média   | Alta    | Alta  |
+
+#5. Técnicas e Ferramentas para o Planejamento de Resposta ao Risco  
+
+##5.1. Técnico  
+  
+Dificuldade na implementação da Linguagem (Tecnologia)  
+> * Efeito: Má implementação da aplicação, o que pode levar ao não cumprimento dos requisitos, gerando um produto incompleto e ineficiente.
+> * Probabilidade: Média
+> * Impacto: Alto
+> * Criticidade: Alta
+> * Ação: Realizar treinamentos e produzir e disponibilizar tutoriais.
+> * Estratégia: Mitigar
+  
+  
+Alteração dos requisitos por parte do cliente (Requisitos)
+> * Efeito: Atraso e diminuição da produtividade do desenvolvimento do projeto, levando ao gasto desnecessário de recursos financeiros, gerando perda.
+> * Probabilidade: Baixa
+> * Impacto: Alto
+> * Criticidade: Média
+> * Ação: Analisar todos os requisitos afetados por meio da rastreabilidade e realizar as alterações necessárias, adequando o trabalho às novas decisões.
+> * Estratégia: Aceitar
+  
+  
+Falta de cobertura de testes unitários (Qualidade)
+> * Efeito: Perda da garantia da qualidade, o que pode levar à um produto falho e/ou defeituoso.
+> * Probabilidade: Baixa
+> * Impacto: Alto
+> * Criticidade: Média
+> * Ação: Monitorar a cobertura destes testes, não aceitar trabalho não testado como trabalho completo.
+> * Estratégia: Prevenir
+  
+  
+Coleta errônea de requisitos (Requisitos)
+> * Efeito: Retrabalho, má implementação do produto, não suprimento das necessidades do cliente.
+> * Probabilidade: Baixa
+> * Impacto: Alto
+> * Ação: Todos os requisitos coletados devem ser validados com o cliente.
+> * Estratégia: Prevenir
+  
+  
+##5.2. Organizacional  
+  
+Abandono de membro da equipe (Recursos)
+> * Efeito: Aumento da carga de trabalho para os demais membros do grupo. 
+> * Probabilidade: Baixa
+> * Impacto: Alto
+> * Ação: Redistribuir o trabalho entre os membros restantes da equipe
+> * Estratégia: Aceitar
+  
+  
+Priorização errônea dos requisitos (Priorização)
+> * Efeito: Demora na entrega de valor para o cliente.
+> * Probabilidade: Baixa
+> * Impacto: Médio
+> * Ação: Reanalisar a priorização dos requisitos e realocar esforços para os requisitos de maior prioridade.
+> * Estratégia: Mitigar
+  
+  
+Impossibilidade de acesso ao banco de dados da aplicação (Dependência)
+> * Efeito: Impossibilidade de integração com a aplicação web.
+> * Probabilidade: Baixa
+> * Impacto: Médio
+> * Ação: Criar e utilizar um banco de dados próprio com novos dados não relacionados à aplicação web.
+> * Estratégia: Aceitar
+
+##5.3. Gerencial  
+  
+Estimativas equivocadas de tempo de atividades (Estimativas)
+> * Efeito: Esforço demasiado para o cumprimento dos prazos errôneos, possível atraso de atividades, possível aumento no > * custo do projeto.
+> * Probabilidade: Médio
+> * Impacto: Baixo
+> * Ação: Alocar um gestor experiente para a elaboração do cronograma. Utilização da análise PERT.
+> * Estratégia: Prevenir
+  
+  
+Risco não comunicado (Comunicação)
+> * Efeito: Não correção do risco não comunicado.
+> * Probabilidade: Médio
+> * Impacto: Alto
+> * Ação: Incentivar a comunicação de riscos entre os membros da equipe.
+> * Estratégia: Prevenir
+  
+  
+Atraso no cumprimento das atividades do cronograma (Controle)
+> * Efeito: Demora na entrega de valor para o cliente, esforço excessivo para a execução das atividades, aumento no custo do projeto.
+> * Probabilidade: Média
+> * Impacto: Médio
+> * Ação: Monitoramento diário das atividades da equipe em relação às atividades do cronograma do projeto, auxílio mútuo quando percebido risco de atraso.
+> * Estratégia: Prevenir
