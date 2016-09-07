@@ -48,4 +48,5 @@ Uma vez definido o escopo, ele deve ser controlado durante todo o restante do pr
 
 ## 4. Documentos Padronizados de Escopo
 **Termo de Abertura do Projeto:** Descreve, em alto nível, o escopo definido, exibindo uma estrutura em tópicos para o imediato  percebimento das características do produto.
+
 **Documento de Visão:** Detalha o escopo, descrevendo as funcionalidades do produto, tais como foram especificadas em conjunto com o cliente.
