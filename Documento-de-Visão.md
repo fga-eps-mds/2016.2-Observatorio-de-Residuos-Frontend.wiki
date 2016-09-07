@@ -75,8 +75,6 @@
 
 * [10.3 Guias de Instalação](#103-guias-de-instala%C3%A7%C3%A3o)
 
-* [10.4 Rotulação e Embalagem](#104-rotula%C3%A7%C3%A3o-e-embalagem)
-
 ##**Histórico de Versões**
 
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
@@ -93,6 +91,7 @@
 | 1.1      | 22/08/2016 | [Precedência e Prioridade](#8-preced%C3%AAncia-e-prioridade)   | Luiz            |
 | 1.2      | 22/08/2016 | [Requisitos de Documentação](#10-requisitos-de-documenta%C3%A7%C3%A3o) | Jeferson        |
 | 1.3      | 22/08/2016 | Revisão do documento de visão                                  | Cauê, Gustavo, Jeferson, Luiz e Pablo |
+| 1.4      | 07/09/2016 | Revisão do documento de visão                                  | Jeferson |
 
 ##1. Introdução
 ###1.1 Propósito
@@ -345,6 +344,3 @@ Câmera: Usar as câmeras do dispositivo
 
 **10.3.2 Guia de Instalação - iOS**       
 Será adicionado posteriormente.     
- 
-###10.4 Rotulação e Embalagem     
-As rotulações e embalagens do aplicativo serão ainda desenvolvidas em etapas futuras e disponibilizados no início da fase de implementação, sendo que tudo que for utilizado será open-source.
