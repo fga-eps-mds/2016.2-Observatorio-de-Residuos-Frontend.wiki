@@ -11,7 +11,7 @@
 <p>2.7 [Controlar Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#27-controlar-cronograma)</p>
 <p>2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#271-avan%C3%A7o-f%C3%ADsico)</p>
 <p>2.7.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#272-tarefas-atrasadas)</p>
-3. [Matriz de Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#3-matriz-de-responsabilidades)
+3. [Matriz de Responsabilidades no Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#3-matriz-de-responsabilidades)
 
 ## Histórico da Revisão
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
@@ -109,7 +109,7 @@ Para padronização do controle de avanço físico das atividades do projeto, fi
 Em caso de atraso em alguma atividade, dependendo da gravidade, mandar uma mensagem instantânea para a equipe ou organizar reuniões emergenciais seguindo o processo estabelecido no Plano de Gerenciamento de Comunicação. Em casos assim, deverá ser definido um plano de ação de acordo com a situação da atividade.
 No caso de atividades ligadas ao caminho crítico do projeto, deverá ser feita uma reunião emergencial para tomadas de decisões que evitem ou minimizem os impactos negativos do atraso.
 
-##3. Matriz de Responsabilidades
+##3. Matriz de Responsabilidades no Cronograma
 
 | Atividades                                          | GPP | MDS | Cliente |
 |-----------------------------------------------------|-----|-----|---------|
