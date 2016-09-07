@@ -49,6 +49,7 @@ O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo
 | Computadores/Notebook     | R$ 1.749,00    |
 | *Serviços*                  |          |
 | Internet 25 Mbps (Vivo)   | R$ 575,00      |
+| Publicação na Play Store   | R$ 80,00      |
 | *Material*                  |          |
 | Post-it                   | R$ 21,98    |
 | Canetinha                 | R$ 19,8     |
@@ -59,9 +60,9 @@ O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo
 | *Recurso Humano*            |          |
 | Membros da Equipe MDS/GPP | R$ 22958,33 |
 | Membros da Equipe Coach   | R$ 918,33 |
-| *Total*                     | R$ 42027,95 |
-| *Reserva (10%)*             | R$ 4202,795 |
-| **Total Final**               | R$ 46230,74 | 
+| *Total*                     |  R$  42,107.95  |
+| *Reserva (10%)*             |  R$  4,210.79  |
+| **Total Final**               |  R$  46,318.74  | 
 
 ## 4.	Interpretação dos custos
 Para obter um controle de custo eficiente, o grupo deve coletar as horas de trabalho de cada integrante, separando por atividade e atribuindo esse valor a elas. Com este valor em horas calcula-se a duração real de uma atividade e compara-se ao planejado.
