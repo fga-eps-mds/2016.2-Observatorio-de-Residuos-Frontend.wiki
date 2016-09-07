@@ -22,7 +22,7 @@
 | PG - Recursos Humanos                             | 5.005              | 4.00         |
 | PG - Comunicação                                  | 5.005              | 3.78         |
 | PG - Partes Interessadas                          | 5.005              | 1.58         |
-| Documento de Aquitetura                           | 28.6               | 1.83         |
+| Documento de Arquitetura                           | 28.6               | 1.83         |
 | Diagrama de Caso de Uso                           | 7.15               | 2.33         |
 | Dojo de Git                                       | 15.73              | 3.92         |
 | Reunião Alinhamento 3                             | 9.438              | 8.92         |
@@ -61,7 +61,7 @@
 | Finalizar / Editar incidente - Tô de olho         | 5.72               | 0.00         |
 | Refinamento de layout e documentos                | 7.15               | 1.58         |
 | Manual, Suporte e Ajuda ao Usuário                | 8.58               | 0.83         |
-| Desenvolvimento de teste Unitario                 | 42.9               | 0.00         |
+| Desenvolvimento de teste Unitário                 | 42.9               | 0.00         |
 | Controle e monitoramento                          | 34.32              | 22.63        |
 | Preparar ambiente para 2ª fase do projeto         | 21.45              | 0.00         |
 | **Iteração 6**                                       |          ---            |    ---            |
