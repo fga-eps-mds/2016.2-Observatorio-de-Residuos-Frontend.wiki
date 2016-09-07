@@ -12,6 +12,7 @@
 Este documento descreve o processo de Gerenciamento de Escopo do projeto, listando as atividades envolvidas no planejamento, definição, validação, documentação e controle do escopo.
 
 ## 2. Processo de Gerenciamento do Escopo
+![PGE](http://i.imgur.com/geYcEec.png)
 
 ### 2.1. Elicitar Requisitos
 É realizada uma reunião entre as partes interessadas, onde as ideias iniciais do projeto são transmitidas e discutidas. As necessidades e expectativas associadas ao projeto são levantadas e agrupadas na forma de requisitos. 
