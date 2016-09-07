@@ -8,7 +8,7 @@
 4. [Processo de Mudança de requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#4-processo-de-mudan%C3%A7a-de-requisitos)
 5. [Rastreabilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Requisitos#5-rastreabilidade)
 
-## Histórico de versão
+## Histórico de Revisão
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
