@@ -1,4 +1,4 @@
-1. [Objetivo do Documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#1-objetivo-do-documento)
+1. [Objetivos do Documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#1-objetivo-do-documento)
 2. [Papéis e Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#2-papéis-e-responsabilidades)
 3. [Estrutura Analítica dos Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#3-estrutura-analítica-dos-riscos)
 4. [Definição de Probabilidade e Impacto dos Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#4-definição-de-probabilidade-e-impacto-dos-riscos)
