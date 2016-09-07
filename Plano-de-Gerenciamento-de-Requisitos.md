@@ -23,30 +23,35 @@
 
 Este documento tem por objetivo descrever o plano de gerenciamento de requisitos do projeto mobile do Observatório de resíduos. Descrevendo como os requisitos serão analisados, documentados e gerenciados do início ao fim desse projeto, sendo este documento um componente do plano de gerenciamento do projeto.
 
-##2. Gerenciamento dos requisitos
+##2. Processo de gerenciamento dos requisitos
+![PGR](http://i.imgur.com/LTXE81j.jpg)
 
 O gerenciamento de requisitos do projeto se encontra no plano de gerenciamento de requisitos, o qual é desenvolvido na fase de planejamento do projeto, englobando os principais processos dos requisitos com o objetivo de orientar a equipe do projeto com relação a como esses processos serão executados, controlados, monitorados e finalizados. 
 
-##2.1. Planejamento da gerencia de requisitos
+###2.1. Planejamento da gerencia de requisitos
 
 Os requisitos serão levantados durante a fase de planejamento do projeto após a identificação e análise das partes interessadas, no qual foi considerado o nível de influência de cada uma das partes interessadas, sendo utilizado o [plano de gerenciamento de partes interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas). 
 O processo da coleta dos requisitos foi feito com o intuito extrair das necessidades das partes interessadas os requisitos os quais são base para a construção da estrutura analítica do projeto.
 
-##2.2. Ferramentas
+###2.2. Coletar Requisitos
+
+É realizada uma reunião entre as partes interessadas, onde as ideias iniciais do projeto são transmitidas e discutidas. As necessidades e expectativas associadas ao projeto são levantadas e agrupadas na forma de requisitos. Essa atividade gera como artefato a [matriz de rastreabilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Matriz-de-rastreabilidade).
+
+###2.3. Priorização de requisitos
+
+A priorização dos requisitos será determinada de acordo com a demanda necessária para entregas principais do projeto, conforme consta no [cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma) do projeto.
+
+###2.4. Monitorar e Controlar 
+
+O gerenciamento de mudanças será realizado durante a execução de todo o projeto, onde caso tenha a demanda de mudança dos requisitos do projeto deverá ser analisada o impacto inferido no mesmo, identificado através da rastreabilidade estabelecida. O mesmo encontra-se detalhado na gestão de mudança de Escopo presente no [plano de gerenciamento do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#7-gest%C3%A3o-de-mudan%C3%A7a-de-escopo).
+
+##3. Ferramentas
 
 **Entrevistas**: Reuniões dos membros da equipe de gerencia com outras partes interessadas no projeto selecionadas para serem entrevistadas. Fazendo perguntas referentes ao projeto ao entrevistado com o intuito de coletar os dados referentes ao projeto a ser desenvolvido.
 
 **Grupos de discussão**: Agrupamento das partes interessadas para debate com o intuito de identificar e detalhar os principais requisitos a serem criados no projeto.
 
-##3. Priorização de requisitos
-
-A priorização dos requisitos será determinada de acordo com a demanda necessária para entregas principais do projeto, conforme consta no [cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma) do projeto.
-
-##4. Monitorar e Controlar 
-
-O gerenciamento de mudanças será realizado durante a execução de todo o projeto, onde caso tenha a demanda de mudança dos requisitos do projeto deverá ser analisada o impacto inferido no mesmo, identificado através da rastreabilidade estabelecida. O mesmo encontra-se detalhado na gestão de mudança de Escopo presente no [plano de gerenciamento do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#7-gest%C3%A3o-de-mudan%C3%A7a-de-escopo).
-
-##5. Rastreabilidade
+##4. Rastreabilidade
 
 A rastreabilidade foi determinada de forma a estabelecer o vínculo de dependência dos casos de uso do projeto até as necessidades do cliente, com o intuito de servir de informação auxiliar para a análise de impacto das mudanças. A Matriz de Rastreabilidade foi estipulada para servir de meio de identificação do impacto das mudanças no escopo, seguindo uma rastreabilidade vertical onde teria a visão do vinculo do problema, necessidades dos usuários e dos casos de uso do projeto. Mas detalhes da rastreabilidade podem ser vistos na [Matriz de rastreabilidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Matriz-de-rastreabilidade).
 
