@@ -62,12 +62,9 @@ O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo
 | Menbros da Equipe Coach   | R$ 918,33 |
 | *Total*                     | R$ 42027,95 |
 | *Reserva (10%)*             | R$ 4202,795 |
-| **Total Final**               | R$ 46230,74 |
+| **Total Final**               | R$ 46230,74 | 
 
-## 4.	Controlar custos
-O Controle de custos do projeto deve ser realizado ao decorrer do projeto. Dessa forma possíveis problemas encontrados durante a execução do projeto podem ser analisados e minimizados em fases posteriores, evitando assim problemas mais graves ao fim do projeto. 
-
-## 5.	Interpretação dos custos
+## 4.	Interpretação dos custos
 Para obter um controle de custo eficiente, o grupo deve coletar as horas de trabalho de cada integrante, separando por atividade e atribuindo esse valor a elas. Com este valor em horas calcula-se a duração real de uma atividade e compara-se ao planejado.
 
 A tabela a seguir apresenta os índices de custo que este projeto utiliza.
@@ -82,6 +79,6 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 | SPI       | Indice de Desempenho de Prazos      | BCWP / BCWS                                              | SPI > 1; Adiantado / SPI = 1; Custo conforme planejado / SPI < 1; Atrasado                                           |
 | CPI       | Indice de Desempenho dos Custos     | BCWP / ACWP                                              | CPI > 1; Mais baixo que o planejado / CPI = 1; Custo conforme o planejado / CPI < 1; Custo mais alto que o planejado |
 
-## 6.	Resultados do projeto
+## 5.	Resultados do projeto
 
 **EM BREVE**
