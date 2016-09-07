@@ -340,7 +340,4 @@ Identidade: Usa um ou mais dos seguintes itens: contas no dispositivo, dados de 
 Fotos/mídia/arquivos: Usa um ou mais dos seguintes itens: armazenamento externo e arquivos do dispositivo, como imagens, vídeos ou áudio
 Agenda: Usar as informações da agenda
 Localização: Usa o local do dispositivo
-Câmera: Usar as câmeras do dispositivo
-
-**10.3.2 Guia de Instalação - iOS**       
-Será adicionado posteriormente.     
+Câmera: Usar as câmeras do dispositivo 
