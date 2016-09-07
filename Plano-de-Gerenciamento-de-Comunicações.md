@@ -23,7 +23,7 @@ O Plano de Gerenciamento de Comunicações detalha a maneira pela qual as comuni
 
 ##2.  Descrição dos Processos e Procedimentos de Gerenciamento de Comunicações
 
-![](http://i.imgur.com/C8XVrny.png)
+![](http://i.imgur.com/5TQzXSD.png?1)
 
 ###2.1. Plano de Comunicação
 
