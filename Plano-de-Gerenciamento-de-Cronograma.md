@@ -8,7 +8,7 @@
 <p>2.5. [Estimar Duração](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#25-estimar-dura%C3%A7%C3%A3o)</p>
 <p>2.6. [Desenvolver Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#26-desenvolver-cronograma)</p>
 <p>2.6.1 [Principais Marcos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#27-controlar-cronograma)</p>
-<p>2.7 [Controlar e Monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#27-controlar-cronograma)</p>
+<p>2.7 [Controlar e Monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#27-controlar-e-monitorar)</p>
 <p>2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#271-avan%C3%A7o-f%C3%ADsico)</p>
 <p>2.7.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#272-tarefas-atrasadas)</p>
 3. [Matriz de Responsabilidades no Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#3-matriz-de-responsabilidades-no-cronograma)
@@ -29,8 +29,7 @@ O PMBOK define o Plano de Gerenciamento do Tempo como item necessário para real
 
 ##2. Processo de Gerenciamento do Tempo
 
-![](http://i.imgur.com/8GlGpAB.png)
-
+![](http://i.imgur.com/h58yCnM.png)
 ###2.1. Planejar o Gerenciamento do Cronograma
 
 O objetivo do planejar o gerenciamento do cronograma é estabelecer políticas, os procedimentos e documentação necessária para planejar, desenvolver, gerenciar, executar e controlar o cronograma do projeto. Essa atividade gera o plano de gerenciamento de cronograma.
