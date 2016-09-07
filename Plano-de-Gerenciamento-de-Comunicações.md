@@ -70,7 +70,7 @@ Após a reunião, é registrado um documento com tópicos representando, breveme
 |Google Drive      |Ferramenta de armazenamento em nuvem, utilizada para divulgar informações pertinentes aos gerentes, ao time de desenvolvimento ou à ambas as partes.|
 |Google Hangouts   |Ferramenta para comunicação em tempo real, por texto, voz ou vídeo, entre vários membros da equipe simultaneamente.|
 |WhatsApp          | Aplicativo mobile de comunicação textual instantânea, utilizado para a troca de mensagens rápidas. Utilizado comumente para notificações ou perguntas breves.|
-
+|Slack             |Aplicativo mobile de comunicação textual instantânea, utilizado num primeiro momento do projeto para troca de mensagens rápidas. Para criar um hábito de utilizar está ferramenta que será bastante demandada durante a segunda etapa do projeto.|
 
 ##4. Política de Reuniões
 Em ordem, como é executada a politica de reuniões do projeto.
