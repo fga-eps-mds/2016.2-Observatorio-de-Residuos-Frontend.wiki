@@ -16,7 +16,7 @@
 | 23/08/2016 | 0.1    | Criação e Fomatação do Documento                           | Antonio Carvalho |
 | 03/09/2016 | 0.2    | Definição das Entregas do Projeto e Critérios de Aceitação | Vitor Nere       |
 | 06/09/2016 | 0.3    | Definição das Ferramentas e das Métricas de Qualidade      | Lucas Amoêdo     |
-| 06/09/2016 | 1.1    | Definição dos Objetivos do Documento, Gerenciamento da Qualidade, Processos Gerenciamento da Qualidade e Requisitos de Qualidade | Leonardo Sagmeister | 
+| 06/09/2016 | 1.0    | Definição dos Objetivos do Documento, Gerenciamento da Qualidade, Processos Gerenciamento da Qualidade e Requisitos de Qualidade | Leonardo Sagmeister | 
 
 #1. Objetivo deste Documento  
 
@@ -66,7 +66,6 @@
 | SimpleCov    | Ferramenta de analise de cobertura de código para Ruby on Rails. | Uma vez a cada pull request realizado. | Gerente do Projeto |
 | Karma Coverage | Ferramenta de análise de cobertura de código que pode ser usada para AngularJS. | Uma vez a cada dois dias, ou imediatamente antes da realização de um merge entre branches. | Gerente do Projeto |
 | Cucumber | Ferramenta de análise de testes de aceitação. | Utilizado durante a segunda etapa do projeto para realizar os testes relacionados as histórias de usuário. | Gerente e Desenvolvedor do Projeto |  
-| Travis | Ferramenta de integração contínua. |A. | Gerente e Desenvolvedor do Projeto |  
 
 ##2.5. Entregas do Projeto e Critérios de Aceitação  
    
