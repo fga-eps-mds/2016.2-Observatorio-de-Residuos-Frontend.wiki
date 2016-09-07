@@ -26,6 +26,10 @@
   
   O plano de qualidade é um documento de suma importância para o bom desenvolvimento do projeto. Nele são descritos os processos utilizados para garantir a qualidade final do projeto. Este documento, desenvolvido durante a fase de planejamento, é utilizado para confirmar requisitos e evidenciar padrões de qualidade utilizados. Ele é responsável por garantir a coesão e eficiência da aplicação desenvolvida.  
  
+##2.1. Processo Geral  
+  
+![](http://i.imgur.com/pL2Oxa8.png?2)  
+  
 ##2.1. Processos de Gerenciamento da Qualidade  
  
   Os processos principais desenvolvidos pela atividade de gerenciamento de qualidade são:  
