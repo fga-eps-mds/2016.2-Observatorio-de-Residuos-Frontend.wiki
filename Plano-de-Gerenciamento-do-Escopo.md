@@ -1,4 +1,13 @@
 ## Sumário
+1. [Objetivo deste documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#1-objetivo-deste-documento)
+2. [Processo de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#2-processo-de-gerenciamento-do-escopo)
+<p> 2.1. [Elicitar Requisitos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#21-elicitar-requisitos)</p>
+<p> 2.2. [Definir o Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#22-definir-o-escopo)</p>
+<p> 2.3. [Planejar atividades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#23-planejar-atividades)</p>
+<p> 2.3. [Validar Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#24-validar-escopo)</p>
+<p> 2.3. [Controlar e monitorar escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#25-controlar-e-monitorar-escopo)</p>
+3. [Premissas e Restrições](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#3-premissas-e-restri%C3%A7%C3%B5es)
+4. [Documentos Padronizados de Escopo](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo#4-documentos-padronizados-de-escopo)
 
 ## Histórico de Revisões
  **Versão** | **Data**   | **Descrição da mudança** | **Responsável** |
