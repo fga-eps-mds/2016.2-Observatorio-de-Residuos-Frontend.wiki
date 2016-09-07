@@ -27,7 +27,7 @@
 Este documento descreve o processo de Gerenciamento de Escopo do projeto, listando as atividades envolvidas no planejamento, definição, validação, documentação e controle do escopo.
 
 ## 2. Processo de Gerenciamento do Escopo
-![PGE](http://i.imgur.com/MwwsmaO.png)
+![PGE](http://i.imgur.com/YpKxJvD.png)
 
 ### 2.1. Planejar Gerenciamento do Escopo
 
@@ -46,7 +46,7 @@ Criar a EAP é o processo em que se subdivide todos os produtos e o trabalho do 
 ### 2.4. Validar Escopo
 Valida-se com o cliente o escopo definido. A validação é feita em reunião presencial, onde o escopo definido é mostrado e detalhadamente explicado pelos gestores do projeto. Espera-se, então, pelo feedback do cliente.
 
-### 2.5. Controlar e Monitorar Escopo
+### 2.5. Controlar e Monitorar
 Uma vez definido o escopo, ele deve ser controlado durante todo o restante do projeto, essa atividade busca verificar o andamento do escopo do projeto e produto e gerencia alterações na linha de base de escopo.
 
 ## 3. Justificativa do projeto
