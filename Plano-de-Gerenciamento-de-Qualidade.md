@@ -23,14 +23,17 @@
   
 #2. Gerenciamento da Qualidade
   
-  Gerenciar a qualidade do projeto requer um plano de qualidade englobado os principais processos de qualidade definidos abaixo. O plano de qualidade é desenvolvido durante a fase de planejamento do projeto para confirmar requisitos e padrões da qualidade aplicáveis ao projeto e as suas entregas e gerenciar os processos de projeto aprovados.
+  O plano de qualidade é um documento de suma importância para o bom desenvolvimento do projeto. Nele são descritos os processos utilizados para garantir a qualidade final do projeto. Este documento, desenvolvido durante a fase de planejamento, é utilizado para confirmar requisitos e evidenciar padrões de qualidade utilizados. Ele é responsável por garantir a coesão e eficiência da aplicação desenvolvida.  
  
 ##2.1. Processos de Gerenciamento da Qualidade  
  
-Garantia de Qualidade
-
- 
-Controle de Qualidade
+  Os processos principais desenvolvidos pela atividade de gerenciamento de qualidade são:  
+  > * Planejar o Gerenciamento de Qualidade  
+  > Responsável por identificar requisitos e padrões;
+  > * Realizar a Garantia da Qualidade  
+  > Processo de auditoria dos requisitos de qualidade;
+  > * Realizar Controle de Qualidade  
+  > Processo responsável pela tomada de decisões e pelo mantimento da atividade de qualidade.
  
 ##2.2. Requisitos de sucesso do projeto  
   
