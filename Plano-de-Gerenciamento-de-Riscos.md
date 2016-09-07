@@ -11,8 +11,7 @@
 | Data     | Versão | Descrição | Autor |
 |----------|--------|-----------|-------|
 | 03/09/16 | 0.1    | Elaboração do Objetivo, da Estrutura Analítica dos Riscos, identificação dos riscos, definição de probabilidade e impacto dos riscos | Lucas Amoêdo, Leonardo Sagmeister |
-| 04/09/16 | 0.2    | Refinamento da Estrutura Analítica dos Riscos, finalização das descrições dos riscos identificados |
-Lucas Amoêdo | 
+| 04/09/16 | 0.2    | Refinamento da Estrutura Analítica dos Riscos, finalização das descrições dos riscos identificados | Lucas Amoêdo | 
 
 #1. Objetivos do Documento  
 
