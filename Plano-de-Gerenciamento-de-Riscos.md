@@ -61,7 +61,7 @@ Dificuldade na implementação da Linguagem (Tecnologia)
   
   
 Alteração dos requisitos por parte do cliente (Requisitos)
-> * Efeito: Atraso e diminuição da produtividade do desenvolvimento do projeto, levando ao gasto desnecessário de recursos financeiros, gerando perda.
+> * Efeito: Atraso e diminuição da produtividade do desenvolvimento do projeto, levando ao gasto desnecessário de recursos , gerando perda.
 > * Probabilidade: Baixa
 > * Impacto: Alto
 > * Criticidade: Média
