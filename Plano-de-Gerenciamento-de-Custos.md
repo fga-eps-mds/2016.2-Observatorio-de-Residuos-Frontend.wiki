@@ -101,19 +101,19 @@ A tabela compreende desde a inicialização do projeto até a última iteração
 | Viabilidade do Projeto (Planejamento)             | 14,30              | 14,28        | 100,00%           | $218,79                  | $218,54              | $218,79                   |
 | Abertura do projeto e primeiro encontro de equipe | 11,30              | 11,30        | 100,00%           | $172,84                  | $172,89              | $172,84                   |
 | Definir Tecnologia                                | 11,30              | 4,33         | 40,00%            | $69,14                   | $66,30               | $172,84                   |
-| Elaborar Termo de Abertura                        | 10,73              | -            | 0,00%             | $0,00                    | $0,00                | $164,09                   |
-| Cronograma Preliminar do Projeto                  | 7,15               | -            | 0,00%             | $0,00                    | $0,00                | $109,40                   |
-| Reunião de elicitação de requisitos               | 3,58               | -            | 0,00%             | $0,00                    | $0,00                | $54,70                    |
-| Reunião de validação de requisitos                | 3,58               | -            | 0,00%             | $0,00                    | $0,00                | $54,70                    |
+| Elaborar Termo de Abertura                        | 10,73              | 0,00         | 0,00%             | $0,00                    | $0,00                | $164,09                   |
+| Cronograma Preliminar do Projeto                  | 7,15               | 0,00         | 0,00%             | $0,00                    | $0,00                | $109,40                   |
+| Reunião de elicitação de requisitos               | 3,58               | 0,00         | 0,00%             | $0,00                    | $0,00                | $54,70                    |
+| Reunião de validação de requisitos                | 3,58               | 0,00         | 0,00%             | $0,00                    | $0,00                | $54,70                    |
 | Reunião Alinhamento 1                             | 7,15               | 11,25        | 100,00%           | $109,40                  | $172,13              | $109,40                   |
 | Iteração 2                                        |                    |              | 83,14%            | $1.157,40                | $1.141,13            | $1.564,35                 |
-| Elaborar EAP                                      | 10,73              | -            | 0,00%             | $0,00                    | $0,00                | $164,09                   |
+| Elaborar EAP                                      | 10,73              | 0,00         | 0,00%             | $0,00                    | $0,00                | $164,09                   |
 | Documento de Visão                                | 35,75              | 25,42        | 60,00%            | $328,19                  | $388,88              | $546,98                   |
 | PG - Escopo                                       | 17,88              | 7,83         | 100,00%           | $273,49                  | $119,85              | $273,49                   |
-| PG - Projeto                                      | 25,03              | -            | 0,00%             | $0,00                    | $0,00                | $382,88                   |
+| PG - Projeto                                      | 25,03              | 0,00         | 0,00%             | $0,00                    | $0,00                | $382,88                   |
 | Reunião Alinhamento 2                             | 7,15               | 17,00        | 100,00%           | $109,40                  | $260,10              | $109,40                   |
-| Validação dos Documentos de MDS                   | 2,86               | -            | 0,00%             | $0,00                    | $0,00                | $43,76                    |
-| Validação Documentação GPP                        | 2,86               | -            | 0,00%             | $0,00                    | $0,00                | $43,76                    |
+| Validação dos Documentos de MDS                   | 2,86               | 0,00         | 0,00%             | $0,00                    | $0,00                | $43,76                    |
+| Validação Documentação GPP                        | 2,86               | 0,00         | 0,00%             | $0,00                    | $0,00                | $43,76                    |
 | Débito 1                                          |                    |              | 46,00%            | $446,33                  | $372,30              |                           |
 | Iteração 3                                        |                    |              | 114,98%           | $1.835,65                | $1.461,66            | $1.643,11                 |
 | PG - Requisitos                                   | 8,58               | 5,25         | 80,00%            | $105,02                  | $80,33               | $131,27                   |
@@ -144,7 +144,7 @@ A tabela compreende desde a inicialização do projeto até a última iteração
 | Reunião Alinhamento 4                             | 7,15               | 4,47         | 40,00%            | $43,76                   | $68,34               | $109,40                   |
 | Validação dos Documentos de MDS                   | 2,86               | 0,92         | 100,00%           | $43,76                   | $14,03               | $43,76                    |
 | Validação Documentação GPP                        | 2,86               | 0,50         | 100,00%           | $43,76                   | $7,65                | $43,76                    |
-| Dojo de Rails                                     | 21,45              | -            | 0,00%             | $0,00                    | $0,00                | $328,19                   |
+| Dojo de Rails                                     | 21,45              | 0,00         | 0,00%             | $0,00                    | $0,00                | $328,19                   |
 | Débito 3                                          |                    |              | 59,67%            | $317,25                  | $84,41               |                           |
 
 A tabela compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
