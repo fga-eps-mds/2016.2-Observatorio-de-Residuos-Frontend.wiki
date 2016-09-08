@@ -82,7 +82,7 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 
 ## 5.	Resultados do projeto
 
-![](http://i.imgur.com/M7tiGY5.png)
+![](http://i.imgur.com/y8IXKlo.png)
 
 O gráfico compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
 
