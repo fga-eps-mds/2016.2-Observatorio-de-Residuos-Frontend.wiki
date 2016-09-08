@@ -48,6 +48,7 @@
 * [Diagrama de Caso de Uso] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Diagrama-de-Caso-de-uso)
 * [[Especificação de Casos de uso]]
 * [[Especificação de Casos de teste]]
+* [[Especificação Suplementar]]
 * [[Glossário do Projeto]]
 
 ## **Desenvolvimento**
