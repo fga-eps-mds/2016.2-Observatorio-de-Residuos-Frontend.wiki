@@ -1,4 +1,4 @@
-| Atividade                                         | EAP | Pessoas | Pessimista x1 | Provável x4 | Otimista x1 | Total de dias |
+| Atividade                                         | EAP | Pessoas | Pessimista x1 (min) | Provável x4 (min) | Otimista x1 (min) | Total de dias |
 |---------------------------------------------------|-----|---------|---------------|-------------|-------------|---------------|
 | Viabilidade do Projeto (Planejamento)             | 1.1 | 5       | 200           | 180         | 140         | 2.00          |
 | Abertura do projeto e primeiro encontro de equipe | 1.1 | 10      | 90            | 70          | 50          | 0.79          |
