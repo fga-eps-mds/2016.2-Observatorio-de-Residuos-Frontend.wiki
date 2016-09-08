@@ -83,8 +83,10 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 ## 5.	Resultados do projeto
 
 ![](http://i.imgur.com/y8IXKlo.png)
+![](http://i.imgur.com/n9Uh62T.png)
+![](http://i.imgur.com/fXXjFAq.png)
 
-O gráfico compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
+Os gráficos compreendem desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016). Os valores podem ser conferidos na tabela abaixo.
 
 | Iteração | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) | Variação do Custo (CV) | Variação do Cronograma (SV) | Índice de Desempenho de Prazos (SPI) | Índice de Desempenho dos Custos (CPI) |
 |----------|--------------------------|----------------------|---------------------------|------------------------|-----------------------------|--------------------------------------|---------------------------------------|
@@ -92,8 +94,6 @@ O gráfico compreende desde a inicialização do projeto até a última iteraç�
 | 2        | R$ 153,00                | R$ 131,27            | R$ 0,00                   | -$43,41                | -$893,54                    | 0,659                                | 0,975                                 |
 | 3        | R$ 153,00                | R$ 218,79            | R$ 0,00                   | $330,58                | -$701,00                    | 0,836                                | 1,102                                 |
 | 4        | R$ 153,00                | R$ 306,31            | R$ 0,00                   | $203,54                | -$1.009,50                  | 0,829                                | 1,043                                 |
-
-A tabela compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
 
 A tabela a seguir apresenta os custos de cada atividade.
 
@@ -149,8 +149,6 @@ A tabela a seguir apresenta os custos de cada atividade.
 | Dojo de Rails                                     | 21,45              | 0,00         | 0,00%             | $0,00                    | $0,00                | $328,19                   |
 | Débito 3                                          |                    |              | 59,67%            | $317,25                  | $84,41               |                           |
 
-A tabela acima compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
-
 A tabela a seguir representa os débitos pendentes de iterações anteriores, por exemplo, as atividades do Débito 1, representam atividades que não foram finalizadas na Iteração 1, e assim por diante. Caso no débito a atividade ainda não tenha sido concluída, ela passa para o débito seguinte, até sua conclusão.
 
 | Débitos                             | Estimativa Duração | Duração Real | Esforço Realizado | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) |
@@ -171,4 +169,4 @@ A tabela a seguir representa os débitos pendentes de iterações anteriores, po
 | Elaborar EAP                        | 10,73              | 3,00         | 100,00%           | $109,40                  | $45,90               | $109,40                   |
 | PG - Projeto                        | 17,88              | 9,47         | 100,00%           | $43,76                   | $144,84              | $43,76                    |
 
-A tabela acima compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
+As tabelas acima compreendem desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
