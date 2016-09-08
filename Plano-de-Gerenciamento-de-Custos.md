@@ -94,3 +94,57 @@ O gráfico compreende desde a inicialização do projeto até a última iteraç�
 | 4        | R$ 153,00                | R$ 306,31            | R$ 0,00                   | $203,54                | -$1.009,50                  | 0,829                                | 1,043                                 |
 
 A tabela compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
+
+| Atividades                                        | Estimativa Duração | Duração Real | Esforço Realizado | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) |
+|---------------------------------------------------|--------------------|--------------|-------------------|--------------------------|----------------------|---------------------------|
+| Iteração 1                                        |                    |              | 42,50%            | $570,17                  | $629,85              | $1.056,76                 |
+| Viabilidade do Projeto (Planejamento)             | 14,30              | 14,28        | 100,00%           | $218,79                  | $218,54              | $218,79                   |
+| Abertura do projeto e primeiro encontro de equipe | 11,30              | 11,30        | 100,00%           | $172,84                  | $172,89              | $172,84                   |
+| Definir Tecnologia                                | 11,30              | 4,33         | 40,00%            | $69,14                   | $66,30               | $172,84                   |
+| Elaborar Termo de Abertura                        | 10,73              | -            | 0,00%             | $0,00                    | $0,00                | $164,09                   |
+| Cronograma Preliminar do Projeto                  | 7,15               | -            | 0,00%             | $0,00                    | $0,00                | $109,40                   |
+| Reunião de elicitação de requisitos               | 3,58               | -            | 0,00%             | $0,00                    | $0,00                | $54,70                    |
+| Reunião de validação de requisitos                | 3,58               | -            | 0,00%             | $0,00                    | $0,00                | $54,70                    |
+| Reunião Alinhamento 1                             | 7,15               | 11,25        | 100,00%           | $109,40                  | $172,13              | $109,40                   |
+| Iteração 2                                        |                    |              | 83,14%            | $1.157,40                | $1.141,13            | $1.564,35                 |
+| Elaborar EAP                                      | 10,73              | -            | 0,00%             | $0,00                    | $0,00                | $164,09                   |
+| Documento de Visão                                | 35,75              | 25,42        | 60,00%            | $328,19                  | $388,88              | $546,98                   |
+| PG - Escopo                                       | 17,88              | 7,83         | 100,00%           | $273,49                  | $119,85              | $273,49                   |
+| PG - Projeto                                      | 25,03              | -            | 0,00%             | $0,00                    | $0,00                | $382,88                   |
+| Reunião Alinhamento 2                             | 7,15               | 17,00        | 100,00%           | $109,40                  | $260,10              | $109,40                   |
+| Validação dos Documentos de MDS                   | 2,86               | -            | 0,00%             | $0,00                    | $0,00                | $43,76                    |
+| Validação Documentação GPP                        | 2,86               | -            | 0,00%             | $0,00                    | $0,00                | $43,76                    |
+| Débito 1                                          |                    |              | 46,00%            | $446,33                  | $372,30              |                           |
+| Iteração 3                                        |                    |              | 114,98%           | $1.835,65                | $1.461,66            | $1.643,11                 |
+| PG - Requisitos                                   | 8,58               | 5,25         | 80,00%            | $105,02                  | $80,33               | $131,27                   |
+| PG - Recursos Humanos                             | 5,01               | 4,00         | 60,00%            | $45,95                   | $61,20               | $76,58                    |
+| PG - Comunicação                                  | 5,01               | 3,78         | 100,00%           | $76,58                   | $57,89               | $76,58                    |
+| PG - Partes Interessadas                          | 5,01               | 1,58         | 40,00%            | $30,63                   | $24,23               | $76,58                    |
+| Documento de Aquitetura                           | 28,60              | 1,83         | 20,00%            | $87,52                   | $28,05               | $437,58                   |
+| Diagrama de Caso de Uso                           | 7,15               | 2,33         | 40,00%            | $43,76                   | $35,70               | $109,40                   |
+| Dojo de Git                                       | 15,73              | 3,92         | 100,00%           | $240,67                  | $59,93               | $240,67                   |
+| Reunião Alinhamento 3                             | 9,44               | 8,92         | 100,00%           | $144,40                  | $136,43              | $144,40                   |
+| Validação dos Documentos de MDS                   | 2,86               | 0,42         | 100,00%           | $43,76                   | $6,38                | $43,76                    |
+| Validação Documentação GPP                        | 2,86               | 2,50         | 100,00%           | $43,76                   | $38,25               | $43,76                    |
+| Desenvolver Tutoriais da Tecnologia               | 1,43               | 1,67         | 100,00%           | $21,88                   | $25,50               | $21,88                    |
+| Dojo de Ionic                                     | 15,73              | 35,75        | 100,00%           | $240,67                  | $546,98              | $240,67                   |
+| Débito 2                                          |                    |              | 36,64%            | $711,07                  | $360,83              |                           |
+| Iteração 4                                        |                    |              | 133,00%           | $1.334,62                | $1.040,15            | $1.629,99                 |
+| Elaborar Matriz de Rastreabilidade de Requisitos  | 4,29               | 2,33         | 100,00%           | $65,64                   | $35,70               | $65,64                    |
+| PG - Aquisições                                   | 2,86               | 1,75         | 100,00%           | $43,76                   | $26,78               | $43,76                    |
+| PG - Qualidade                                    | 5,72               | 0,25         | 20,00%            | $17,50                   | $3,83                | $87,52                    |
+| PG - Custos                                       | 2,86               | 3,00         | 100,00%           | $43,76                   | $45,90               | $43,76                    |
+| PG - Riscos                                       | 5,72               | 9,50         | 100,00%           | $87,52                   | $145,35              | $87,52                    |
+| PG - Cronograma                                   | 5,72               | 9,50         | 100,00%           | $87,52                   | $145,35              | $87,52                    |
+| Atualização do Cronograma                         | 8,58               | 4,58         | 100,00%           | $131,27                  | $70,13               | $131,27                   |
+| Especificação Suplementar                         | 4,29               | 0,17         | 20,00%            | $13,13                   | $2,55                | $65,64                    |
+| Especificação de Caso de Uso                      | 17,16              | 19,08        | 100,00%           | $262,55                  | $291,98              | $262,55                   |
+| Especificação de Caso de Teste                    | 7,15               | 5,83         | 100,00%           | $109,40                  | $89,25               | $109,40                   |
+| Definir métricas de Qualidade                     | 7,87               | 0,58         | 20,00%            | $24,07                   | $8,93                | $120,33                   |
+| Reunião Alinhamento 4                             | 7,15               | 4,47         | 40,00%            | $43,76                   | $68,34               | $109,40                   |
+| Validação dos Documentos de MDS                   | 2,86               | 0,92         | 100,00%           | $43,76                   | $14,03               | $43,76                    |
+| Validação Documentação GPP                        | 2,86               | 0,50         | 100,00%           | $43,76                   | $7,65                | $43,76                    |
+| Dojo de Rails                                     | 21,45              | -            | 0,00%             | $0,00                    | $0,00                | $328,19                   |
+| Débito 3                                          |                    |              | 59,67%            | $317,25                  | $84,41               |                           |
+
+A tabela compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
