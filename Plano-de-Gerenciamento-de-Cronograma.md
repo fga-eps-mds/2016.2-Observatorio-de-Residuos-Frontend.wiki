@@ -29,7 +29,7 @@ O PMBOK define o Plano de Gerenciamento do Tempo como item necessário para real
 
 ##2. Processo de Gerenciamento do Tempo
 
-![](http://i.imgur.com/WyyXr0z.png)
+![](http://i.imgur.com/Ll0gcaR.png)
 ###2.1. Planejar o Gerenciamento do Cronograma
 
 O objetivo do planejar o gerenciamento do cronograma é estabelecer políticas, os procedimentos e documentação necessária para planejar, desenvolver, gerenciar, executar e controlar o cronograma do projeto. Essa atividade gera o plano de gerenciamento de cronograma.
@@ -75,14 +75,13 @@ O cronograma do projeto foi desenvolvido a partir da análise da saída da ativi
 
 ####2.6.1. Principais Marcos
 
-| Item                      | Data fim   | Responsável                                    |
-|---------------------------|------------|------------------------------------------------|
-| Iniciação - Iteração 1    | 14/08/2016 | Gerente de Projeto                             |
-| Planejamento - Iteração 1 | 22/08/2016 | Empresa Terceirizada                           |
-| Planejamento - Iteração 2 | 28/08/2016 | Empresa Terceirizada                           |
-| Planejamento - Iteração 3 | 28/11/2014 | Equipes dos postos de coleta                   |
-| Entrega - Iteração 1      | 25/09/2016 | Equipes de Desenvolvimento e Gestão do Projeto |
-| Documento final           | 06/12/2014 | Gerente de Projeto                             |
+Marco  | Data Limite
+------ | ----------- 
+Inicialização | 08/08/2016
+Planejamento | 08/09/2016
+Release 01 | 23/09/2016
+Release 02 | 28/11/2016
+
 
 ###2.7. Controlar e Monitorar
 
