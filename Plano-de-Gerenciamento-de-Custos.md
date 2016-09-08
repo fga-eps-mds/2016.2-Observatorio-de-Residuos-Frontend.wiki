@@ -151,7 +151,7 @@ A tabela a seguir apresenta os custos de cada atividade.
 
 A tabela acima compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
 
-A tabela a seguir representa os débitos pendentes de iterações anteriores, por exemplo, as atividades do Débito 1, representam atividades que não foram finalizadas na Iteração 1, e assim por diante.
+A tabela a seguir representa os débitos pendentes de iterações anteriores, por exemplo, as atividades do Débito 1, representam atividades que não foram finalizadas na Iteração 1, e assim por diante. Caso no débito a atividade ainda não tenha sido concluída, ela passa para o débito seguinte, até sua conclusão.
 
 | Débitos                             | Estimativa Duração | Duração Real | Esforço Realizado | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) |
 |-------------------------------------|--------------------|--------------|-------------------|--------------------------|----------------------|---------------------------|
