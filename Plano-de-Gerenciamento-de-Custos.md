@@ -86,11 +86,11 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 
 O gráfico compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
 
-| Iteração | Variação do Custo (CV) | Variação do Cronograma (SV) | Índice de Desempenho de Prazos (SPI) | Índice de Desempenho dos Custos (CPI) |
-|----------|------------------------|-----------------------------|--------------------------------------|---------------------------------------|
-| 1        | -$59.68                | -$486.59                    | 0.540                                | 0.905                                 |
-| 2        | -$43.41                | -$893.54                    | 0.659                                | 0.975                                 |
-| 3        | $330.58                | -$701.00                    | 0.836                                | 1.102                                 |
-| 4        | $203.54                | -$1,009.50                  | 0.829                                | 1.043                                 |
+| Iteração | Tempo (Em dias) | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) | Variação do Custo (CV) | Variação do Cronograma (SV) | Índice de Desempenho de Prazos (SPI) | Índice de Desempenho dos Custos (CPI) |
+|----------|-----------------|--------------------------|----------------------|---------------------------|------------------------|-----------------------------|--------------------------------------|---------------------------------------|
+| 1        | 7               | R$ 145,35                | R$ 87,52             | R$ 0,00                   | -$59,68                | -$486,59                    | 0,540                                | 0,905                                 |
+| 2        | 14              | R$ 153,00                | R$ 131,27            | R$ 0,00                   | -$43,41                | -$893,54                    | 0,659                                | 0,975                                 |
+| 3        | 21              | R$ 153,00                | R$ 218,79            | R$ 0,00                   | $330,58                | -$701,00                    | 0,836                                | 1,102                                 |
+| 4        | 28              | R$ 153,00                | R$ 306,31            | R$ 0,00                   | $203,54                | -$1.009,50                  | 0,829                                | 1,043                                 |
 
 A tabela compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
