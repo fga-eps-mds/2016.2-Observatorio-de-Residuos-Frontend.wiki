@@ -95,6 +95,8 @@ O gráfico compreende desde a inicialização do projeto até a última iteraç�
 
 A tabela compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
 
+A tabela a seguir apresenta os custos de cada atividade.
+
 | Atividades                                        | Estimativa Duração | Duração Real | Esforço Realizado | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) |
 |---------------------------------------------------|--------------------|--------------|-------------------|--------------------------|----------------------|---------------------------|
 | Iteração 1                                        |                    |              | 42,50%            | $570,17                  | $629,85              | $1.056,76                 |
@@ -147,4 +149,26 @@ A tabela compreende desde a inicialização do projeto até a última iteração
 | Dojo de Rails                                     | 21,45              | 0,00         | 0,00%             | $0,00                    | $0,00                | $328,19                   |
 | Débito 3                                          |                    |              | 59,67%            | $317,25                  | $84,41               |                           |
 
-A tabela compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
+A tabela acima compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
+
+A tabela a seguir representa os débitos pendentes de iterações anteriores, por exemplo, as atividades do Débito 1, representam atividades que não foram finalizadas na Iteração 1, e assim por diante.
+
+| Débitos                             | Estimativa Duração | Duração Real | Esforço Realizado | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) |
+|-------------------------------------|--------------------|--------------|-------------------|--------------------------|----------------------|---------------------------|
+| Débito 1                            |                    |              | 80,00%            | $446,33                  | $372,30              | $555,73                   |
+| Definir Tecnologia                  | 11,30              | 8,83         | 100,00%           | $172,84                  | $135,15              | $172,84                   |
+| Elaborar Termo de Abertura          | 10,73              | 11,50        | 100,00%           | $164,09                  | $175,95              | $164,09                   |
+| Cronograma Preliminar do Projeto    | 7,15               | 0,00         | 0,00%             | $0,00                    | $0,00                | $109,40                   |
+| Reunião de elicitação de requisitos | 3,58               | 2,00         | 100,00%           | $54,70                   | $30,60               | $54,70                    |
+| Reunião de validação de requisitos  | 3,58               | 2,00         | 100,00%           | $54,70                   | $30,60               | $54,70                    |
+| Débito 2                            |                    |              | 100,00%           | $109,40                  | $44,63               | $109,40                   |
+| Cronograma Preliminar do Projeto    | 7,15               | 2,92         | 100,00%           | $109,40                  | $44,63               | $109,40                   |
+|                                     |                    |              | 40,00%            | $601,67                  | $316,20              | $984,56                   |
+| Elaborar EAP                        | 10,73              | 0,00         | 0,00%             | $0,00                    | $0,00                | $164,09                   |
+| Documento de Visão                  | 35,75              | 19,67        | 100,00%           | $546,98                  | $300,90              | $546,98                   |
+| PG -Projeto                         | 17,88              | 1,00         | 20,00%            | $54,70                   | $15,30               | $273,49                   |
+| Débito 3                            |                    |              | 100,00%           | $109,40                  | $45,90               | $109,40                   |
+| Elaborar EAP                        | 10,73              | 3,00         | 100,00%           | $109,40                  | $45,90               | $109,40                   |
+| PG - Projeto                        | 17,88              | 9,47         | 100,00%           | $43,76                   | $144,84              | $43,76                    |
+
+A tabela acima compreende desde a inicialização do projeto até a última iteração finalizada até a data de geração do mesmo (07/09/2016).
