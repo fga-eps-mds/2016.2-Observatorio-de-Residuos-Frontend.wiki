@@ -42,7 +42,7 @@
 * [Diagrama de Caso de Uso] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Diagrama-de-Caso-de-uso)
 * [Especificação de Casos de uso] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso)
 * [Especificação de Casos de teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-teste)
-* [[Especificação Suplementar]]
+* [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Especifica%C3%A7%C3%A3o-Suplementar)
 * [[Glossário do Projeto]]
 
 ## **Reuniões**
