@@ -11,43 +11,27 @@
 
 * [1.5 Visão Geral](#15-vis%C3%A3o-geral)
 
-[2. Funcionalidade](#2-representa%C3%A7%C3%A3o-arquitetural)
+[2. Funcionalidade](#2-funcionalidade)
 
-* [[2.1 Requisitos Funcionais]]
+* [2.1 Requisitos Funcionais](#21-requisitos-funcionais)
 
-[3. Usabilidade](#2-representa%C3%A7%C3%A3o-arquitetural)
+[3. Usabilidade](#3-usabilidade)
 
-* [[3.1 Requisitos de Usabilidade]]
+* [3.1 Requisitos de Usabilidade](#31-requisitos-de-usabilidade)
 
 [4. Confiabilidade](#2-representa%C3%A7%C3%A3o-arquitetural)
 
-* [[4.1 Requisitos de Confiabilidade]]
+* [4.1 Requisitos de Confiabilidade](#41-requisitos-de-confiabilidade)
 
-[5. Desempenho](#2-representa%C3%A7%C3%A3o-arquitetural)
+[5. Desempenho](#5-desempenho)
 
-* [[5.1 Requisitos de Desempenho]]
+* [5.1 Requisitos de Desempenho](#51-requisitos-de-desempenho)
 
-* [[5.2 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line]]
+[6. Interfaces](#6-interfaces)
 
-[[6. Interfaces]]
+* [6.1 Interfaces do Usuário] (#61-interfaces-do-usu%C3%A1rio)
 
-* [[6.1 Interfaces do Usuário]]
-
-* [[6.2 Interfaces de Hardware]]
-
-* [[6.3 Interfaces de Software]]
-
-* [[6.4 Interfaces de Comunicação]]]
-
-* [[6.5 Requisitos de Licenciamento]]
-
-* [[6.6 Observações Legais, de Copyright e Outras]]
-
-* [[6.7 Padrões Aplicáveis]]
-
-[[7. Sistema de Ajuda e de Documentação de Usuário On-line]]
-
-* [[7.1 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line]]
+* [6.3 Observações Legais, de Copyright e Outras] (#62-observa%C3%A7%C3%B5es-legais-de-copyright-e-outras)
 
 ##**Histórico de Versões**
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
@@ -81,8 +65,12 @@ Alguns termos utilizados nesse documento, são derivados de outra língua, possu
 
 ###1.5 Visão Geral       
 
+Este artefato entrega todas as informações adicionais desejáveis na criação do sistema, seguindo os padrões estabelecidos pelo RUP e pela IBM. Todos os processos são de acordo com os outros artefatos definidos anteriormente. São eles, o documento de visão, o documento de arquitetura, o documento de caso de uso e o documento de caso de teste.
+
+Todas as especificações de requisitos; funcionais e não-funcionais, interfaces e interações com o usuário são detalhadas neste artefato.
+
 ##2. Funcionalidade
-###2.1 Recursos Funcionais      
+###2.1 Requisitos Funcionais      
    
 **[RF01] Visualização dos incidentes de resíduos sólidos nas proximidades**
 
@@ -168,106 +156,83 @@ confirmada por email e o login acontece logo após, porém na primeira utilizaç
 
 **Importância**: Pouco relevante
 
-##3. Confiabilidade
-###3.1 Requisitos de Confiabilidade
+##4. Confiabilidade
+###4.1 Requisitos de Confiabilidade
 
 **[RC01] Disponibilidade**
 
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
+O sistema desenvolvido, deve estar disponível em todo território nacional brasileiro nas devidas plataformas abrangidas por 90% do tempo, devidamente estável e testado. Para garantir esta disponibilidade, serão utilizados os servidores em Ruby on Rails, hospedados gratuitamente na 'Nuvem'. Todo o serviço é gratuito e não prevê cobranças para o usuário final. Para um bom funcionamento do software em um aparelho, é necessário que o mesmo atenda os requisitos mínimos recomendados.
 
 **Importância**: Essencial
 
 **[RC02] Tempo Médio entre Falhas (MTBF)**
 
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
+O tempo médio entre falhas, é um cálculo realizado utilizando o tempo total do funcionamento, o tempo total sem funcionamento e o número de falhas. Durante o desenvolvimento, apenas estima-se esse valor, mas a tabela encontrada abaixo será atualizada com valores mensais de acordo com o tempo utilizado.
 
-**Importância**: Relevante
+| **Periodo**      | **Numero de Erros**   | **MTBF**                             |
+| -----            | -----                 | -----                                |
+| Pré-Lançamento*  | 8                     | 720-72/8 = **81 horas entre falhas** |
+| Dezembro /2016   | -                     | -                                    |
+| Janeiro  /2017   | -                     | -                                    |
+
+Obs*: Valores estimados apenas, não representam estatísitcas reais.
+
+**Importância**: Muito Relevante
 
 **[RC03] Tempo Médio para Reparo (MTTR)**
 
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
+O tempo médio para Reparo se assemelha ao MTBF, porém o intuito é entender quanto tempo será necessário para reparar os erros encontrados no sistema. O cálculo utiliza o total de horas do sistema sem funcionamento e o número de falhas encontradas. 
+
+| **Periodo**      | **Numero de Erros**   | **MTBF**                             |
+| -----            | -----                 | -----                                |
+| Pré-Lançamento*  | 8                     | 72/8 = **9 horas reparando falhas**  |
+| Dezembro /2016   | -                     | -                                    |
+| Janeiro  /2017   | -                     | -                                    |
+
+Obs*: Valores estimados apenas, não representam estatísitcas reais.
 
 **Importância**: Relevante
 	
 **[RC04] Exatidão**
 
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
+A precisão retornada para o usuário pela aplicação varia em diversos aspectos. Como uma aplicação com seus dados atestados pela comunidade, o retorno não é preciso se o número de usuários não forem significamente grandes e este discernimento cabe ao usuário final do produto. Valores de localização, posicionamento e GPS podem estar sujeitos à alterações por variações de posição, localização específica ou problemas no aparelho utilizado.
 
-**Importância**: Muito Relevante
+O Observatório de resíduos não se responsabiliza por marcações indevidas, porém empenha-se em evitá-las	
+
+**Importância**: Relevante
 	
 **[RC05] Taxa máxima de erros ou defeitos**
 
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
+Como estimado no MTTR, existe uma taxa de falhas e/ou erros durante a execução do software, porém, todo o processo de desenvolvimento é testado para evitar qualquer falha e exterminar erros fatais para o maior número de aparelhos compatíveis com o sistema. A taxa máxima de erros aceitável, segue os padrões do projeto e é baseada nos 10% utilizados até o momento, com uma margem de erro de 2%, possuindo assim, uma taxa máxima de 12% do tempo total de execução indisponível.
 
-**Importância**: Relevante
-
-**[RC06] Taxa de erros ou defeitos**
-
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
-
-**Importância**: Muito relevante
+**Importância**: Muito Relevante
 
 ##5. Desempenho
 ###5.1 Requisitos de Desempenho    
 
 **[RD01] Tempo de resposta de uma transação**
 
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
+Não é possível estabelecer um tempo de resposta adequado para uma transação, porém, de acordo com a média para uma aplicação de médio porte arquitetônico, como é o projeto, as transações podem variar de 0,5 à 3 segundos, sempre desejando o menor tempo possível para execução
 
-**Importância**: Relevante
+**Importância**: Muito Relevante
 
 **[RD02] Taxa de transferência**
 
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
+A taxa de transferência da aplicação varia de acordo com a loja, a distância do servidor mais próximo do Google Play ou da App Store e a internet desejada. Já o tempo de transferência das requisições até o servidor Rails não necessita ser tão imediato, visto que não existe autenticação em tempo real. A taxa esperada é de 150MB/s; visto que é utilizado um hospedador gratuito e não especializado. 
 
 **Importância**: Relevante
-
-**[RD03] Capacidade**
-
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
-
-**Importância**: Muito Relevante
 	
 **[RD04] Uso de Recursos**
 
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
+O aplicativo, tanto no Android como no iOS, precisa de acesso constante com a internet, suportando quedas temporárias, pois a autenticação é feita a cada requisição do usuário. Recusos como armazenamento interno, câmera, localização e postagem previamente autorizada em redes sociais também estão previstos para utilização.
 
 **Importância**: Muito Relevante
 
 ##6. Interfaces
 ###6.1 Interfaces do Usuário
 
-[Descreva as interfaces de usuário que deverão ser implementadas pelo software.]
+O software, conta como modelo de visão, diferentes, porém semelhantes layouts dedicados às duas diferentes plataformas utilizadas. Para o android, serão seguidas as recomendações de design do Google e também da Apple, no iOS. A interface preza pela familiarização do usuário com a plataforma, sem mesmo não tendo utilizado a mesma alguma vez. Existem telas de carregamento, cadastro, login, mapa com marcações, menu lateral, perfil e também telas para edição de informações, resumo de projetos sociais do "Tô Colaborando", informações sobre incidentes do "Tô de Olho" e das "PEVs". Existem também listas filtráveis para encontrar algo desejado e uma ferramenta de busca.
 
-###6.2 Interfaces de Hardware
+###6.2 Observações Legais, de Copyright e Outras
 
-[Esta seção define todas as interfaces de hardware que devem ser suportadas pelo software, incluindo a estrutura lógica, os endereços físicos, o comportamento esperado, etc.]
-
-###6.3 Interfaces de Software
-
-[Esta seção descreve as interfaces de software para outros componentes do sistema de software. Podem ser componentes adquiridos, componentes reutilizados de outro aplicativo ou componentes que estão sendo desenvolvidos para subsistemas fora do escopo desta SRS, mas com os quais esse aplicativo de software deve interagir.]
-
-###6.4 Interfaces de Comunicação
-
-[Descreva todas as interfaces de comunicação com outros sistemas ou dispositivos como, por exemplo, redes locais, dispositivos seriais remotos, etc.]
-
-###6.5 Requisitos de Licenciamento
-
-[Esta seção define todos os requisitos de imposição de licenciamento ou outros requisitos de restrição de utilização que devem ser exibidos pelo software.]
-
-###6.6 Observações Legais, de Copyright e Outras
-
-[Esta seção descreve todos os avisos legais necessários, garantias, observações sobre direitos autorais, observações sobre patentes, logomarcas, marcas comerciais ou problemas de conformidade com logotipos referentes ao software.]
-
-###6.7 Padrões Aplicáveis
-
-[Esta seção descreve, por meio de referências, todos os padrões aplicáveis e as seções específicas desses padrões que se aplicam ao sistema que está sendo descrito. Entre esses padrões estão incluídos, por exemplo, padrões legais, de qualidade e reguladores, padrões de indústria referentes à usabilidade, interoperabilidade, internacionalização, compatibilidade com o sistema operacional, etc.]
-
-##7. Sistema de Ajuda e Documentação de Usuário On-line
-###7. 1 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
-
-**[RAD01] Tutorial e Documentação On-line**
-
-O processo de download do aplicativo de uma das lojas cadastradas não durará mais do	
-
-**Importância**: Muito Relevante
+Todos os direitos são livres para distribuição, reprodução e todas as imagens, logomarcas não são registradas. O código está sob licença GNU General Public License (GNU/GPL)
