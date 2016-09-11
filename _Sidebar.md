@@ -29,8 +29,6 @@
 * [[Plano de Gerenciamento de Qualidade]]
 * [[Plano de Gerenciamento de Recursos Humanos]]
 * [[Plano de Gerenciamento de Comunicações]]
-   * [[Primeira Reunião de Alinhamento GPP/MDS]] 
-   * [Segunda Reunião de Alinhamento GPP/MDS 1ª Parte](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Segunda-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AAParte)
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas)
    * [[Registro das Partes Interessadas]] 
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
@@ -46,7 +44,9 @@
 * [[Glossário do Projeto]]
 
 ## **Reuniões**
-   * [[Primeira Reunião com o Cliente]] 
+   * [[Primeira Reunião com o Cliente]]
+   * [[Primeira Reunião de Alinhamento GPP/MDS]] 
+   * [Segunda Reunião de Alinhamento GPP/MDS 1ª Parte](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Segunda-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AAParte)
    * [[Segunda Reunião de Alinhamento GPP/MDS 2ª Parte]] 
    * [[Segunda Reunião com o Cliente]] 
    * [[Terceira Reunião de Alinhamento GPP/MDS]] 
