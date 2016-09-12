@@ -25,18 +25,18 @@
 
 ## Equipe do Projeto
 
-Membro|Github 
------------------------ | -------------------------------
-Antonio Carvalho|[@antoniocoj](https://github.com/antoniocoj)     
-Flávio da Costa|[@SkiNgK](https://github.com/SkiNgK)   
-Leonardo Sagmeister|[@leomeister](https://github.com/leomeister)
-Lucas Amoêdo|[@LucasAmoedo](https://github.com/LucasAmoedo)
-Vitor Nere |[@vitornere](https://github.com/vitornere)
-Cauê Mateus|[@caue96](https://github.com/caue96)
-Jeferson Alves|[@Jefersonalves](https://github.com/Jefersonalves)
-Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)
-Pablo Diego|[@pablodiegoss](https://github.com/pablodiegoss)
-Gustavo Vieira|[@gustavo2795](https://github.com/gustavo2795)
+Membro|Github| Email
+----------------------- | ---------------------|----------
+Antonio Carvalho|[@antoniocoj](https://github.com/antoniocoj)|antoniojk7@gmail.com     
+Flávio da Costa|[@SkiNgK](https://github.com/SkiNgK)|flaviocosta12@gmail.com   
+Leonardo Sagmeister|[@leomeister](https://github.com/leomeister)|leomeister22@gmail.com
+Lucas Amoêdo|[@LucasAmoedo](https://github.com/LucasAmoedo)|lucas.advc@gmail.com
+Vitor Nere |[@vitornere](https://github.com/vitornere)|vitor.nere@hotmail.com
+Cauê Mateus|[@caue96](https://github.com/caue96)|cauemateus@hotmail.com
+Jeferson Alves|[@Jefersonalves](https://github.com/Jefersonalves)|jefersonalvesf2009@gmail.com
+Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)|do.guilherme@hotmail.com
+Pablo Diego|[@pablodiegoss](https://github.com/pablodiegoss)|pablodiegoss@hotmail.com (Drive: pablodiegosds@gmail.com)
+Gustavo Vieira|[@gustavo2795](https://github.com/gustavo2795)|gustavo.unb27@gmail.com
 
 ##Perguntas Frequentemente Respondidas (F.A.Q)
 ###1. Para que serve o Observatório?
