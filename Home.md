@@ -35,7 +35,7 @@ Vitor Nere |[@vitornere](https://github.com/vitornere)|vitor.nere@hotmail.com
 Cauê Mateus|[@caue96](https://github.com/caue96)|cauemateus@hotmail.com
 Jeferson Alves|[@Jefersonalves](https://github.com/Jefersonalves)|jefersonalvesf2009@gmail.com
 Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)|do.guilherme@hotmail.com
-Pablo Diego|[@pablodiegoss](https://github.com/pablodiegoss)|pablodiegoss@hotmail.com (Drive: pablodiegosds@gmail.com)
+Pablo Diego|[@pablodiegoss](https://github.com/pablodiegoss)|pablodiegoss@hotmail.com 
 Gustavo Vieira|[@gustavo2795](https://github.com/gustavo2795)|gustavo.unb27@gmail.com
 
 ##Perguntas Frequentemente Respondidas (F.A.Q)
