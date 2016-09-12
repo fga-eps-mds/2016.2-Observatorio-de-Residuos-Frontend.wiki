@@ -44,14 +44,14 @@
 * [[Glossário do Projeto]]
 
 ## **Reuniões**
-   * [[Primeira Reunião com o Cliente]]
-   * [[Primeira Reunião de Alinhamento GPP/MDS]] 
-   * [Segunda Reunião de Alinhamento GPP/MDS 1ª Parte](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Segunda-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AAParte)
-   * [[Segunda Reunião de Alinhamento GPP/MDS 2ª Parte]] 
-   * [[Segunda Reunião com o Cliente]] 
-   * [[Terceira Reunião de Alinhamento GPP/MDS]] 
-   * [[Quarta Reunião de Alinhamento GPP/MDS 1ª Parte]] 
-   * [[Quarta Reunião de Alinhamento GPP/MDS 2ª Parte]]  
+* [[Primeira Reunião de Alinhamento GPP/MDS]] 
+* [Segunda Reunião de Alinhamento GPP/MDS 1ª Parte](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Segunda-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AAParte)
+* [[Primeira Reunião com o Cliente]]
+* [[Segunda Reunião de Alinhamento GPP/MDS 2ª Parte]] 
+* [[Segunda Reunião com o Cliente]] 
+* [[Terceira Reunião de Alinhamento GPP/MDS]] 
+* [[Quarta Reunião de Alinhamento GPP/MDS 1ª Parte]] 
+* [[Quarta Reunião de Alinhamento GPP/MDS 2ª Parte]]  
 
 ## **Desenvolvimento**
 * [[Aplicação para Dispositivos Móveis]]
