@@ -22,6 +22,7 @@
 | 1.0      | 07/08/2016 | Postagem na wiki | Flávio Costa |
 | 1.1      | 07/08/2016 | Justificativa do projeto e Expectativas do cliente | Flávio Costa |
 | 1.2      | 07/08/2016 | Atualização do processo | Flávio Costa |
+| 1.3      | 13/09/2016 | Atualização do controle e monitoramento| Flávio Costa |
 
 ## 1. Objetivo deste documento
 
