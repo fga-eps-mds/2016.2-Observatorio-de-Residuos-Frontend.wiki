@@ -85,8 +85,7 @@ Release 02 | 28/11/2016
 
 ###2.7. Controlar e Monitorar
 
-O controle do cronograma tem como objetivo atualizar o progresso do projeto, monitorar as oscilações entre o real e o planejado e a partir disso gerenciar as mudanças ocorridas. Quando for identificado discrepância nessa análise, deve-se identificar a causa e realizar ações corretivas e preventivas necessárias. 
-Geralmente as causas de oscilações são estimativas mau feitas e recurso da equipe do projeto desmotivado ou sem a capacitação adequada. O planejamento de risco serve para prevenir essas ocorrências, assim como auxiliar no como lidar com elas.
+O controle do cronograma tem como objetivo atualizar o progresso do projeto, monitorar as oscilações entre o real e o planejado e a partir disso gerenciar as mudanças ocorridas. No projeto, quando identificado discrepância nessa análise, deve-se identificar a causa e realizar ações corretivas e preventivas necessárias. Geralmente as causas de oscilações são estimativas mau feitas e recurso da equipe do projeto desmotivado ou sem a capacitação adequada. O planejamento de risco serve para prevenir essas ocorrências, assim como auxiliar no como lidar com elas.
 
 [Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Horas-Trabalhadas) para visualizar o artefato Horas Trabalhadas.
 ####2.7.1. Avanço Físico
