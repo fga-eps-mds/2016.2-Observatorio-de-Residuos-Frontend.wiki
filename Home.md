@@ -1,4 +1,4 @@
-#**Observatório de Resíduos**
+#<center><strong><span title="Seja bem vindo a nossa wiki!!!">**Observatório de Resíduos**</span></strong></center>
 
 ##**Do que se trata?**
 <p align = "justify" >O Observatório de Resíduos Recicláveis foi criado em 2009, como uma iniciativa do Laboratório do Ambiente Construído Inclusão e Sustentabilidade, da Faculdade de Arquitetura e Urbanismo, Centro de Desenvolvimento Sustentável e Faculdade UnB Gama (LACIS/FAU/CDS/FGA-UnB), construído em parceria com a Secretaria de Ciência e Tecnologia para Inclusão Social do Ministério da Ciência, Tecnologia e Inovação (SECIS/MCTI).    
