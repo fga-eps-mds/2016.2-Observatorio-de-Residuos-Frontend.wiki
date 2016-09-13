@@ -48,7 +48,7 @@ Criar a EAP é o processo em que se subdivide todos os produtos e o trabalho do 
 Valida-se com o cliente o escopo definido. A validação é feita em reunião presencial, onde o escopo definido é mostrado e detalhadamente explicado pelos gestores do projeto. Espera-se, então, pelo feedback do cliente.
 
 ### 2.5. Controlar e Monitorar
-Uma vez definido o escopo, ele deve ser controlado durante todo o restante do projeto, essa atividade busca verificar o andamento do escopo do projeto e produto e gerencia alterações na linha de base de escopo.
+Uma vez definido o escopo, ele deve ser controlado durante todo o restante do projeto, essa atividade busca verificar o andamento do escopo do projeto e produto e gerencia alterações na linha de base de escopo. No projeto, todas as mudanças do escopo solicitadas serão comunicadas e as devidas ações corretivas recomendadas serão aplicadas, sendo analisado o impacto provocado por essas mudanças no projeto. 
 
 ## 3. Justificativa do projeto
 Resíduos representam riscos ao meio ambiente e à sociedade. É pouco prático para um cidadão acessar a aplicação web através de um computador desktop para informar a localização de um resíduo encontrado. Uma aplicação mobile agilizará este processo, tornando-o dinâmico e rápido.
