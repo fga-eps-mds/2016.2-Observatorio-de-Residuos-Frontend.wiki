@@ -1,4 +1,4 @@
-![Imgur](http://i.imgur.com/oz4VhZN.png)
+<center><strong><span title="Logo da versão app do Observatório de Resíduos">![Imgur](http://i.imgur.com/oz4VhZN.png)</center></strong></span>
 
 ## **Sobre**
 * [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
