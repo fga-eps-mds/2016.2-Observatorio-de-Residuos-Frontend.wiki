@@ -8,9 +8,9 @@
 * [Políticas de Repositório](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Pol%C3%ADtica-de-Reposit%C3%B3rio)
 
 ## **Funcionalidades**
-* [[Tô de Olho]]
-* [[Tô Contribuindo]]
-* [[Pontos de Entrega Voluntária]]
+* [Tô de Olho] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/T%C3%B4-de-Olho)
+* [Tô Contribuindo] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/T%C3%B4-Contribuindo)
+* [Pontos de Entrega Voluntária] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Pontos-de-Entrega-Volunt%C3%A1ria)
 
 ## **Documentação**
 ###Gerência de Projeto
