@@ -27,16 +27,15 @@ No presente projeto, serão utilizados os seguintes processos de recursos humano
 ![](http://i.imgur.com/VSd6yBx.png)
 
 ### 2.1. Desenvolver plano de recursos humanos
-Processo realizado com o auxilio de outros documentos do projeto, tais como o plano de gerenciamento do projeto. 
-
+Desenvolver o plnao de recursos humanos tem como principal objetivo a identificação e a documentação das funções, responsabilidades, competências e relações hierárquicas dentro do projeto.
 ### 2.2. Mobilizar a equipe do projeto
-processo pelo qual é definida a necessidade de recursos humanos e é realizada a mobilização dos mesmos. Realizado de forma minimalista, dado o caráter fixo e imutável da equipe.
+Processo pelo qual é definida a necessidade de recursos humanos e é realizada a mobilização dos mesmos. Realizado de forma minimalista, dado o caráter fixo e imutável da equipe.
 
 ### 2.3. Desenvolver a equipe do projeto
-processo responsável pela capacitação da equipe, desenvolvimento de habilidades individuais de cada recurso e pela interação entre os mesmos e o ambiente, realizado por meio de dojos e treinamentos definidos conforme o surgimento da necessidade.
+Processo responsável pela capacitação da equipe, desenvolvimento e/ou aprimorar habilidades individuais de cada recurso e pela interação entre os mesmos e o ambiente, realizado por meio de dojos e treinamentos definidos conforme o surgimento da necessidade.
 
-### 2.4. Gerenciar a equipe do projeto
-processo de acompanhamento do desenvolvimento das respectivas atividades de cada recurso de forma individual, assim como acompanhamento do desenvolvimento das atividades da equipe como um todo. Este é o processo principal da gerência de recursos humanos, realizado por meio de reuniões e pontos de controle entre os membros da equipe.
+### 2.4. Controle e monitoramento
+Processo de acompanhamento do desenvolvimento das respectivas atividades de cada recurso de forma individual, assim como das atividades da equipe como um todo. Fornecendo feedback, resolvendo problemas e coordenando mudanças para que se alcance o melhor desempenho da equipe. 
 
 ## 3. Matriz de responsabilidades
 
