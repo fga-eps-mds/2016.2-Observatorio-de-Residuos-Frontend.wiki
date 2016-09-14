@@ -1,0 +1,1 @@
+No **"Pontos de Entrega Voluntária"** você pode contribuir informando os Pontos de Entrega Voluntária (PEV) que conhece em sua cidade em que é possível entregar resíduos recicláveis. Para isso é necessário que faça um pequeno cadastro e informe a localização exata do local. É possível também que você informe que um PEV deixou de funcionar.
