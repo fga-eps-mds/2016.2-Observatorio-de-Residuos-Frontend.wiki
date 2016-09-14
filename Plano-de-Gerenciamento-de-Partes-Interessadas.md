@@ -36,8 +36,8 @@ Identificação das partes interessadas no projeto assim como verificar seus int
 ### 2.2 Planejar o gerenciamento das partes interessadas
 Reuniões com as partes interessadas afim de garantir o suporte no projeto. Gerando o Planejamento das partes interessadas.
 
-### 2.3 Monitorar e Controlar
-Comunicar e interagir com as partes interessadas para atender suas necessidades e solucionar as questões quando ocorrem. Pode haver mudanças durante essa atividade, caso ocorra deverá ser atualizada o Planejamento das partes interessadas.
+### 2.3 Controle e monitoramento
+Comunicar e interagir com as partes interessadas é necessário para atender suas necessidades e solucionar as questões quando ocorrem, está comunicação é feita ao longo do projeto mantendo um canal para o monitoramento dessas partes interessadas. A quantidade de partes interessadas do projeto pode ser alterada, caso ocorra deverá ser atualizada o Planejamento das partes interessadas.
 
 ## 3. Registro dos Interessados
 
