@@ -21,14 +21,27 @@
 #1. Objetivo deste Documento  
 
   O Plano de gerenciamento da qualidade define requisitos e padrões da qualidade aplicáveis do projeto e as suas entregas e descreve como será verificado a conformidade das entregas respeitando a política de qualidade da empresa.
-  
-#2. Gerenciamento da Qualidade
-  
-  O plano de qualidade é um documento de suma importância para o bom desenvolvimento do projeto. Nele são descritos os processos utilizados para garantir a qualidade final do projeto. Este documento, desenvolvido durante a fase de planejamento, é utilizado para confirmar requisitos e evidenciar padrões de qualidade utilizados. Ele é responsável por garantir a coesão e eficiência da aplicação desenvolvida.  
  
-##2.1. Processo Geral  
+ 
+##2. Processo gerenciamento da qualidade
   
 ![](http://i.imgur.com/pL2Oxa8.png?2)  
+
+##2.1. Definir métricas de qualidade e Valores aceitáveis
+Decisão do foco da qualidade a ser trabalhado sobre sistema do projeto e definir quais métricas serão selecionadas para garantir essa qualidade. As métricas selecionadas são documentadas no plano de gerenciamento de qualidade.
+
+##2.2. Definir ferramentas de medição
+Selecionar o apoio ferramental de medição correspondentes as métricas de qualidade selecionadas para o projeto. As ferramentas e seus respectivos indicadores são documentados no plano de gerenciamento de qualidade.
+
+##2.3. Planejar gerenciamento de qualidade
+Identificar os padrões de qualidade que são relevantes para o projeto, descrevendo os critérios necessários para atender os padrões de qualidade definidos, referentes a como os indicadores serão verificados.
+
+##2.4. Controlar e monitorar
+A verificação dos padrões de qualidade do projeto é feito através da utilização das ferramentas de qualidade, ao longo do projeto cada indicador dessa ferramentas servirá de parâmetro para verificar se o padrão de qualidade está sendo garantido.
+
+#3. Gerenciamento da Qualidade
+  
+  O plano de qualidade é um documento de suma importância para o bom desenvolvimento do projeto. Nele são descritos os processos utilizados para garantir a qualidade final do projeto. Este documento, desenvolvido durante a fase de planejamento, é utilizado para confirmar requisitos e evidenciar padrões de qualidade utilizados. Ele é responsável por garantir a coesão e eficiência da aplicação desenvolvida.  
   
 ##2.1. Processos de Gerenciamento da Qualidade  
  
