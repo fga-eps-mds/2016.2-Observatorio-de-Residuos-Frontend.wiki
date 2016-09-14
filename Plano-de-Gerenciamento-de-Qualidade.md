@@ -1,8 +1,16 @@
 # Plano de gerenciamento de Qualidade
 
 1. [Objetivo deste Documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#1-objetivo-deste-documento)
-1. [Objetivo deste Documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#1-objetivo-deste-documento)
-
+2. [Processo gerenciamento da qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#2-processo-gerenciamento-da-qualidade)
+<p>2.1. [Definir métricas de qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#21-definir-m%C3%A9tricas-de-qualidade-e-valores-aceit%C3%A1veis)</p>
+<p>2.2. [Definir ferramentas de medição](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#22-definir-ferramentas-de-medi%C3%A7%C3%A3o)</p>
+<p>2.3. [Planejar gerenciamento de qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#23-planejar-gerenciamento-de-qualidade)</p>
+<p>2.4. [Controlar e monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#24-controlar-e-monitorar)</p>
+3. [Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#3-gerenciamento-da-qualidade)
+<p>3.1. [Processos de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#31-processos-de-gerenciamento-da-qualidade)</p>
+4. [Métricas de Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#4-m%C3%A9tricas-de-qualidade)
+5. [Ferramentas de Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#5-ferramentas-de-qualidade)
+6. [Entregas do Projeto e Critérios de Aceitação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#6-entregas-do-projeto-e-crit%C3%A9rios-de-aceita%C3%A7%C3%A3o)
 
 ##Histórico da Revisão 
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
@@ -13,6 +21,7 @@
 | 03/09/2016 | 0.2    | Definição das Entregas do Projeto e Critérios de Aceitação | Vitor Nere       |
 | 06/09/2016 | 0.3    | Definição das Ferramentas e das Métricas de Qualidade      | Lucas Amoêdo     |
 | 06/09/2016 | 1.0    | Definição dos Objetivos do Documento, Gerenciamento da Qualidade, Processos Gerenciamento da Qualidade e Requisitos de Qualidade | Leonardo Sagmeister | 
+| 13/09/2016 | 1.1    | Atualização das atividades do processo de qualidade | Flávio Costa | 
 
 ##1. Objetivo deste Documento  
 
@@ -30,10 +39,10 @@ Decisão do foco da qualidade a ser trabalhado sobre sistema do projeto e defini
 Selecionar o apoio ferramental de medição correspondentes as métricas de qualidade selecionadas para o projeto. As ferramentas e seus respectivos indicadores são documentados no plano de gerenciamento de qualidade.
 
 ##2.3. Planejar gerenciamento de qualidade
-Identificar os padrões de qualidade que são relevantes para o projeto, descrevendo os critérios necessários para atender os padrões de qualidade definidos, referentes a como os indicadores serão verificados.
+Identificar os padrões de qualidade que são relevantes para o projeto, descrevendo os critérios necessários para atender os padrões de qualidade definidos, referentes a como os indicadores serão verificados. O artefato gerado dessa atividade é o próprio plano de gerenciamento de qualidade.
 
 ##2.4. Controlar e monitorar
-A verificação dos padrões de qualidade do projeto é feito através da utilização das ferramentas de qualidade, ao longo do projeto cada indicador dessa ferramentas servirá de parâmetro para verificar se o padrão de qualidade está sendo garantido.
+A verificação dos padrões de qualidade do projeto é feito através da utilização das ferramentas de qualidade, ao longo do projeto cada indicador dessa ferramentas servirá de parâmetro para verificar se o padrão de qualidade está sendo garantido, caso contrário serão tomadas decisões para então eliminar as causas de resultados insatisfatórios.
 
 #3. Gerenciamento da Qualidade
   
