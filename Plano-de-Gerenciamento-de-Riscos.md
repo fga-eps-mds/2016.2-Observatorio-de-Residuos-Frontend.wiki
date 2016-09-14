@@ -13,10 +13,49 @@
 | 03/09 | 0.1    | Elaboração do Objetivo, da Estrutura Analítica dos Riscos, identificação dos riscos, definição de probabilidade e impacto dos riscos | Lucas Amoêdo, Leonardo Sagmeister |
 | 04/09 | 0.2    | Refinamento da Estrutura Analítica dos Riscos, finalização das descrições dos riscos identificados | Lucas Amoêdo |
 | 07/09 | 1.0    | Formatação e postagem do documento à wiki | Leonardo Sagmeister |
+| 14/09 | 1.1    | Processo de gerenciamento de riscos | Antonio Carvalho |
 
 #1. Objetivos do Documento  
 
 Este documento tem como objetivo levantar os riscos envolvidos no projeto, classificá-los quanto ao tipo, analisá-los qualitativa e quantitativamente, definir as responsabilidades dos membros do projeto diante dos riscos, e  propor estratégias e ações para contorná-los.
+
+#2. Processo de gerenciamento dos riscos
+
+##2.1 Planejar o gerenciamento de riscos
+
+Planejar o gerenciamento dos riscos tem como objetivo a definição de como será conduzido as atividades de gerenciamento de riscos para o projeto.
+
+##2.2 Identificar os riscos
+
+Identificar os riscos tem como objetivo a identificação de riscos que podem afetar o projeto, além de documentar suas características. Esse é um processo iterativo que deve ocorrer durante todo o projeto.
+
+##2.3 Realizar analise qualitativa e quantitativa
+
+Realizar a análise qualitativa de riscos tem como objetivo avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional.
+
+Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas.
+
+Os riscos com menor probabilidade e impacto são mantidos nos registros dos riscos dentro de uma lista de observação para monitoramento futuro.
+
+Realizar a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto.
+
+Por envolver alta complexidade, é realizada somente nos riscos priorizados pela análise qualitativa.
+
+##2.4 Planejar as repostas aos riscos
+
+Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto.
+Trata as respostas aos riscos conforme sua prioridade e define um "proprietário" para cada risco.
+As respostas tratadas devem implicar em mais recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto.
+
+##2.5 Controlar e monitorar
+
+Controlar os riscos envolve:
+
+Acompanhar os riscos identificados;
+Implementar os planos de respostas aos riscos;
+Monitorar os riscos residuais;
+Identificar novos riscos;
+Avaliar a eficácia do processo de riscos durante o ciclo de vida do projeto.
 
 #2. Papéis e Responsabilidades
   
