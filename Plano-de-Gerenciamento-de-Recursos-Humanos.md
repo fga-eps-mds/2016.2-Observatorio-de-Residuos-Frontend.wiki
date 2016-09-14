@@ -25,7 +25,7 @@ O presente documento possui como principal tarefa realizar a descrição de todo
 ## 2. Processos de recursos humanos
 No presente projeto, serão utilizados os seguintes processos de recursos humanos:
 
-![](http://i.imgur.com/2UMrd7s.png)
+![](http://i.imgur.com/G6e6cGC.png)
 
 ### 2.1. Desenvolver plano de recursos humanos
 Desenvolver o plnao de recursos humanos tem como principal objetivo a identificação e a documentação das funções, responsabilidades, competências e relações hierárquicas dentro do projeto.
