@@ -7,7 +7,6 @@
 <p>2.3. [Planejar gerenciamento de qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#23-planejar-gerenciamento-de-qualidade)</p>
 <p>2.4. [Controlar e monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#24-controlar-e-monitorar)</p>
 3. [Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#3-gerenciamento-da-qualidade)
-<p>3.1. [Processos de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#31-processos-de-gerenciamento-da-qualidade)</p>
 4. [Métricas de Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#4-m%C3%A9tricas-de-qualidade)
 5. [Ferramentas de Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#5-ferramentas-de-qualidade)
 6. [Entregas do Projeto e Critérios de Aceitação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#6-entregas-do-projeto-e-crit%C3%A9rios-de-aceita%C3%A7%C3%A3o)
@@ -46,17 +45,7 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
 
 #3. Gerenciamento da Qualidade
   
-  O plano de qualidade é um documento de suma importância para o bom desenvolvimento do projeto. Nele são descritos os processos utilizados para garantir a qualidade final do projeto. Este documento, desenvolvido durante a fase de planejamento, é utilizado para confirmar requisitos e evidenciar padrões de qualidade utilizados. Ele é responsável por garantir a coesão e eficiência da aplicação desenvolvida.  
-  
-##3.1. Processos de Gerenciamento da Qualidade  
- 
-  Os processos principais desenvolvidos pela atividade de gerenciamento de qualidade são:  
-  > * Planejar o Gerenciamento de Qualidade  
-  > Responsável por identificar requisitos e padrões;
-  > * Realizar a Garantia da Qualidade (monitorar)  
-  > Processo no qual são realizadas as medições de qualidade definidas no planejamento;
-  > * Realizar Controle de Qualidade (controlar)  
-  > Processo responsável pela tomada de decisões e pelo mantimento da atividade de qualidade.
+  O plano de qualidade é um documento de suma importância para o bom desenvolvimento do projeto. Nele são descritos os processos utilizados para garantir a qualidade final do projeto. Este documento, desenvolvido durante a fase de planejamento, é utilizado para confirmar requisitos e evidenciar padrões de qualidade utilizados. Ele é responsável por garantir a coesão e eficiência da aplicação desenvolvida.
  
 ##4. Métricas de Qualidade
   
