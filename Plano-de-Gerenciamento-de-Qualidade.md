@@ -43,7 +43,7 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
   
   O plano de qualidade é um documento de suma importância para o bom desenvolvimento do projeto. Nele são descritos os processos utilizados para garantir a qualidade final do projeto. Este documento, desenvolvido durante a fase de planejamento, é utilizado para confirmar requisitos e evidenciar padrões de qualidade utilizados. Ele é responsável por garantir a coesão e eficiência da aplicação desenvolvida.  
   
-##2.1. Processos de Gerenciamento da Qualidade  
+##3.1. Processos de Gerenciamento da Qualidade  
  
   Os processos principais desenvolvidos pela atividade de gerenciamento de qualidade são:  
   > * Planejar o Gerenciamento de Qualidade  
@@ -53,11 +53,7 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
   > * Realizar Controle de Qualidade (controlar)  
   > Processo responsável pela tomada de decisões e pelo mantimento da atividade de qualidade.
  
-##2.2. Requisitos de sucesso do projeto  
-  
-  Para que o projeto possa ser considerado um sucesso, é necessário primeiramente definir as condições para isto. Os requisitos de sucesso do presente projeto estão apresentados na sessão abaixo.  
-           
-##2.3. Métricas de Qualidade
+##4. Métricas de Qualidade
   
 | Nome                      | Definição | Nível de Aceitação | Ação para Alcançar |
 | ---                       | ---       | ---                | ---                |
@@ -67,7 +63,7 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
 | Duplicação de Código      | Partes idênticas, ou muito similares, de código identificadas em um mesmo arquivo ou arquivo diferente. | Código duplicado deve sempre ser corrigido, salvo raros casos em que há uma justificativa para sua existência. | Refatorar código. |
 | Cobertura de Código       | Representa a quantidade do código que foi testada por casos de teste. | 30% ou mais, durante a primeira entrega (release) do produto; 90% ou mais, durante a última release do produto. | Utilizar ferramentas para encontrar código não testado; produzir casos de teste. |
   
-##2.4. Ferramentas de Qualidade  
+##5. Ferramentas de Qualidade  
   
   As ferramentas a seguir serão usadas para a verificação e assegurabilidade da qualidade do produto.
  
@@ -80,7 +76,7 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
 | Karma Coverage | Ferramenta de análise de cobertura de código que pode ser usada para AngularJS. | Uma vez a cada dois dias, ou imediatamente antes da realização de um merge entre branches. | Gerente do Projeto |
 | Cucumber | Ferramenta de análise de testes de aceitação. | Utilizado durante a segunda etapa do projeto para realizar os testes relacionados as histórias de usuário. | Gerente e Desenvolvedor do Projeto |  
 
-##2.5. Entregas do Projeto e Critérios de Aceitação  
+##6. Entregas do Projeto e Critérios de Aceitação  
    
 | Cód. EAP | Entrega | Critérios de aceitação | Quando será verificado |
 | ---      | ---     | ---                    | ---                    |
