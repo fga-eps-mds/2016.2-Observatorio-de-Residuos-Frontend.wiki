@@ -43,7 +43,7 @@ O processo da coleta dos requisitos foi feito com o intuito extrair das necessid
 
 A priorização dos requisitos será determinada de acordo com a demanda necessária para entregas principais do projeto, conforme consta no [cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Cronograma) do projeto.
 
-###2.4. Monitorar e Controlar 
+###2.4. Controle e monitoramento 
 
 O gerenciamento de mudanças será realizado durante a execução de todo o projeto, onde caso tenha a demanda de mudança dos requisitos do projeto deverá ser analisada o impacto inferido no mesmo, identificado através da rastreabilidade estabelecida. O mesmo encontra-se detalhado na gestão de mudança de Escopo presente no [plano de gerenciamento do projeto](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#7-gest%C3%A3o-de-mudan%C3%A7a-de-escopo).
 
