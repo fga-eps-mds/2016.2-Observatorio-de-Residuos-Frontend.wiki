@@ -3,9 +3,9 @@
 ## **Sobre**
 * [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
 * [[Primeiros Passos]]
-* [[Requisitos Recomendados]]
 * [Licença de Código Livre](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/blob/master/LICENSE)
 * [Contato] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Contato)
+* [Políticas de Repositório](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Pol%C3%ADtica-de-Reposit%C3%B3rio)
 
 ## **Funcionalidades**
 * [[Tô de Olho]]
@@ -57,7 +57,6 @@
 ## **Desenvolvimento**
 * [[Aplicação para Dispositivos Móveis]]
 * [Aplicação Web] (http://observatorioderesiduos.unb.br/)
-* [Políticas de Repositório](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Pol%C3%ADtica-de-Reposit%C3%B3rio)
 
 ## **Ferramentas**
 * [Ionic Framework] (http://ionicframework.com/)
