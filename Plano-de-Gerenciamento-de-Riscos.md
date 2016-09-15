@@ -20,6 +20,7 @@
 | 04/09 | 0.2    | Refinamento da Estrutura Analítica dos Riscos, finalização das descrições dos riscos identificados | Lucas Amoêdo |
 | 07/09 | 1.0    | Formatação e postagem do documento à wiki | Leonardo Sagmeister |
 | 14/09 | 1.1    | Processo de gerenciamento de riscos | Antonio Carvalho |
+| 15/09 | 1.2    | Responsáveis por cada risco identificado | Antonio Carvalho |
 
 #1. Objetivos do Documento  
 
