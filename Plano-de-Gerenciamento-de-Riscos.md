@@ -68,8 +68,8 @@ A seguinte matriz foi utilizada para mapear a criticidade dos riscos, comparando
 
 | Probabilidade / Impacto | Baixa   | Média   | Alta  |
 |-------------------------|---------|---------|-------|
-| Baixo                   | Pequena | Pequena | Média |
-| Médio                   | Pequena | Média   | Alta  |
+| Baixo                   | Baixa | Baixa | Média |
+| Médio                   | Baixa | Média   | Alta  |
 | Alto                    | Média   | Alta    | Alta  |
 
 #6. Técnicas e Ferramentas para o Planejamento de Resposta ao Risco  
@@ -87,79 +87,116 @@ Tecnologia
 | Ação          | Realizar treinamentos e produzir e disponibilizar tutoriais                                                                    |
 | Estratégia    | Mitigar                                                                                                                        |
 | Responsável   | Lucas Amoêdo                                                                                                                  |
+
+Requisitos
   
-Alteração dos requisitos por parte do cliente (Requisitos)
-> * Efeito: Atraso e diminuição da produtividade do desenvolvimento do projeto, levando ao gasto desnecessário de recursos , gerando perda.
-> * Probabilidade: Baixa
-> * Impacto: Alto
-> * Criticidade: Média
-> * Ação: Analisar todos os requisitos afetados por meio da rastreabilidade e realizar as alterações necessárias, adequando o trabalho às novas decisões.
-> * Estratégia: Aceitar
+| Descrição     | Alteração dos requisitos por parte do cliente                                                                                                   |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| Efeito        | Atraso e diminuição da produtividade do desenvolvimento do projeto, levando ao gasto desnecessário de recursos , gerando perda                  |
+| Probabilidade | Baixa                                                                                                                                           |
+| Impacto       | Alto                                                                                                                                            |
+| Criticidade   | Média                                                                                                                                           |
+| Ação          | Analisar todos os requisitos afetados por meio da rastreabilidade e realizar as alterações necessárias, adequando o trabalho às novas decisões |
+| Estratégia    | Aceitar                                                                                                                                         |
+| Responsável   | Flávio Costa                                                                                                                                    |
   
-  
-Falta de cobertura de testes unitários (Qualidade)
-> * Efeito: Perda da garantia da qualidade, o que pode levar à um produto falho e/ou defeituoso.
-> * Probabilidade: Baixa
-> * Impacto: Alto
-> * Criticidade: Média
-> * Ação: Monitorar a cobertura destes testes, não aceitar trabalho não testado como trabalho completo.
-> * Estratégia: Prevenir
-  
-  
-Coleta errônea de requisitos (Requisitos)
-> * Efeito: Retrabalho, má implementação do produto, não suprimento das necessidades do cliente.
-> * Probabilidade: Baixa
-> * Impacto: Alto
-> * Ação: Todos os requisitos coletados devem ser validados com o cliente.
-> * Estratégia: Prevenir
+Qualidade
+
+| Descrição     | Falta de cobertura de testes unitários                                                       |
+|---------------|----------------------------------------------------------------------------------------------|
+| Efeito        | Perda da garantia da qualidade, o que pode levar à um produto falho e/ou defeituoso.         |
+| Probabilidade | Baixa                                                                                        |
+| Impacto       | Alto                                                                                         |
+| Criticidade   | Média                                                                                        |
+| Ação          | Monitorar a cobertura destes testes, não aceitar trabalho não testado como trabalho completo |
+| Estratégia    | Prevenir                                                                                     |
+| Responsável   | Vitor Nere                                                                                   |
+
+ Requisitos
+
+| Descrição     | Coleta errônea de requisitos                                                        |
+|---------------|-------------------------------------------------------------------------------------|
+| Efeito        | Retrabalho, má implementação do produto, não suprimento das necessidades do cliente |
+| Probabilidade | Baixa                                                                               |
+| Impacto       | Alto                                                                                |
+| Criticidade   | Média                                                                                |
+| Ação          | Todos os requisitos coletados devem ser validados com o cliente.                    |
+| Estratégia    | Previnir                                                                            |
+| Responsável   | Flávio Costa                                                                        |
   
   
 ##6.2. Organizacional  
+
+Recursos  
+
+| Descrição     | Abandono de membro da equipe                                 |
+|---------------|--------------------------------------------------------------|
+| Efeito        | Aumento da carga de trabalho para os demais membros do grupo |
+| Probabilidade | Baixa                                                        |
+| Impacto       | Alto                                                         |
+| Criticidade   | Média                                                        |
+| Ação          | Redistribuir o trabalho entre os membros restantes da equipe |
+| Estratégia    | Aceitar                                                      |
+| Responsável   | Leonardo Sagmeister                                          |  
+
+Priorização
   
-Abandono de membro da equipe (Recursos)
-> * Efeito: Aumento da carga de trabalho para os demais membros do grupo. 
-> * Probabilidade: Baixa
-> * Impacto: Alto
-> * Ação: Redistribuir o trabalho entre os membros restantes da equipe
-> * Estratégia: Aceitar
+| Descrição     | Priorização errônea dos requisitos                                                                 |
+|---------------|----------------------------------------------------------------------------------------------------|
+| Efeito        | Demora na entrega de valor para o cliente                                                          |
+| Probabilidade | Baixa                                                                                              |
+| Impacto       | Médio                                                                                              |
+| Criticidade   | Baixa                                                                                              |
+| Ação          | Reanalisar a priorização dos requisitos e realocar esforços para os requisitos de maior prioridade |
+| Estratégia    | Mitigar                                                                                            |
+| Responsável   | Flávio Costa                                                                                       |
   
-  
-Priorização errônea dos requisitos (Priorização)
-> * Efeito: Demora na entrega de valor para o cliente.
-> * Probabilidade: Baixa
-> * Impacto: Médio
-> * Ação: Reanalisar a priorização dos requisitos e realocar esforços para os requisitos de maior prioridade.
-> * Estratégia: Mitigar
-  
-  
-Impossibilidade de acesso ao banco de dados da aplicação (Dependência)
-> * Efeito: Impossibilidade de integração com a aplicação web.
-> * Probabilidade: Baixa
-> * Impacto: Médio
-> * Ação: Criar e utilizar um banco de dados próprio com novos dados não relacionados à aplicação web.
-> * Estratégia: Aceitar
+Dependência
+
+| Descrição     | Impossibilidade de acesso ao banco de dados da aplicação                                    |
+|---------------|---------------------------------------------------------------------------------------------|
+| Efeito        | Impossibilidade de integração com a aplicação web                                           |
+| Probabilidade | Baixa                                                                                       |
+| Impacto       | Médio                                                                                       |
+| Criticidade   | Baixa                                                                                       |
+| Ação          | Criar e utilizar um banco de dados próprio com novos dados não relacionados à aplicação web |
+| Estratégia    | Aceitar                                                                                     |
+| Responsável   | Lucas Amoêdo                                                                                |
 
 ##6.3. Gerencial  
   
-Estimativas equivocadas de tempo de atividades (Estimativas)
-> * Efeito: Esforço demasiado para o cumprimento dos prazos errôneos, possível atraso de atividades, possível aumento no > * custo do projeto.
-> * Probabilidade: Médio
-> * Impacto: Baixo
-> * Ação: Alocar um gestor experiente para a elaboração do cronograma. Utilização da análise PERT.
-> * Estratégia: Prevenir
-  
-  
-Risco não comunicado (Comunicação)
-> * Efeito: Não correção do risco não comunicado.
-> * Probabilidade: Médio
-> * Impacto: Alto
-> * Ação: Incentivar a comunicação de riscos entre os membros da equipe.
-> * Estratégia: Prevenir
-  
-  
-Atraso no cumprimento das atividades do cronograma (Controle)
-> * Efeito: Demora na entrega de valor para o cliente, esforço excessivo para a execução das atividades, aumento no custo do projeto.
-> * Probabilidade: Média
-> * Impacto: Médio
-> * Ação: Monitoramento diário das atividades da equipe em relação às atividades do cronograma do projeto, auxílio mútuo quando percebido risco de atraso.
-> * Estratégia: Prevenir
+Estimativas
+
+| Descrição     | Estimativas equivocadas de tempo de atividades                                                                                    |
+|---------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| Efeito        | Esforço demasiado para o cumprimento dos prazos errôneos, possível atraso de atividades, possível aumento no > * custo do projeto |
+| Probabilidade | Médio                                                                                                                             |
+| Impacto       | Baixo                                                                                                                             |
+| Criticidade   | Baixa                                                                                                                             |
+| Ação          | Alocar um gestor experiente para a elaboração do cronograma, utilizando a análise PERT                                            |
+| Estratégia    | Prevenir                                                                                                                          |
+| Responsável   | Antonio Carvalho e Vitor Nere                                                                                                     |
+
+Comunicação
+
+| Descrição     | Risco não comunicado                                          |
+|---------------|---------------------------------------------------------------|
+| Efeito        | Não correção do risco não comunicado                          |
+| Probabilidade | Médio                                                         |
+| Impacto       | Alto                                                          |
+| Criticidade   | Alta                                                          |
+| Ação          | Incentivar a comunicação de riscos entre os membros da equipe |
+| Estratégia    | Prevenir                                                      |
+| Responsável   | Leonardo Sagmeister                                           |
+
+Controle
+
+| Descrição     | Atraso no cumprimento das atividades do cronograma                                                                                              |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| Efeito        | Demora na entrega de valor para o cliente, esforço excessivo para a execução das atividades, aumento no custo do projeto                        |
+| Probabilidade | Média                                                                                                                                           |
+| Impacto       | Médio                                                                                                                                           |
+| Criticidade   | Média                                                                                                                                           |
+| Ação          | Monitoramento diário das atividades da equipe em relação às atividades do cronograma do projeto, auxílio mútuo quando percebido risco de atraso |
+| Estratégia    | Prevenir                                                                                                                                        |
+| Responsável   | Antonio Carvalho                                                                                                                                |
