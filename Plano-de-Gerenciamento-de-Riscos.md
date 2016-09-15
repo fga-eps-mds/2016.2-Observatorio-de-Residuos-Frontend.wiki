@@ -28,7 +28,7 @@ Este documento tem como objetivo levantar os riscos envolvidos no projeto, class
 
 #2. Processo de gerenciamento dos riscos
 
-![](http://i.imgur.com/DKlehQJ.png)
+![](http://i.imgur.com/krq5Xfr.png)
 
 ##2.1 Planejar o gerenciamento de riscos
 
@@ -36,21 +36,19 @@ Planejar o gerenciamento dos riscos tem como objetivo a definição de como ser�
 
 ##2.2 Identificar os riscos
 
-Identificar os riscos tem como objetivo a identificação de riscos que podem afetar o projeto, além de documentar suas características. Esse é um processo iterativo que deve ocorrer durante todo o projeto.
+Identificar os riscos tem como objetivo a identificação de riscos que podem afetar o projeto, além de documentar suas características. Esse é um processo iterativo que deve ocorrer durante todo o projeto. Inicialização do artefato [Riscos]().
 
 ##2.3 Realizar análise qualitativa e quantitativa
 
-O objetivo qualitativamente é avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional. Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas, os com menor probabilidade e impacto são mantidos nos registros dos riscos dentro de uma lista de observação para monitoramento futuro. 
-
-Já a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto, essa análise é realizada somente nos riscos priorizados pela análise qualitativa, por conta da complexidade da atividade.
+O objetivo qualitativamente é avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional. Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas. Já a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto, essa análise é realizada somente nos riscos priorizados pela análise qualitativa, por conta da complexidade da atividade. Atualização do artefato [Riscos]().
 
 ##2.4 Planejar as repostas aos riscos
 
-Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. Trata as respostas aos riscos conforme sua prioridade e define-se um "proprietário" para cada risco. As respostas tratadas implicam nos recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto.
+Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. Trata as respostas aos riscos conforme sua prioridade e define-se um "proprietário" para cada risco. As respostas tratadas implicam nos recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto. Atualização do artefato [Riscos]().
 
 ##2.5 Controlar e monitorar
 
-O controle dos riscos envolveu acompanhar os riscos identificados, a implementar os planos de respostas aos riscos, o monitorar os riscos residuais, identificar novos riscos e avaliar a eficácia do processo de riscos durante o ciclo de vida do projeto.
+O controle dos riscos envolve acompanhar os riscos identificados, a implementar os planos de respostas aos riscos, o monitorar os riscos residuais, identificar novos riscos e avaliar a eficácia do processo de riscos durante o ciclo de vida do projeto.
 
 #3. Papéis e Responsabilidades
   
