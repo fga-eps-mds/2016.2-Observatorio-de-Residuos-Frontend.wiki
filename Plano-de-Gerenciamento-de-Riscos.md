@@ -40,7 +40,8 @@ Identificar os riscos tem como objetivo a identificação de riscos que podem af
 
 ##2.3 Realizar análise qualitativa e quantitativa
 
-O objetivo qualitativamente é avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional. Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas, os com menor probabilidade e impacto são mantidos nos registros dos riscos dentro de uma lista de observação para monitoramento futuro. Já a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto, essa análise é realizada somente nos riscos priorizados pela análise qualitativa, por conta da complexidade da atividade.
+O objetivo qualitativamente é avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional. Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas, os com menor probabilidade e impacto são mantidos nos registros dos riscos dentro de uma lista de observação para monitoramento futuro. 
+Já a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto, essa análise é realizada somente nos riscos priorizados pela análise qualitativa, por conta da complexidade da atividade.
 
 ##2.4 Planejar as repostas aos riscos
 
