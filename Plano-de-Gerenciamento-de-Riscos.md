@@ -50,7 +50,7 @@ Planejar as respostas aos riscos tem como objetivo desenvolver opções e açõe
 
 ##2.5 Controlar e monitorar
 
-Controlar os riscos envolve acompanhar os riscos identificados, a implementar os planos de respostas aos riscos, o monitorar os riscos residuais, identificar novos riscos e avaliar a eficácia do processo de riscos durante o ciclo de vida do projeto.
+O controle dos riscos envolveu acompanhar os riscos identificados, a implementar os planos de respostas aos riscos, o monitorar os riscos residuais, identificar novos riscos e avaliar a eficácia do processo de riscos durante o ciclo de vida do projeto.
 
 #3. Papéis e Responsabilidades
   
