@@ -7,7 +7,7 @@
 <p>2.5. [Controlar e monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#25-controlar-e-monitorar)</p>
 3. [Papéis e Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#3-pap%C3%A9is-e-responsabilidades)
 4. [Estrutura Analítica dos Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#4-estrutura-anal%C3%ADtica-dos-riscos)
-5. [Definição de Probabilidade e Impacto dos Riscos]https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#5-defini%C3%A7%C3%A3o-de-probabilidade-e-impacto-dos-riscos)
+5. [Definição de Probabilidade e Impacto dos Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#5-defini%C3%A7%C3%A3o-de-probabilidade-e-impacto-dos-riscos)
 6. [Técnicas e Ferramentas para o Planejamento de Resposta ao Risco](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#6-t%C3%A9cnicas-e-ferramentas-para-o-planejamento-de-resposta-ao-risco)
 <p>6.1. [Técnico](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#61-t%C3%A9cnico)</p>
 <p>6.2. [Organizacional](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#62-organizacional)</p>
