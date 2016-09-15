@@ -21,6 +21,8 @@ Este documento tem como objetivo levantar os riscos envolvidos no projeto, class
 
 #2. Processo de gerenciamento dos riscos
 
+![](http://i.imgur.com/DKlehQJ.png)
+
 ##2.1 Planejar o gerenciamento de riscos
 
 Planejar o gerenciamento dos riscos tem como objetivo a definição de como será conduzido as atividades de gerenciamento de riscos para o projeto.
@@ -29,46 +31,30 @@ Planejar o gerenciamento dos riscos tem como objetivo a definição de como ser�
 
 Identificar os riscos tem como objetivo a identificação de riscos que podem afetar o projeto, além de documentar suas características. Esse é um processo iterativo que deve ocorrer durante todo o projeto.
 
-##2.3 Realizar analise qualitativa e quantitativa
+##2.3 Realizar análise qualitativa e quantitativa
 
-Realizar a análise qualitativa de riscos tem como objetivo avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional.
-
-Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas.
-
-Os riscos com menor probabilidade e impacto são mantidos nos registros dos riscos dentro de uma lista de observação para monitoramento futuro.
-
-Realizar a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto.
-
-Por envolver alta complexidade, é realizada somente nos riscos priorizados pela análise qualitativa.
+O objetivo qualitativamente é avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional. Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas, os com menor probabilidade e impacto são mantidos nos registros dos riscos dentro de uma lista de observação para monitoramento futuro. Já a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto, essa análise é realizada somente nos riscos priorizados pela análise qualitativa, por conta da complexidade da atividade.
 
 ##2.4 Planejar as repostas aos riscos
 
-Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto.
-Trata as respostas aos riscos conforme sua prioridade e define um "proprietário" para cada risco.
-As respostas tratadas devem implicar em mais recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto.
+Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. Trata as respostas aos riscos conforme sua prioridade e define-se um "proprietário" para cada risco. As respostas tratadas implicam nos recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto.
 
 ##2.5 Controlar e monitorar
 
-Controlar os riscos envolve:
+Controlar os riscos envolve acompanhar os riscos identificados, a implementar os planos de respostas aos riscos, o monitorar os riscos residuais, identificar novos riscos e avaliar a eficácia do processo de riscos durante o ciclo de vida do projeto.
 
-Acompanhar os riscos identificados;
-Implementar os planos de respostas aos riscos;
-Monitorar os riscos residuais;
-Identificar novos riscos;
-Avaliar a eficácia do processo de riscos durante o ciclo de vida do projeto.
-
-#2. Papéis e Responsabilidades
+#3. Papéis e Responsabilidades
   
 | Papel  | Responsabilidade |
 |--------|------------------|
 | Gestor | Identificar riscos com impactos negativos ao projeto, planejar uma eficiente gerência de riscos, coordenar ações para prevenção e mitigação de riscos, auxiliar a equipe do projeto a se recuperar de um risco de impacto negativo. |
 | Desenvolvedor | Garantir qualidade do produto, diminuir a complexidade do trabalho, manter um bom nível de desempenho do produto, contornar riscos relacionado ao nível técnico do trabalho. |
 
-#3. Estrutura Analítica dos Riscos
+#4. Estrutura Analítica dos Riscos
 A Estrutura Analítica dos Riscos (EAR) define a classificação mais comum de riscos por tipo, e serve como um guia durante o levantamento de riscos do projeto. (Fonte: PMBOK)  
   
 ![](http://i.imgur.com/nBgADgD.png)
-#4. Definição de Probabilidade e Impacto dos Riscos
+#5. Definição de Probabilidade e Impacto dos Riscos
 
 Para a definição de níveis de probabilidade de concretização de risco, foi utilizada a seguinte tabela:  
 
@@ -86,18 +72,21 @@ A seguinte matriz foi utilizada para mapear a criticidade dos riscos, comparando
 | Médio                   | Pequena | Média   | Alta  |
 | Alto                    | Média   | Alta    | Alta  |
 
-#5. Técnicas e Ferramentas para o Planejamento de Resposta ao Risco  
+#6. Técnicas e Ferramentas para o Planejamento de Resposta ao Risco  
 
-##5.1. Técnico  
-  
-Dificuldade na implementação da Linguagem (Tecnologia)  
-> * Efeito: Má implementação da aplicação, o que pode levar ao não cumprimento dos requisitos, gerando um produto incompleto e ineficiente.
-> * Probabilidade: Média
-> * Impacto: Alto
-> * Criticidade: Alta
-> * Ação: Realizar treinamentos e produzir e disponibilizar tutoriais.
-> * Estratégia: Mitigar
-  
+##6.1. Técnico  
+
+Tecnologia  
+
+| Descrição  | Dificuldade na implementação da Linguagem                                                                                      |
+|---------------|--------------------------------------------------------------------------------------------------------------------------------|
+| Efeito        | Má implementação da aplicação, o que pode levar ao não cumprimento dos requisitos, gerando um produto incompleto e ineficiente |
+| Probabilidade | Média                                                                                                                          |
+| Impacto       | Alto                                                                                                                           |
+| Criticidade   | Alta                                                                                                                           |
+| Ação          | Realizar treinamentos e produzir e disponibilizar tutoriais                                                                    |
+| Estratégia    | Mitigar                                                                                                                        |
+| Responsável   | Lucas Amoêdo                                                                                                                  |
   
 Alteração dos requisitos por parte do cliente (Requisitos)
 > * Efeito: Atraso e diminuição da produtividade do desenvolvimento do projeto, levando ao gasto desnecessário de recursos , gerando perda.
@@ -125,7 +114,7 @@ Coleta errônea de requisitos (Requisitos)
 > * Estratégia: Prevenir
   
   
-##5.2. Organizacional  
+##6.2. Organizacional  
   
 Abandono de membro da equipe (Recursos)
 > * Efeito: Aumento da carga de trabalho para os demais membros do grupo. 
@@ -150,7 +139,7 @@ Impossibilidade de acesso ao banco de dados da aplicação (Dependência)
 > * Ação: Criar e utilizar um banco de dados próprio com novos dados não relacionados à aplicação web.
 > * Estratégia: Aceitar
 
-##5.3. Gerencial  
+##6.3. Gerencial  
   
 Estimativas equivocadas de tempo de atividades (Estimativas)
 > * Efeito: Esforço demasiado para o cumprimento dos prazos errôneos, possível atraso de atividades, possível aumento no > * custo do projeto.
