@@ -1,17 +1,17 @@
 1. [Objetivos do Documento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#1-objetivos-do-documento)
 2. [Processo de gerenciamento dos riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#2-processo-de-gerenciamento-dos-riscos)
-<p>2.1. [Planejar o gerenciamento de riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#21-planejar-o-gerenciamento-de-riscos)</p>
-<p>2.2. [Identificar os riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#22-identificar-os-riscos)</p>
-<p>2.3. [Realizar análise qualitativa e quantitativa](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#23-realizar-an%C3%A1lise-qualitativa-e-quantitativa)</p>
-<p>2.4. [Planejar as repostas aos riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#24-planejar-as-repostas-aos-riscos)</p>
-<p>2.5. [Controlar e monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#25-controlar-e-monitorar)</p>
+<p>2.1. [Planejar o gerenciamento de riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#21-planejar-o-gerenciamento-de-riscos)
+<p>2.2. [Identificar os riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#22-identificar-os-riscos)
+<p>2.3. [Realizar análise qualitativa e quantitativa](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#23-realizar-an%C3%A1lise-qualitativa-e-quantitativa)
+<p>2.4. [Planejar as repostas aos riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#24-planejar-as-repostas-aos-riscos)
+<p>2.5. [Controlar e monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#25-controlar-e-monitorar)
 3. [Papéis e Responsabilidades](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#3-pap%C3%A9is-e-responsabilidades)
 4. [Estrutura Analítica dos Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#4-estrutura-anal%C3%ADtica-dos-riscos)
 5. [Definição de Probabilidade e Impacto dos Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#5-defini%C3%A7%C3%A3o-de-probabilidade-e-impacto-dos-riscos)
 6. [Técnicas e Ferramentas para o Planejamento de Resposta ao Risco](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#6-t%C3%A9cnicas-e-ferramentas-para-o-planejamento-de-resposta-ao-risco)
-<p>6.1. [Técnico](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#61-t%C3%A9cnico)</p>
-<p>6.2. [Organizacional](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#62-organizacional)</p>
-<p>6.3. [Gerencial](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#63-gerencial)</p>
+<p>6.1. [Técnico](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#61-t%C3%A9cnico)
+<p>6.2. [Organizacional](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#62-organizacional)
+<p>6.3. [Gerencial](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#63-gerencial)
 
 ##Histórico da Revisão
 | Data  | Versão | Descrição | Autor |
