@@ -24,7 +24,7 @@ Segundo o PMBOK, este plano engloba formalmente os processos necessários para a
 
 ## 2. Descrição dos Processos e Procedimentos de Gerenciamento de Aquisições
 
-![](http://i.imgur.com/QWTcmLx.png)
+![](http://i.imgur.com/0MCt94h.png)
 
 ### 2.1 Identificação da Necessidade de Aquisição
 Uma vez identificada a necessidade de aquisição de um determinado bem ou serviço para o projeto, o membro que fez esta identificação deve relatar aos demais integrantes a necessidade desta aquisição e justificar a escolha da mesma.
@@ -32,7 +32,7 @@ Uma vez identificada a necessidade de aquisição de um determinado bem ou servi
 ### 2.2 Viabilidade da Aquisição
 Após receber a solicitação da aquisição necessária para o projeto, avalia-se a viabilidade da aquisição do bem ou serviço, a partir da documentação das compras do projeto. Esse documento inclui pesquisas de mercado com as estimativas de custo e identificação de potenciais fornecedores.
 
-### 2.3 Administração da Aquisição
+### 2.3 Controle e Monitoramento das Aquisições
 É o processo de gerenciamento das relações de aquisições, monitoramento do processo de aquisição de bens ou do desempenho do contrato, com objetivo de realização de mudanças e correções nos contratos, caso sejam necessárias.
 
 ### 2.4 Encerrar Aquisição
