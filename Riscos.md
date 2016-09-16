@@ -1,0 +1,41 @@
+#1. Papéis e Responsabilidades
+
+| Papel  | Responsabilidade |
+|--------|------------------|
+| Gestor | Identificar riscos com impactos negativos ao projeto, planejar uma eficiente gerência de riscos, coordenar ações para prevenção e mitigação de riscos, auxiliar a equipe do projeto a se recuperar de um risco de impacto negativo. |
+| Desenvolvedor | Garantir qualidade do produto, diminuir a complexidade do trabalho, manter um bom nível de desempenho do produto, contornar riscos relacionado ao nível técnico do trabalho. |
+
+#2. Identificar os riscos
+
+Os gestores realizaram uma reunião onde levantou-se todos os riscos inerentes ao projeto em questão. A partir desse levantamento, os demais itens presentes nesse artefato foram realizados.
+
+##2.1. Estrutura Analítica dos Riscos
+A Estrutura Analítica dos Riscos (EAR) define a classificação mais comum de riscos por tipo, e serve como um guia durante o levantamento de riscos do projeto. (Fonte: PMBOK)  
+  
+![](http://i.imgur.com/nBgADgD.png)
+
+#2.2. Riscos
+
+#3. Realizar análise qualitativa e quantitativa
+
+A análise qualitativa e quantitativa dos riscos do projeto é feita a partir da probabilidade de ocorrência, do impacto gerado e a partir desses dois valores a análise do grau de risco. As tabelas a seguir mostram como esses valores são definidos.
+
+| Probabilidade | % de certeza |
+|---------------|--------------|
+| 1-Muito baixa | 0 a 20%      |
+| 2-Baixa       | 20 a 40%     |
+| 3-Média       | 40 a 60%     |
+| 4-Alta        | 60 a 80%     |
+| 5-Muito Alta  | > 80%        |
+
+O impacto varia levando em consideração a área impactada. Caso o risco gere impacto em mais de uma área, a com maior gravidade deve ser considerada.
+
+| Impacto | Muito baixo (1)       | Baixo (2)                  | Médio (3)                             | Alto (4)                                      | Muito alto (5)            |
+|---------|-----------------------|----------------------------|---------------------------------------|-----------------------------------------------|---------------------------|
+| Custo   | Até 2% no orçamento   | De 2 a 5% no orçamento     | De 5 a 8% no orçamento                | De 8 a 10% no orçamento                       | Acima de 10% no orçamento |
+| Tempo   | Até 2% no prazo total | De 2 a 5% no prazo         | De 5 a 8% no prazo                    | De 8 a 10% no prazo                           | Acima de 10% no prazo     |
+| Escopo  |                       | Mudança impactará no custo | Mudança impactará no custo e no tempo | Mudança impactará no custo, tempo e qualidade |                           |
+
+O grau de risco é definido pela multiplicação da probabilidade pelo impacto. Conforma tabela abaixo.
+
+![](http://i.imgur.com/tqUHTNI.png)
