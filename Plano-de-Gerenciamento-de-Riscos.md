@@ -36,15 +36,15 @@ Planejar o gerenciamento dos riscos tem como objetivo a definição de como ser�
 
 ##2.2 Identificar os riscos
 
-Identificar os riscos tem como objetivo a identificação de riscos que podem afetar o projeto, além de documentar suas características. Esse é um processo iterativo que deve ocorrer durante todo o projeto. Inicialização do artefato [Riscos]().
+Identificar os riscos tem como objetivo a identificação de riscos que podem afetar o projeto, além de documentar suas características. Esse é um processo iterativo que deve ocorrer durante todo o projeto. Inicialização do artefato [Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Riscos).
 
 ##2.3 Realizar análise qualitativa e quantitativa
 
-O objetivo qualitativamente é avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional. Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas. Já a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto, essa análise é realizada somente nos riscos priorizados pela análise qualitativa, por conta da complexidade da atividade. Atualização do artefato [Riscos]().
+O objetivo qualitativamente é avaliar a exposição ao risco para priorizar os riscos que serão objeto de análise ou ação adicional. Os riscos com maior probabilidade e impacto são priorizados para posterior criação de um plano de respostas. Já a análise quantitativa dos riscos tem como objetivo efetuar a análise numérica do efeito dos riscos identificados nos objetivos gerais do projeto, essa análise é realizada somente nos riscos priorizados pela análise qualitativa, por conta da complexidade da atividade. Atualização do artefato [Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Riscos).
 
 ##2.4 Planejar as repostas aos riscos
 
-Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. Trata as respostas aos riscos conforme sua prioridade e define-se um "proprietário" para cada risco. As respostas tratadas implicam nos recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto. Atualização do artefato [Riscos]().
+Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. Trata as respostas aos riscos conforme sua prioridade e define-se um "proprietário" para cada risco. As respostas tratadas implicam nos recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto. Atualização do artefato [Riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Riscos).
 
 ##2.5 Controlar e monitorar
 
