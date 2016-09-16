@@ -14,7 +14,20 @@ A Estrutura Analítica dos Riscos (EAR) define a classificação mais comum de r
   
 ![](http://i.imgur.com/nBgADgD.png)
 
-#2.2. Riscos
+##2.2. Riscos
+
+| Cód. | Categoria      | Subcategoria | Descrição do risco                                       |
+|------|----------------|--------------|----------------------------------------------------------|
+| 1    | Técnica        | Tecnologia   | Dificuldade na implementação da Linguagem                |
+| 2    | Técnica        | Requisitos   | Alteração dos requisitos por parte do cliente            |
+| 3    | Técnica        | Qualidade    | Falta de cobertura de testes unitários                   |
+| 4    | Técnica        | Requisitos   | Coleta errônea de requisitos                             |
+| 5    | Organizacional | Recursos     | Abandono de membro da equipe                             |
+| 6    | Organizacional | Priorização  | Priorização errônea dos requisitos                       |
+| 7    | Organizacional | Dependência  | Impossibilidade de acesso ao banco de dados da aplicação |
+| 8    | Gerencial      | Estimativas  | Estimativas equivocadas de tempo de atividades           |
+| 9    | Gerencial      | Comunicação  | Risco não comunicado                                     |
+| 10   | Gerencial      | Controle     | Atraso no cumprimento das atividades do cronograma       |
 
 #3. Realizar análise qualitativa e quantitativa
 
@@ -39,3 +52,12 @@ O impacto varia levando em consideração a área impactada. Caso o risco gere i
 O grau de risco é definido pela multiplicação da probabilidade pelo impacto. Conforma tabela abaixo.
 
 ![](http://i.imgur.com/tqUHTNI.png)
+
+Os graus de riscos serão priorizados da seguinte forma: 
+* Vermelho (>14): risco elevado;
+* Amarelo (>5 e <15): risco médio; 
+* Verde (<6): risco baixo.
+
+
+#4. Planejar as respostas aos riscos
+
