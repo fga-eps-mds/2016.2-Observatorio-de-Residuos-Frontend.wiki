@@ -58,18 +58,18 @@ Os graus de riscos serão priorizados da seguinte forma:
 * Amarelo (>5 e <15): risco médio; 
 * Verde (<6): risco baixo.
 
-| Cód. | Risco | Categoria      | Subcategoria | Descrição do risco                                       | Probabilidade | Impacto |
-|------|-------|----------------|--------------|----------------------------------------------------------|---------------|---------|
-| 10   | 16    | Gerencial      | Controle     | Atraso no cumprimento das atividades do cronograma       | 4             | 4       |
-| 1    | 15    | Técnica        | Tecnologia   | Dificuldade na implementação da Linguagem                | 3             | 5       |
-| 9    | 12    | Gerencial      | Comunicação  | Risco não comunicado                                     | 3             | 4       |
-| 3    | 10    | Técnica        | Qualidade    | Falta de cobertura de testes unitários                   | 2             | 5       |
-| 4    | 10    | Técnica        | Requisitos   | Coleta errônea de requisitos                             | 2             | 5       |
-| 2    | 8     | Técnica        | Requisitos   | Alteração dos requisitos por parte do cliente            | 2             | 4       |
-| 5    | 8     | Organizacional | Recursos     | Abandono de membro da equipe                             | 2             | 4       |
-| 8    | 6     | Gerencial      | Estimativas  | Estimativas equivocadas de tempo de atividades           | 3             | 2       |
-| 6    | 3     | Organizacional | Priorização  | Priorização errônea dos requisitos                       | 1             | 3       |
-| 7    | 3     | Organizacional | Dependência  | Impossibilidade de acesso ao banco de dados da aplicação | 1             | 3       |
+| Cód. | Risco | Categoria      | Subcategoria | Descrição do risco                                       | Prob. | Imp. |
+|------|-------|----------------|--------------|----------------------------------------------------------|-------|------|
+| 10   | 16    | Gerencial      | Controle     | Atraso no cumprimento das atividades do cronograma       | 4     | 4    |
+| 1    | 15    | Técnica        | Tecnologia   | Dificuldade na implementação da Linguagem                | 3     | 5    |
+| 9    | 12    | Gerencial      | Comunicação  | Risco não comunicado                                     | 3     | 4    |
+| 3    | 10    | Técnica        | Qualidade    | Falta de cobertura de testes unitários                   | 2     | 5    |
+| 4    | 10    | Técnica        | Requisitos   | Coleta errônea de requisitos                             | 2     | 5    |
+| 2    | 8     | Técnica        | Requisitos   | Alteração dos requisitos por parte do cliente            | 2     | 4    |
+| 5    | 8     | Organizacional | Recursos     | Abandono de membro da equipe                             | 2     | 4    |
+| 8    | 6     | Gerencial      | Estimativas  | Estimativas equivocadas de tempo de atividades           | 3     | 2    |
+| 6    | 3     | Organizacional | Priorização  | Priorização errônea dos requisitos                       | 1     | 3    |
+| 7    | 3     | Organizacional | Dependência  | Impossibilidade de acesso ao banco de dados da aplicação | 1     | 3    |
 
 #4. Planejar as respostas aos riscos
 
