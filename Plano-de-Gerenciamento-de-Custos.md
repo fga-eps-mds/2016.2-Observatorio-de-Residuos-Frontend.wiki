@@ -18,7 +18,7 @@
 | 29/08/2016 | 0.1  | Objetivo deste documento, descrição do processo de gerência de custos, estimativa de custos, definir orçamento, controlar custos, interpretação dos custos, resultados do projeto | Antonio Carvalho |
 | 29/08/2016 | 1.0  | Formatação e Postagem na Wiki | Antonio Carvalho |
 | 07/09/2016 | 1.1  | Custos atualizados, Resultados do projeto até o momento | Antonio Carvalho |
-| 20/09/2016 | 1.2  | Revisão de escrita |
+| 20/09/2016 | 1.2  | Revisão de escrita | Leonardo |
 
 ## 1.	Objetivo deste documento
 
