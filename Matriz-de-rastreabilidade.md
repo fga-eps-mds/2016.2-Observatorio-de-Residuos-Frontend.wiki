@@ -51,19 +51,18 @@
 | UC02 | Visualizar Tô Contribuindo      |
 | UC03 | Visualizar PEV’s                |
 | UC04 | Criar cadastro                  |
-| UC05 | Fazer login                     |
-| UC06 | Informar incidentes             |
-| UC07 | Editar incidente                |
-| UC08 | Apagar incidente                |
-| UC09 | Monitorar incidentes            |
-| UC10 | Eu vi / não vi incidente        |
-| UC11 | Informar PEV´s                  |
-| UC12 | Editar PEV                      |
-| UC13 | Apagar PEV                      |
-| UC14 | Eu vi / não vi PEV              |
-| UC15 | Denunciar irregularidade        |
-| UC16 | Visualizar cadastro de usuários |
-| UC17 | Excluir cadastros               |
+| UC05 | Informar incidentes             |
+| UC06 | Editar incidente                |
+| UC07 | Apagar incidente                |
+| UC08 | Monitorar incidentes            |
+| UC09 | Eu vi / não vi incidente        |
+| UC10 | Informar PEV´s                  |
+| UC11 | Editar PEV                      |
+| UC12 | Apagar PEV                      |
+| UC13 | Eu vi / não vi PEV              |
+| UC14 | Denunciar irregularidade        |
+| UC15 | Visualizar cadastro de usuários |
+| UC16 | Excluir cadastros               |
 
 ##5. Matriz de rastreabilidade (Necessidades X Características)
 
@@ -83,7 +82,6 @@
 | **UC02**   |      |      |      |      | X    |      |      |      |
 | **UC03**  |      |      | X    |      |      |      |      |      |
 |**UC04**  |      |      |      |      |      |      | X    |      |
-|**UC05** |      |      |      |      |      |      | X    |      |
 |**UC06**   |      | X    |      |      |      |      |      |      |
 | **UC07**   |      | X    |      |      |      |      |      |      |
 | **UC08**   |      | X    |      |      |      |      |      |      |
