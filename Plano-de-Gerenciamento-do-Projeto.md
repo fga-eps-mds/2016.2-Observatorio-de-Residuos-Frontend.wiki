@@ -21,7 +21,7 @@
 |0.2         | 31/08/2016 | Objetivos, Escopo, Prazo, Comunicação                      | Flávio          |
 |1.0         | 31/08/2016 | Mudança de escopo                       | Flávio          |
 |1.1         | 06/08/2016 | Riscos e Progresso do projeto                      | Flávio          |
-|1.2         | 20/09/2016 | Revisão de erros de escrita                                    | Leonardo        |
+|1.2         | 20/09/2016 | Revisão                                                        | Leonardo        |
 
 
 ##1. Objetivos deste documento
