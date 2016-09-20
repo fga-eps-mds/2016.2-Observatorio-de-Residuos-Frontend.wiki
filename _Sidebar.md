@@ -1,4 +1,4 @@
-![Imgur](http://i.imgur.com/oz4VhZN.png)
+![Imgur](http://i.imgur.com/HrussyS.jpg)
 
 ## **Sobre**
 * [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
