@@ -22,6 +22,7 @@
 |0.2         | 04/09/2016 | Principais Marcos, Avanço Físico                      | Vitor Nere         |
 |1.0         | 04/09/2016 | Formatação e Postagem na Wiki                   | Antonio Carvalho        |
 |1.1         | 07/09/2016 | Processo Atualizado             | Antonio Carvalho        |
+|1.2         | 20/09/2016 | Revisão de erros de escrita                                    | Leonardo        |
 
 ##1. Objetivos deste documento
 
