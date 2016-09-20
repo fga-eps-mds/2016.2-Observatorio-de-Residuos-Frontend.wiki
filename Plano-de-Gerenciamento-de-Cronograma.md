@@ -36,13 +36,13 @@ O objetivo do planejar o gerenciamento do cronograma é estabelecer políticas, 
 
 ###2.2. Definir Atividades
 
-Para a identificação preliminar das atividades teve-se com base o documento de escopo, que especifica as entregas do projeto. A partir dele, coletou-se dados a partir da EAP, com o objetivo de maior assertividade e confiabilidade, por meio da decomposição dos pacotes de trabalho da EAP para poder extrair as atividades. Essa atividade gera a primeira versão do documento de atividades.
+Para a identificação preliminar das atividades teve-se como base o documento de escopo, no qual são especificadas as entregas do projeto. Com o auxílio do mesmo, coletou-se dados a partir da EAP, com o objetivo de fornecer maior assertividade e confiabilidade, por meio da decomposição dos pacotes de trabalho da EAP, para realizar a extração das atividades. Essa atividade gera a primeira versão do Documento de Atividades.
 
 [Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Atividades) para visualizar o artefato Atividades. 
 
 ###2.3. Sequenciar Atividades
 
-O documento de atividades gerado na atividade anterior serve de insumo para essa. Nessa atividade as atividades são sequencias de acordo com necessidades identificadas, como por exemplo, a dependência entre eles e a fase de realização do mesmo. Essa atividade geral como saída o documento de atividades sequenciados. Essa atividade atualiza o documento de atividades.
+O Documento de Atividades gerado na atividade anterior serve de insumo para esta, na qual as atividades são sequencias de acordo com necessidades identificadas como, por exemplo, a dependência entre elas e a fase de realização das mesmas. Essa atividade gera como saída o Documento de Atividades sequenciado, atualizando o Documento de Atividades.
 
 [Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Atividades) para visualizar o artefato Atividades. 
 
@@ -85,7 +85,7 @@ Release 02 | 28/11/2016
 
 ###2.7. Controlar e Monitorar
 
-O controle do cronograma tem como objetivo atualizar o progresso do projeto, monitorar as oscilações entre o real e o planejado e a partir disso gerenciar as mudanças ocorridas. No projeto, quando identificado discrepância nessa análise, deve-se identificar a causa e realizar ações corretivas e preventivas necessárias. Geralmente as causas de oscilações são estimativas mau feitas e recurso da equipe do projeto desmotivado ou sem a capacitação adequada. O planejamento de risco serve para prevenir essas ocorrências, assim como auxiliar no como lidar com elas.
+O controle do cronograma tem como objetivo atualizar o progresso do projeto, monitorar as oscilações entre o real e o planejado e, a partir disso, gerenciar as mudanças ocorridas. No projeto, quando identificada discrepância nessa análise, deve-se identificar a causa e realizar ações corretivas e preventivas necessárias. Geralmente, as causas de oscilações são estimativas mal feitas e recurso da equipe do projeto desmotivado ou sem a capacitação adequada. O planejamento de risco serve para prevenir essas ocorrências, assim como auxiliar em sua remediação.
 
 [Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Horas-Trabalhadas) para visualizar o artefato Horas Trabalhadas.
 ####2.7.1. Avanço Físico
