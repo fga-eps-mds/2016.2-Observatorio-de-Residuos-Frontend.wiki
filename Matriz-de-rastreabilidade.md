@@ -97,6 +97,6 @@
 
 ##7. Diagrama de Rastreabilidade
 
-![](http://i.imgur.com/dWIyPa7.png)
+![Imgur](http://i.imgur.com/PeXRtKb.png)
 
 
