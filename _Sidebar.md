@@ -54,7 +54,7 @@
 * [Terceira Reunião de Alinhamento GPP/MDS] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Terceira-Reuni%C3%A3o-de-Alinhamento-GPP-MDS)
 * [Quarta Reunião de Alinhamento GPP/MDS 1ª Parte] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Quarta-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AA-Parte)
 * [Quarta Reunião de Alinhamento GPP/MDS 2ª Parte] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Quarta-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-2%C2%AA-Parte)  
-*[[Quinta Reunião de Alinhamento GPP/MDS]]
+* [[Quinta Reunião de Alinhamento GPP/MDS]]
 
 ## **Desenvolvimento**
 * [[Aplicação para Dispositivos Móveis]]
