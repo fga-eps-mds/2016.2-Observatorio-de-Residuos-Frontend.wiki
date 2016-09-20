@@ -21,6 +21,7 @@
 |0.2         | 31/08/2016 | Objetivos, Escopo, Prazo, Comunicação                      | Flávio          |
 |1.0         | 31/08/2016 | Mudança de escopo                       | Flávio          |
 |1.1         | 06/08/2016 | Riscos e Progresso do projeto                      | Flávio          |
+|1.2         | 20/09/2016 | Revisão de erros de escrita                                    | Leonardo        |
 
 
 ##1. Objetivos deste documento
@@ -37,16 +38,15 @@ Permitir a participação da sociedade no controle de descarte de resíduos e ca
 Todas as versões podem ser encontradas clicando [aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 
 ##3. Prazo do projeto
-O prazo do projeto é completá-lo até o marco final do mesmo, no qual se encerra no dia da segunda Release, dia 28 de novembro do mesmo ano de início do projeto. Os principais marcos, documentos e fases presentes na EAP estão presentes no cronograma do projeto, seguindo de suas respectivas atividades relacionadas e datas de início e fim.
+O prazo do projeto diz respeito à duração do mesmo, sendo evidenciado por seu marco final. Este seria a segunda Release, a ser realizada no dia 28 de novembro do mesmo ano de início do projeto. Os principais marcos, documentos e fases presentes na EAP estão presentes no cronograma do projeto, seguidos de suas respectivas atividades relacionadas e datas de início e término.
 
-Informações detalhadas de todas as atividades como recursos, sequenciamento e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#4-cronograma)
+Informações detalhadas de todas as atividades como recursos e sequenciamento, e suas respectivas durações estão indicadas no [Cronograma detalhado](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#4-cronograma)
 
 ##4. Progresso do Projeto
 Será medido através do gerenciamento do valor agregado para a estimar a duração de cada atividade presente no projeto. Mais informações acerca da estimativa de duração do projeto estão no [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Cronograma#25-estimar-dura%C3%A7%C3%A3o)
 
 ##5. Gestão de Comunicação 
-As comunicação do projeto entre os gerentes do projeto, a equipe de desenvolvimento e as outras partes interessadas são planejadas, monitoradas e controladas, as mesmas são descritas no processo do gerenciamento de comunicações levantado para 
-esclarecer como as informações são geradas, transmitidas e organizadas pela equipe do projeto.
+A comunicação do projeto entre os gerentes, a equipe de desenvolvimento e as outras partes interessadas são planejadas, monitoradas e controladas, seguindo o modelo descrito no processo do gerenciamento de comunicações levantado para esclarecer como as informações são geradas, transmitidas e organizadas pela equipe do projeto.
 
 ###5.1. Processo e procedimentos de gerenciamento de comunicações
 
@@ -66,16 +66,16 @@ Informações detalhadas acerca do processo de gerenciamento de comunicações d
 |Slack             |Aplicativo mobile de comunicação textual instantânea, utilizado num primeiro momento do projeto para troca de mensagens rápidas. Para criar um hábito de utilizar está ferramenta que será bastante demandada durante a segunda etapa do projeto.|
 
 ##6. Gestão de riscos
-O controle dos risco levantados para esse projeto garantido tando pelos gestores do projeto quanto pelos desenvolvedores dos mesmo, onde a equipe de gerencia do projeto após a identificação dos riscos, planeja a gestão de riscos, coordenar ações para prevenção de riscos, auxiliar a equipe do projeto a se recuperar de um risco de impacto negativo. A equipe de desenvolvimento garante a qualidade do produto, mantém um bom nível de desempenho do produto, contornar riscos relacionado ao nível técnico do trabalho.
+O controle dos risco levantados para esse projeto, garantido tanto pelos gestores quanto pelos desenvolvedores do mesmo, é a atividade responsável pelo planejamento da gestão de riscos, pela coordenação de ações para prevenção de riscos, e pelo auxílio à equipe do projeto para a recuperação de um risco de impacto negativo. A equipe de desenvolvimento garante a qualidade do produto, mantém um bom nível de desempenho do produto e contorna riscos relacionados ao nível técnico do trabalho.
 
 ##7. Gestão de mudança de escopo
 Mudanças no escopo são esperadas no projeto, uma avaliação prévia dos impactos causados por essas mudanças deverá ser feito afim de administrá-las ao decorrer do projeto. O monitoramento e analise dos impactos das mudanças no escopo serão efetuados de acordo com as fases do ciclo de vida do projeto, sendo essas as fases de iniciação, planejamento e execução. 
 
 | **Fase**         | **Impacto**  | **Descrição**   | 
 | -----            | -----        | -----           | 
-|Iniciação         | Baixo        | De impacto menor as mudanças ocorridas na fase de iniciação do projeto, pois tanto o cronograma quanto as estimativas de custos não foram atualizadas.| 
-|Planejamento      | Alto         | As mudanças ocorridas durante a fase de planejamento do projeto devido a exigência de um planejamento adicional ou replanejamento do projeto, representando um impacto maior no cronograma e nos custos do projeto.|
-|Execução          | Alto         |  Uma vez iniciado os trabalhos do projeto, na fase de execução, todas as mudanças do escopo irão aumentar drasticamente os custos além de atrasar o cronograma.|
+|Iniciação         | Baixo        | Neste momento do projeto, tanto o cronograma quanto as estimativas de custos não foram atualizadas, logo qualquer mudança é de fácil controle.| 
+|Planejamento      | Alto         | As mudanças ocorridas durante a fase de planejamento do projeto, devido a exigência de um planejamento adicional ou replanejamento do projeto, representam um impacto maior no cronograma e nos custos do mesmo.|
+|Execução          | Alto         |  Uma vez iniciados os trabalhos do projeto, na fase de execução, todas as mudanças do escopo irão aumentar drasticamente os custos além de atrasar o cronograma.|
 
 ##7.1 Controle de mudanças
 Todas as mudanças do escopo solicitadas serão comunicadas e as devidas ações corretivas recomendadas serão aplicadas no projeto. Mudanças feitas nos documentos são descritas no histórico de versionamento presente no mesmo, seguindo a política de versionamento estipulada para o projeto. 
