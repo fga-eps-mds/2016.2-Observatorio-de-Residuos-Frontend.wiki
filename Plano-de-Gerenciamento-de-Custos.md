@@ -18,10 +18,11 @@
 | 29/08/2016 | 0.1  | Objetivo deste documento, descrição do processo de gerência de custos, estimativa de custos, definir orçamento, controlar custos, interpretação dos custos, resultados do projeto | Antonio Carvalho |
 | 29/08/2016 | 1.0  | Formatação e Postagem na Wiki | Antonio Carvalho |
 | 07/09/2016 | 1.1  | Custos atualizados, Resultados do projeto até o momento | Antonio Carvalho |
+| 20/09/2016 | 1.2  | Revisão de escrita |
 
 ## 1.	Objetivo deste documento
 
-Segundo o PMBOK, o gerenciamento dos custos do projeto envolve planejar, estimar, orçar, gerenciar e controlar os custos, com o objetivo de garantir a realização do projeto dentro do orçamento. Portanto, esse plano almeja possibilitar a visualização de quais procedimentos a equipe de projeto utiliza para lidar com os custos, trazendo as estratégias utilizadas, o que deve ser levado em consideração e, ainda, os resultados obtidos com as mesmas. Ido do processo de planejamento e definição dos custos até o seu gerenciamento.
+Segundo o PMBOK, o gerenciamento dos custos do projeto envolve planejar, estimar, orçar, gerenciar e controlar os custos, com o objetivo de garantir a realização do projeto dentro do orçamento. Portanto, esse plano almeja possibilitar a visualização de quais procedimentos a equipe de projeto utiliza para lidar com os custos, trazendo as estratégias utilizadas, o que deve ser levado em consideração e, ainda, os resultados obtidos com as mesmas, e engloba tudo desde o processo de planejamento e definição dos custos até o seu gerenciamento.
 	
 ## 2.	Descrição do processo de gerencia de custos
 
@@ -32,14 +33,14 @@ O gerenciamento dos custos gira em torno do custo de todos os recursos necessár
 ### 2.1 Planejar o Gerenciamento dos Custos
 Estabelecer todas as políticas, procedimentos e documentação necessária, com o objetivo de planejar, gerenciar, executar e controlar os custos do projeto. Gerando como artefato o Plano de Gerenciamento de custos.
 ### 2.2 Estimar custos
-Atividade de concepção de estimar os custos do projeto envolve analisar os custos de todas as atividades executadas no projeto, dentro do espaço de tempo previsto, considerando os fatores que influenciam seu custo, como recursos humanos, serviços, equipamentos e materiais. Gerando como artefato a estimativa de custos. 
+A atividade de concepção de estimar os custos do projeto envolve analisar os custos de todas as atividades executadas no projeto dentro do espaço de tempo previsto, considerando os fatores que influenciam seu custo como recursos humanos, serviços, equipamentos e materiais. Gera como artefato a estimativa de custos. 
 
 [Clique aqui](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Estimativa-de-Custo) para visualizar o artefato Estimativa de Custos
 
 ###2.3 Determinar orçamento
 Atividade em que se soma todos os custos estimados, com o objetivo de obter uma base dos custos do projeto.
 ###2.4 Controlar e Monitorar
-Atividade de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu comprimento e/ou realizar mudanças nos custos. Dentro dessa atividade realiza-se analise de desempenho e gerência do valor agregado, gerando como artefato o desempenho do trabalho e a previsões de custos. Quando algum tipo de mudança é identificada, uma solicitação de mudança é realizado e caso aprovado é realizado uma nova estimativa de custos.
+Atividade de monitoramento ao decorrer do projeto para gerenciar o uso do orçamento, com o objetivo de assegurar seu cumprimento e/ou realizar mudanças nos custos. Dentro dessa atividade realiza-se a análise de desempenho e gerência do valor agregado, gerando como artefato o desempenho do trabalho e as previsões de custos. Quando algum tipo de mudança é identificada, uma solicitação de mudança é realizada e, caso aprovada, é realizada uma nova estimativa de custos.
 
 ## 3.	Definir orçamento
 O orçamento é definido a partir da soma do custo de Recursos Humanos e o custo de Aquisições, portanto, temos:
