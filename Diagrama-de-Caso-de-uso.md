@@ -3,11 +3,12 @@
 
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
-| 0.1        | 24/09/2016 | Criação do documento                                           | Jeferson        |
-| 0.2        | 24/09/2016 | Primeira versão                                                | Jeferson        |
-| 0.3        | 30/09/2016 | Segunda versão                                                 | Jeferson        |
-| 1.0        | 31/09/2016 | Versão estável                                                 | Cauê            |
+| 0.1        | 24/08/2016 | Criação do documento                                           | Jeferson        |
+| 0.2        | 24/08/2016 | Primeira versão                                                | Jeferson        |
+| 0.3        | 30/08/2016 | Segunda versão                                                 | Jeferson        |
+| 1.0        | 31/08/2016 | Versão estável                                                 | Cauê            |
 | 1.1        | 03/09/2016 | Nova versão                                                    | Jeferson        |
+| 1.2        | 20/09/2016 | Nova versão                                                    | Cauê            |
 
 # Diagrama de caso de uso
-<a href="http://pt-br.tinypic.com?ref=2qipvlx" target="_blank"><img src="http://i67.tinypic.com/2qipvlx.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://imgur.com/8YK3yj6"><img src="http://i.imgur.com/8YK3yj6.jpg"></a>
