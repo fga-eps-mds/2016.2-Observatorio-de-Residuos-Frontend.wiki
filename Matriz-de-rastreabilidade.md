@@ -45,58 +45,61 @@
 
 ##4. Casos de Uso
 
+
 | ID   | Casos de Uso                    |
 |------|---------------------------------|
 | UC01 | Visualizar Tô de Olho           |
 | UC02 | Visualizar Tô Contribuindo      |
 | UC03 | Visualizar PEV’s                |
 | UC04 | Criar cadastro                  |
-| UC05 | Informar incidentes             |
-| UC06 | Editar incidente                |
-| UC07 | Apagar incidente                |
-| UC08 | Monitorar incidentes            |
-| UC09 | Eu vi / não vi incidente        |
-| UC10 | Informar PEV´s                  |
-| UC11 | Editar PEV                      |
-| UC12 | Apagar PEV                      |
-| UC13 | Eu vi / não vi PEV              |
-| UC14 | Denunciar irregularidade        |
-| UC15 | Visualizar cadastro de usuários |
-| UC16 | Excluir cadastros               |
+| UC05 | Fazer login                     |
+| UC06 | Informar incidentes             |
+| UC07 | Editar incidente                |
+| UC08 | Apagar incidente                |
+| UC09 | Monitorar incidentes            |
+| UC10 | Eu vi / não vi incidente        |
+| UC11 | Informar PEV´s                  |
+| UC12 | Editar PEV                      |
+| UC13 | Apagar PEV                      |
+| UC14 | Eu vi / não vi PEV              |
+| UC15 | Denunciar irregularidade        |
+| UC16 | Visualizar cadastro de usuários |
+| UC17 | Excluir cadastros               |
+
 
 ##5. Matriz de rastreabilidade (Necessidades X Características)
 
-| --- | CH01 | CH02 | CH3 | CH4 | CH5 | CH6 | CH7 | CH8 |
-|------------|------|------|-----|-----|-----|-----|-----|-----|
-| **NC01**       |      |      | X   | X   |     |     |     |     |
-|**NC02**      | X    | X    |     |     |     |     |     |     |
-|**NC03**     |      |      |     |     | X   | X   |     |     |
-| **NC04**     |      |      |     |     |     |     | X   | X   |
+| ---  | CH01 | CH02 | CH3 | CH4 | CH5 | CH6 | CH7 | CH8 |
+|------|------|------|-----|-----|-----|-----|-----|-----|
+| NC01 |      |      | X   | X   |     |     |     |     |
+| NC02 | X    | X    |     |     |     |     |     |     |
+| NC03 |      |      |     |     | X   | X   |     |     |
+| NC04 |      |      |     |     |     |     | X   | X   |
 
 
 ##6. Matriz de rastreabilidade (Característica X Casos de uso)
-
 | ------ | CH01 | CH02 | CH03 | CH04 | CH05 | CH06 | CH07 | CH08 |
 |--------|------|------|------|------|------|------|------|------|
-| **UC01**  | X    |      |      |      |      |      |      |      |
-| **UC02**   |      |      |      |      | X    |      |      |      |
-| **UC03**  |      |      | X    |      |      |      |      |      |
-|**UC04**  |      |      |      |      |      |      | X    |      |
-|**UC05**   |      | X    |      |      |      |      |      |      |
-| **UC06**   |      | X    |      |      |      |      |      |      |
-| **UC07**   |      | X    |      |      |      |      |      |      |
-|**UC08**   | X    | X    |      |      |      |      |      |      |
-|**UC09**  | X    | X    |      |      |      |      |      |      |
-| **UC10**  |      |      | X    | X    |      |      |      |      |
-| **UC11**  |      |      |      | X    |      |      |      |      |
-| **UC12**   |      |      |      | X    |      |      |      |      |
-| **UC13**  |      |      | X    | X    |      |      |      |      |
-| **UC14**   | X    | X    | X    | X    |      |      |      |      |
-|**UC15**   |      |      |      |      |      |      |      | X    |
-| **UC16**   |      |      |      |      |      | X    |      | X    |
+| UC01   | X    |      |      |      |      |      |      |      |
+| UC02   |      |      |      |      | X    |      |      |      |
+| UC03   |      |      | X    |      |      |      |      |      |
+| UC04   |      |      |      |      |      |      | X    |      |
+| UC05   |      |      |      |      |      |      | X    |      |
+| UC06   |      | X    |      |      |      |      |      |      |
+| UC07   |      | X    |      |      |      |      |      |      |
+| UC08   |      | X    |      |      |      |      |      |      |
+| UC09   | X    | X    |      |      |      |      |      |      |
+| UC10   | X    | X    |      |      |      |      |      |      |
+| UC11   |      |      | X    | X    |      |      |      |      |
+| UC12   |      |      |      | X    |      |      |      |      |
+| UC13   |      |      |      | X    |      |      |      |      |
+| UC14   |      |      | X    | X    |      |      |      |      |
+| UC15   | X    | X    | X    | X    |      |      |      |      |
+| UC16   |      |      |      |      |      |      |      | X    |
+| UC17   |      |      |      |      |      | X    |      | X    |
 
 ##7. Diagrama de Rastreabilidade
 
-![Imgur](http://i.imgur.com/PeXRtKb.png)
+![Imgur](https://camo.githubusercontent.com/97b299149f513175fa7b4aa0558607721af51163/687474703a2f2f692e696d6775722e636f6d2f645749795061372e706e67)
 
 
