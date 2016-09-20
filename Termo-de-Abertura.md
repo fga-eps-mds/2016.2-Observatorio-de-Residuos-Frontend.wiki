@@ -29,6 +29,7 @@
 | 1.2      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto, Oportunidade de Negócio| Flávio |
 | 1.3      | 23/08/2016 | Custos                                                         | Antônio         |
 | 1.4      | 07/09/2016 | Atualização de Custos                                                         | Antônio         |
+| 1.5      | 20/09/2016 | Revisão de erros de escrita                                    | Leonardo        |
 
 ##1. Objetivos do projeto
 
@@ -44,14 +45,14 @@ Apesar da sociedade estar consciente dos malefícios causados pelo lixo e resíd
 
 ##4. Escopo
 
-A principal função do aplicativo é permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, utilizando da câmera e localização do seu smartphone, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios, como projetos, com a comunidade através do aplicativo.
+A principal função do aplicativo é permitir a participação da sociedade no controle de descarte de resíduos e cadastro dos pontos de entrega voluntários assim como localização dos mesmos, utilizando para isto os recursos da câmera e da localização de seus smartphones, além de possibilitar que o cidadão compartilhe informações e conteúdos próprios (como projetos) com a comunidade através do aplicativo.
 
 Funcionalidade  | Descrição
 ---------------- | ---------------- 
-**Tô de Olho** | Aqui o cidadão tem oportunidade de participar, identificando problemas de resíduos dispostos irregularmente e, ou acumulado nas vias públicas, utilizando a câmera do smartphone e a localização do mesmo para marcar os pontos.
-**PEV** | O cidadão pode contribuir informando os Pontos de Entrega Voluntária (PEV) que conhece em sua cidade em que é possível entregar resíduos recicláveis.
+**Tô de Olho** | Aqui o cidadão tem oportunidade de participar, identificando problemas de resíduos dispostos irregularmente e/ou acumulado nas vias públicas, utilizando a câmera do smartphone e a localização do mesmo para marcar os pontos.
+**PEV** | O cidadão pode contribuir informando os Pontos de Entrega Voluntária (PEV) que conhece em sua cidade nos quais é possível entregar resíduos recicláveis.
 **Tô Contribuindo** | Aqui o cidadão pode contribuir compartilhando um projeto seu, uma experiência de sucesso na coleta, segregação, reutilização, reciclagem de resíduos com a comunidade. 
-**Eu Vi!** | Um auxílio para garantir que os pontos no mapa do "**Tô de Olho**" e "**PEV**" sejam estejam ou não no local marcado, onde o próprio cidadão marca esses pontos. 
+**Eu Vi!** | Um auxílio para garantir que os pontos no mapa do "**Tô de Olho**" e "**PEV**" estejam de fato no local marcado, oferecendo uma forma de verificação e atualização das informações. 
 
 Usuário       | Descrição
 -----------   | -----------------
@@ -99,7 +100,7 @@ Comunicação feita em reuniões presenciais entre a equipe de gestão e a equip
 
 Tipo         | Descrição | Subtotal 
 ------       | ----------- | ----------
-Equipamentos | Aquisição de todo e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto | R$ 17.490,00
+Equipamentos | Aquisição de todos e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto | R$ 17.490,00
 Serviços     | Aquisição de serviços necessários para elaboração do projeto (Internet e conta para publicação na Play Store) | R$ 665,00
 Material     | Material de escritório necessário no decorrer da disciplina (Post-it, canetinha, canetas, pincel atômico, cartolina e fita adesiva) | R$ 86,28
 Recursos Humanos | Custo estimado de todos integrantes da equipe, tendo como base o [Relatório de Gestão 2015 - UnB] (http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf)  | R$ 23.876,67 
