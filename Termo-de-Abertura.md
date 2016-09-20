@@ -28,7 +28,7 @@
 | 1.1      | 18/08/2016 | Restrições, Principais Riscos Identificados                    | Flávio          |
 | 1.2      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto, Oportunidade de Negócio| Flávio |
 | 1.3      | 23/08/2016 | Custos                                                         | Antônio         |
-| 1.4      | 07/09/2016 | Atualização de Custos                                                         | Antônio         | 
+| 1.4      | 07/09/2016 | Atualização de Custos                                                         | Antônio         |
 
 ##1. Objetivos do projeto
 
@@ -40,7 +40,7 @@ Resíduos representam riscos ao meio ambiente e à sociedade. É pouco prático 
 
 ##3. Oportunidade de Negócio
 
-Apesar da sociedade estar consciente dos malefícios causados pelo lixo e resíduos como poluidores do meio ambiente, muitos cidadãos não sabem como descartar devidamente esse lixo que produzem,  o que é um grande problema no qual gera uma grande quantidade de entulho de lixo descartado incorretamente e de lixões espalhados pelas cidades. Tendo em vista essa situação o aplicativo mobile, [Observatório de Resíduos](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki), tem por intuito esclarecer e conscientizar os cidadãos a como e onde descartar seu lixo de maneira correta, e colaborativa, localizando pontos de descarte voluntário e até mesmo problemas de resíduos dispostos irregularmente, assim como contribuir com projetos e informações relacionados à coleta, reutilização e reciclagem de resíduos.
+Apesar da sociedade estar consciente dos malefícios causados pelo lixo e resíduos como poluidores do meio ambiente, muitos cidadãos não sabem como descartar devidamente esse lixo que produzem,  o que é um grande problema responsável por gerar uma grande quantidade de entulho de lixo descartado incorretamente e de lixões espalhados pelas cidades. Tendo em vista essa situação, o aplicativo mobile, [Observatório de Resíduos](https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki), tem por intuito esclarecer e conscientizar os cidadãos a como e onde descartar seu lixo de maneira correta e colaborativa, localizando pontos de descarte voluntário e até mesmo problemas de resíduos dispostos irregularmente, assim como contribuir com projetos e informações relacionados à coleta, reutilização e reciclagem de resíduos.
 
 ##4. Escopo
 
