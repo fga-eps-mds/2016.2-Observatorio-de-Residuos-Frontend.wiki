@@ -29,7 +29,7 @@
 | 1.2      | 20/08/2016 | Escopo, Resultados Esperados ou Benefícios do Projeto, Oportunidade de Negócio| Flávio |
 | 1.3      | 23/08/2016 | Custos                                                         | Antônio         |
 | 1.4      | 07/09/2016 | Atualização de Custos                                                         | Antônio         |
-| 1.5      | 20/09/2016 | Revisão de erros de escrita                                    | Leonardo        |
+| 1.5      | 20/09/2016 | Revisão                                                        | Leonardo        |
 
 ##1. Objetivos do projeto
 
