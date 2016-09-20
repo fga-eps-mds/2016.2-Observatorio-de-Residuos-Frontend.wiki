@@ -68,7 +68,7 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
 | RSpec        | Possibilita o desenvolvimento de testes unitários para Ruby on Rails | Código deve ser testado antes da atualização de cada branch do repositório do produto. | Gerente e Desenvolvedor do Projeto |
 | SimpleCov    | Ferramenta de analise de cobertura de código para Ruby on Rails. | Uma vez a cada pull request realizado. | Gerente do Projeto |
 | Karma Coverage | Ferramenta de análise de cobertura de código que pode ser usada para AngularJS. | Uma vez a cada dois dias, ou imediatamente antes da realização de um merge entre branches. | Gerente do Projeto |
-| Cucumber | Ferramenta de análise de testes de aceitação. | Utilizado durante a segunda etapa do projeto para realizar os testes relacionados as histórias de usuário. | Gerente e Desenvolvedor do Projeto |  
+| Cucumber| Ferramenta para testes de aceitação, neste projeto, para javascript. | Utilizado durante a segunda etapa do projeto para realizar os testes relacionados as histórias de usuário. | Gerente e Desenvolvedor do Projeto |  
 
 ##6. Entregas do Projeto e Critérios de Aceitação  
    
