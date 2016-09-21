@@ -83,40 +83,29 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 
 ## 5.	Resultados do projeto
 
-A tabela a seguir indica o período de dias referentes a cada iteração.
-
-| Iteração | Tempo (Em dias) |
-|----------|-----------------|
-| 1        | 1-7               |
-| 2        | 8-14              |
-| 3        | 15-21              |
-| 4        | 22-28              |
-| 5        | 29-44              |
-| 6        | 45-48              |
-
-![](http://i.imgur.com/RLavuTY.png)
-![](http://i.imgur.com/R7JOzIy.png)
-![](http://i.imgur.com/PzDgyx3.png)
+![](http://i.imgur.com/K4QjZ4t.png)
+![](http://i.imgur.com/lEo6wRB.png)
+![](http://i.imgur.com/U6jUq7F.png)
 
 Dados extraídos as 15:30 - 21/09/2016. Dados finais serão apresentados dias 24/09/2016. Valores apresentados no gráfico seguem abaixo. 
 
-| Tempo (Em dias) | CV       | SV         | SPI   | CPI   |
+| Iteração | CV       | SV         | SPI   | CPI   |
 |-----------------|----------|------------|-------|-------|
-| 7               | -$59.94  | -$486.59   | 0.419 | 0.854 |
-| 14              | -$27.84  | -$875.16   | 0.636 | 0.982 |
-| 21              | -$44.38  | -$1,065.51 | 0.737 | 0.985 |
-| 28              | $516.92  | -$612.61   | 0.892 | 1.114 |
-| 44              | -$191.23 | -$166.28   | 0.982 | 0.979 |
-| 48              | -$178.02 | -$472.59   | 0.950 | 0.981 |
+| 1               | -$59.94  | -$486.59   | 0.419 | 0.854 |
+| 2              | -$27.84  | -$875.16   | 0.636 | 0.982 |
+| 3              | -$44.38  | -$1,065.51 | 0.737 | 0.985 |
+| 4              | $516.92  | -$612.61   | 0.892 | 1.114 |
+| 5              | -$191.23 | -$166.28   | 0.982 | 0.979 |
+| 6              | -$178.02 | -$472.59   | 0.950 | 0.981 |
 
-| Tempo (Em dias) | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) |
+| Iteração | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) |
 |-----------------|--------------------------|----------------------|---------------------------|
-| 7               | $351.38                  | $411.32              | $837.97                   |
-| 14              | $1,527.15                | $1,554.99            | $2,402.31                 |
-| 21              | $2,979.92                | $3,024.30            | $4,045.43                 |
-| 28              | $5,062.80                | $4,545.89            | $5,675.41                 |
-| 44              | $8,842.40                | $9,033.63            | $9,008.68                 |
-| 48              | $8,973.67                | $9,151.70            | $9,446.26                 |
+| 1               | $351.38                  | $411.32              | $837.97                   |
+| 2              | $1,527.15                | $1,554.99            | $2,402.31                 |
+| 3              | $2,979.92                | $3,024.30            | $4,045.43                 |
+| 4              | $5,062.80                | $4,545.89            | $5,675.41                 |
+| 5              | $8,842.40                | $9,033.63            | $9,008.68                 |
+| 6              | $8,973.67                | $9,151.70            | $9,446.26                 |
 
 A tabela a seguir apresenta os custos de cada atividade.
 
