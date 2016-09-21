@@ -83,6 +83,17 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 
 ## 5.	Resultados do projeto
 
+A tabela a seguir indica o período de dias referentes a cada iteração.
+
+| Iteração | Tempo (Em dias) |
+|----------|-----------------|
+| 1        | 1-7               |
+| 2        | 8-14              |
+| 3        | 15-21              |
+| 4        | 22-28              |
+| 5        | 29-44              |
+| 6        | 45-48              |
+
 ![](http://i.imgur.com/RLavuTY.png)
 ![](http://i.imgur.com/R7JOzIy.png)
 ![](http://i.imgur.com/PzDgyx3.png)
