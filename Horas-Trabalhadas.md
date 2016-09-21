@@ -1,3 +1,5 @@
+#2. Total de Horas por Atividade
+
 | Atividade                                         | Envolvidos | Horas Planejadas | Evolução Fisíca no Prazo | Horas no Prazo | Horas Fora do prazo | Horas Real |
 |---------------------------------------------------|------------|------------------|--------------------------|----------------|---------------------|------------|
 | Viabilidade do Projeto (Planejamento)             | 5          | 14.30            | 100.00%                  | 14.28          | 0.00                | 14.28      |
@@ -59,3 +61,13 @@
 | Preparar ambiente para 2ª fase do projeto         | 3          | 5.36             | 100.00%                  | 9.42           | 0.00                | 9.42       |
 
 Tabela extraída dia 21/09/2016 - 14:56. Valores finais da release serão apresentados no dia da entrega 24/09.
+
+#2. Horas por Integrante por semana
+
+* GPP
+
+![](http://i.imgur.com/ySoxxgs.png)
+
+* MDS
+
+![](http://i.imgur.com/wU6cuWk.png)
