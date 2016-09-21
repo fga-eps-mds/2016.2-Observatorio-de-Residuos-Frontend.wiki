@@ -86,7 +86,7 @@ Abaixo seguem os valores obtidos até o momento do fechamento do repositório. V
 | Nome                     | Valor |
 |--------------------------|-------|
 | GPA                      |    [4](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos#20162-time04-observatório-de-resíduos)   |
-| Churn                    |       |
+| Churn                    |    [Clique para visualizar](http://i.imgur.com/GNOrBTv.png)   |
 | Complexidade Ciclomática |       |
 | Duplicidade de Código    |       |
 | Cobertura de Código      |   [95.35%](http://i.imgur.com/j05BivU.png) |
