@@ -58,4 +58,4 @@
 | Preparação para Entrega                           | 10         | 14.30            | 60.00%                   | 7.72           | 0.00                | 7.72       |
 | Preparar ambiente para 2ª fase do projeto         | 3          | 5.36             | 100.00%                  | 9.42           | 0.00                | 9.42       |
 
-Tabela extraída dia 21/09/2016 - 14:56
+Tabela extraída dia 21/09/2016 - 14:56. Valores finais da release serão apresentados no dia da entrega 24/09.
