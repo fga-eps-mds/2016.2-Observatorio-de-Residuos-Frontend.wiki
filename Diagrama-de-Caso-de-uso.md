@@ -11,4 +11,5 @@
 | 1.2        | 20/09/2016 | Nova versão                                                    | Cauê            |
 
 # Diagrama de caso de uso
-<a href="http://i.imgur.com/8YK3yj6.jpg"></a>
+![](http://i.imgur.com/8YK3yj6.jpg)
+[Clique aqui](http://i.imgur.com/8YK3yj6.jpg) para visualizar ampliado.
