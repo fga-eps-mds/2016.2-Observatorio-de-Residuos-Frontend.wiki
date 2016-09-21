@@ -10,6 +10,7 @@
 4. [Métricas de Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#4-m%C3%A9tricas-de-qualidade)
 5. [Ferramentas de Qualidade](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#5-ferramentas-de-qualidade)
 6. [Entregas do Projeto e Critérios de Aceitação](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#6-entregas-do-projeto-e-crit%C3%A9rios-de-aceita%C3%A7%C3%A3o)
+7. [Resultados](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Qualidade#7-resultados)
 
 ##Histórico da Revisão 
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
@@ -80,4 +81,10 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
 
 ##7. Resultados
 
-[GPA -> 4 ](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos#20162-time04-observatório-de-resíduos)
+| Nome                     | Valor |
+|--------------------------|-------|
+| GAP                      |    [4](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos#20162-time04-observatório-de-resíduos)   |
+| Churn                    |       |
+| Complexidade Ciclomática |       |
+| Duplicidade de Código    |       |
+| Cobertura de Código      |       |
