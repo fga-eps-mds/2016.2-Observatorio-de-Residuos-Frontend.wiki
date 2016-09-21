@@ -117,18 +117,15 @@ O observatório de resíduos estará disponível no seu site e no aplicativo, pe
 ##4. Visão de Casos de Uso     
 ###4.1 Realizações de Casos de Uso
 Alguns casos de uso são relevantes para a arquitetura do produto, são eles:
-* **UC001** - Consultar o banco de dados relacionado ao ‘Tô de olho’
-* **UC002** - Consultar o banco de dados relacionado ao ‘Tô contribuindo’
-* **UC003** - Consultar o banco de dados relacionado aos ‘P.E.Vs’
-* **UC004** - Criar cadastro sem vínculos, com Facebook ou com conta do Google
-* **UC005** - Fazer login, com conta previamente criada
-* **UC006** - Informar incidente - ‘Tô de olho’
-* **UC007** - Informar ‘P.E.Vs’
-* **UC008** - Denunciar irregularidades
-* **UC009** - Verificar usuário como especial
-* **UC010** - Excluir e modificar cadastros
+* **UC001** - Criar cadastro
+* **UC002** - Fazer login
+* **UC003** - Informar incidente - ‘Tô de olho’
+* **UC004** - Informar ‘P.E.Vs’
+* **UC005** - Denunciar irregularidade
+* **UC006** - Verificar cadastro de usuário
+* **UC007** - Excluir cadastro
 
-![Case Use Diagram](https://s15.postimg.io/hmapiaror/Use_Case_Diagram0.png)
+![Case Use Diagram](http://i.imgur.com/8YK3yj6.jpg)
 
 Figura 2: Diagrama de Caso de Uso
 
