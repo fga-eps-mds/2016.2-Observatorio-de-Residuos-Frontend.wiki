@@ -15,7 +15,7 @@
 ## **Apresentações**
 
 * [Release 1](https://1drv.ms/p/s!Aj3PT42OIGb3hstyYSPhIzYL_xFwXg)
-* [[Release 2]]()
+* [[Release 2]]
 
 ## **Documentação**
 ###Gerência de Projeto
