@@ -92,5 +92,5 @@ Abaixo pode-se visualizar o fluxo de atividades gerado pela ferramenta Gantter.
 
 Como complemento do cronograma acima. O diagrama a seguir permite a visualização do caminho crítico do projeto.
 
-[Clique aqui para visualizar amplificado]()
-![]()
+[Clique aqui para visualizar amplificado](http://i.imgur.com/Vm3VSXw.png)
+![](http://i.imgur.com/Vm3VSXw.png)
