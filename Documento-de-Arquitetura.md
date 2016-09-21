@@ -53,6 +53,7 @@
 | 0.3        | 02/09/2016 | Tópicos 1, 4, 5 e 11                                           | Luiz            |
 | 0.4        | 03/09/2016 | Formatação e Figuras                                           | Luiz            |
 | 1.0        | 04/09/2016 | Adaptação para o Github e Correções de ortografia              | Luiz            |
+| 1.1        | 20/09/2016 | Correção do tópico 4.1                                         | Cauê            |
 
 ##1. Introdução
 ###1.1 Finalidade
