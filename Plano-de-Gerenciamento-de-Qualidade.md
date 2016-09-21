@@ -77,3 +77,7 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
 | 4.1      | Tô de Olho | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 30%. | Ao término do desenvolvimento da Release 2  |
 | 6.1      | Tô Contribuindo | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 90%. | Ao término do desenvolvimento da Release 2 |
 | 6.1      | Ponto de Entrega Voluntária | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 90%. | Ao término do desenvolvimento da Release 2 |
+
+##7. Resultados
+
+[GPA -> 4 ](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos#20162-time04-observatório-de-resíduos)
