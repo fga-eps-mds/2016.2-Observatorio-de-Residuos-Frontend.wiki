@@ -1,4 +1,4 @@
-#2. Total de Horas por Atividade
+#2. Total de horas por atividade
 
 | Atividade                                         | Envolvidos | Horas Planejadas | Evolução Fisíca no Prazo | Horas no Prazo | Horas Fora do prazo | Horas Real |
 |---------------------------------------------------|------------|------------------|--------------------------|----------------|---------------------|------------|
@@ -62,7 +62,7 @@
 
 Tabela extraída dia 21/09/2016 - 14:56. Valores finais da release serão apresentados no dia da entrega 24/09.
 
-#2. Horas por Integrante por semana
+#2. Horas por integrante por semana em horas
 
 * GPP
 
