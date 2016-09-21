@@ -48,6 +48,7 @@
 * [Especificação de Casos de teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-teste)
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Especifica%C3%A7%C3%A3o-Suplementar)
 * [Protótipo de Alta Fidelidade] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
+* [[Relatório de Teste]]
 * [Glossário do Projeto] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Gloss%C3%A1rio-do-Projeto)
 
 ## **Reuniões**
