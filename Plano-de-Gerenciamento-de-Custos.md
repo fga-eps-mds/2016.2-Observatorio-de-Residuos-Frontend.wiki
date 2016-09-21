@@ -87,7 +87,7 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 ![](http://i.imgur.com/R7JOzIy.png)
 ![](http://i.imgur.com/PzDgyx3.png)
 
-Dados extraídos as 15:30 - 21/09/2016. Dados finais serão apresentados dias 24/09/2016. Valores mapeados até então seguem abaixo. 
+Dados extraídos as 15:30 - 21/09/2016. Dados finais serão apresentados dias 24/09/2016. Valores apresentados no gráfico seguem abaixo. 
 
 | Tempo (Em dias) | CV       | SV         | SPI   | CPI   |
 |-----------------|----------|------------|-------|-------|
@@ -109,8 +109,10 @@ Dados extraídos as 15:30 - 21/09/2016. Dados finais serão apresentados dias 24
 
 A tabela a seguir apresenta os custos de cada atividade.
 
+[Clique aqui](http://i.imgur.com/i2CF9iS.png) para visualizar ampliado.
 ![](http://i.imgur.com/i2CF9iS.png)
 
 A tabela a seguir representa os débitos pendentes de iterações anteriores, por exemplo, as atividades do Débito 1, representam atividades que não foram finalizadas na Iteração 1, e assim por diante. Caso no débito a atividade ainda não tenha sido concluída, ela passa para o débito seguinte, até sua conclusão.
 
+[Clique aqui](http://i.imgur.com/wymjjTQ.png) para visualizar ampliado.
 ![](http://i.imgur.com/wymjjTQ.png)
