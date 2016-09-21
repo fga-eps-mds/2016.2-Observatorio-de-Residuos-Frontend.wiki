@@ -85,7 +85,7 @@ Abaixo seguem os valores obtidos até o momento do fechamento do repositório. V
 
 | Nome                     | Valor |
 |--------------------------|-------|
-| GPA                      |    [4](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos#20162-time04-
+| GPA                      |    4|
 | Cobertura de Código      |   [95.35%](http://i.imgur.com/j05BivU.png) |
 
 ![](http://i.imgur.com/Kyrmqgi.png)
