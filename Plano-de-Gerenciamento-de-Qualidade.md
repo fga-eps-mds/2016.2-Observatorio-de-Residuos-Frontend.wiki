@@ -81,12 +81,12 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
 
 ##7. Resultados
 
-Abaixo seguem os valores obtidos até o momento do fechamento do repositório.
+Abaixo seguem os valores obtidos até o momento do fechamento do repositório. Valores com link para a informação.
 
-| Nome                     | Valor |
+| Nome                     | Valor (Clique para visualizar) |
 |--------------------------|-------|
 | GPA                      |    [4](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos#20162-time04-observatório-de-resíduos)   |
 | Churn                    |       |
 | Complexidade Ciclomática |       |
 | Duplicidade de Código    |       |
-| Cobertura de Código      |       |
+| Cobertura de Código      |   [95.35%](http://i.imgur.com/j05BivU.png) |
