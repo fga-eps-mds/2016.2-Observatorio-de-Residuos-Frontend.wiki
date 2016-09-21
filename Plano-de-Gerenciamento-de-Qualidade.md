@@ -74,6 +74,6 @@ A verificação dos padrões de qualidade do projeto é feito através da utiliz
    
 | Cód. EAP | Entrega | Critérios de aceitação | Quando será verificado |
 | ---      | ---     | ---                    | ---                    |
-| 4.1      | Tô de Olho | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 30%. | Ao término do desenvolvimento da Release 1  |
+| 4.1      | Tô de Olho | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 30%. | Ao término do desenvolvimento da Release 2  |
 | 6.1      | Tô Contribuindo | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 90%. | Ao término do desenvolvimento da Release 2 |
 | 6.1      | Ponto de Entrega Voluntária | 100% dos casos de uso definidos para o sistema desenvolvidos; Zero erros gramaticais nas tela de usuário; Todos os testes unitários passando; Cobertura de teste no mínimo em 90%. | Ao término do desenvolvimento da Release 2 |
