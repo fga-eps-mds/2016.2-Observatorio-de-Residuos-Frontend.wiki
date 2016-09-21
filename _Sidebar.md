@@ -12,6 +12,11 @@
 * [Tô Contribuindo] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/T%C3%B4-Contribuindo)
 * [Pontos de Entrega Voluntária] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Pontos-de-Entrega-Volunt%C3%A1ria)
 
+## **Apresentações**
+
+* [Release 1](https://1drv.ms/p/s!Aj3PT42OIGb3hstyYSPhIzYL_xFwXg)
+* [[Release 2]]()
+
 ## **Documentação**
 ###Gerência de Projeto
 * [Termo de Abertura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Termo-de-Abertura)
