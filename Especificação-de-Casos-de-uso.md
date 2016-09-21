@@ -53,11 +53,11 @@ Este caso de uso tem como objetivo mostrar aos usuários os incidentes de resíd
 Usuário visitante e usuário cadastrado.    
 ## 3. Condições 
 ### 3.1 Pré-condições e Condições    
-* O aplicativo deve ter acesso à internet.    
+* O aplicativo deve ter acesso à internet;    
 * O usuário deve clicar na opção “Tô de olho” no menu principal. 
 
 ### 3.2 Pós-condições
-* 
+* Mostrar incidentes de resíduos sólidos próximos no mapa.
    
 ## 4. Fluxo de eventos        
 ### 4.1 Fluxo principal        
@@ -77,11 +77,11 @@ Este caso de uso tem como objetivo mostrar aos usuários os artigos já publicad
 Usuário cadastrado e usuário visitante.    
 ## 3. Condições     
 ### 3.1 Pré-condições e Condições    
-* O aplicativo deve ter acesso à internet.    
+* O aplicativo deve ter acesso à internet;   
 * O usuário deve clicar na opção “Tô Contribuindo” no menu principal.
 
 ### 3.2 Pós-condições
-*  
+* Mostrar artigos publicados.
   
 ## 4. Fluxo de eventos    
    
@@ -102,11 +102,11 @@ Esse caso de uso tem como objetivo mostrar ao usuário os pontos de entrega volu
 Usuário cadastrado e usuário visitante.     
 ## 3. Condições    
 ### 3.1 Pré-condições e Condições    
-* * O aplicativo deve ter acesso à internet.     
+* O aplicativo deve ter acesso à internet;    
 * O usuário deve clicar na opção “PEVs” no menu principal. 
 
 ### 3.2 Pós-condições
-* 
+* Mostrar pontos de entrega voluntária na região no mapa.
    
 ## 4. Fluxo de eventos      
   
@@ -133,7 +133,7 @@ Usuário visitante.
 * O usuário precisa de uma senha com no mínimo 6 caracteres.
 
 ### 3.2 Pós-condições
-* 
+* Cadastro efetuado.
      
 ## 4. Fluxo de eventos       
 
@@ -164,10 +164,10 @@ Usuários cadastrados.
 ### 3.1 Pré-condições e Condições    
 * O aplicativo precisa ter acesso à internet;    
 * O usuário precisa clicar na opção “Fazer Login” no menu superior;    
-* O usuário tem que possuir um cadastro;
+* O usuário tem que possuir um cadastro.
 
 ### 3.2 Pós-condições
-*   
+* Acesso as funcionalidades do aplicativo.
 
 ## 4. Fluxo de eventos        
 
@@ -196,10 +196,10 @@ Usuário cadastrado.
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa ser cadastrado;
 * O usuário precisa utilizar a câmera fotográfica do celular;
-* O sistema tem que ter acesso à localização do aparelho celular;
+* O sistema tem que ter acesso à localização do aparelho celular.
 
 ### 3.2 Pós-condições
-* 
+* Ter incidente registrado no mapa.
 
 ## 4. Fluxo de eventos
 
@@ -224,10 +224,10 @@ Usuário cadastrado.
 ### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa se cadastrado;
-* O usuário precisa ter indicado ao menos um incidente;
+* O usuário precisa ter indicado ao menos um incidente.
 
 ### 3.2 Pós-condições
-* 
+* Incidente modificado.
 
 ## 4. Fluxo de eventos
 
@@ -257,7 +257,7 @@ Usuário cadastrado.
 * O usuário precisa ter indicado ao menos um incidente;
 
 ### 3.2 Pós-condições
-* 
+* Incidente deletado.
 
 ## 4. Fluxo de eventos
 
@@ -287,7 +287,7 @@ Usuários cadastrados.
 * O aplicativo deve ter acesso à internet;
 
 ### 3.2 Pós-condições
-* 
+* Acesso a visualização dos incidentes no mapa.
 
 ## 4. Fluxo de eventos
 
@@ -310,7 +310,7 @@ Usuários cadastrados.
 * O sistema tem que ter acesso à localização do aparelho celular;
 
 ### 3.2 Pós-condições
-* 
+* Ter a marcação de eu vi/eu não vi no incidente.
 
 ## 4. Fluxo de eventos
 
@@ -336,7 +336,7 @@ Usuários cadastrados.
 * O sistema tem que ter acesso à localização do aparelho celular;
 
 ### 3.2 Pós-condições
-* 
+* Ponto de entrega voluntária marcado no mapa.
 
 ## 4. Fluxo de eventos
 
@@ -363,7 +363,7 @@ Usuário cadastrado.
 * O usuário precisa ter indicado ao menos um PEV;
 
 ### 3.2 Pós-condições
-* 
+* Pev modificada.
 
 ## 4. Fluxo de eventos
 
@@ -393,7 +393,7 @@ Usuário cadastrado.
 * O usuário precisa ter indicado ao menos um PEV;
 
 ### 3.2 Pós-condições
-* 
+* Pev deletada.
 
 ## 4. Fluxo de eventos
 
@@ -424,7 +424,7 @@ Usuários cadastrados.
 * O sistema tem que ter acesso à localização do aparelho celular;
 
 ### 3.2 Pós-condições
-* 
+* Pev marcada com eu vi/eu não vi.
 
 ## 4. Fluxo de eventos
 
@@ -439,7 +439,7 @@ Não se aplica.
 
 # UC15 - Denunciar irregularidade
 ## 1. Breve Descrição
-Denuncia irregularidades decorrentes do mau uso da aplicação feito por outros usuários.
+Denuncias irregularidades decorrentes do mau uso da aplicação feito por outros usuários.
 ## 2. Atores
 Usuários cadastrados.
 ## 3. Condições
@@ -448,7 +448,7 @@ Usuários cadastrados.
 * O usuário precisa ser cadastrado
 
 ### 3.2 Pós-condições
-* 
+* Denúncia do usuário.
 
 ## 4. Fluxo de eventos
 
@@ -471,7 +471,7 @@ Administrador.
 * O usuário precisa de permissões de administrador.
 
 ### 3.2 Pós-condições
-* 
+* Denúncias do usuário denunciado verificadas.
 
 ## 4. Fluxo de eventos
 
@@ -493,7 +493,7 @@ Administrador.
 * O usuário precisa de permissões de administrador. 
 
 ### 3.2 Pós-condições
-*    
+* Usuário excluído.
 
 ## 4. Fluxo de eventos         
 
