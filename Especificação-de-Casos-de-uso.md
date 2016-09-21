@@ -43,6 +43,7 @@
 | 0.2        | 31/08/2016 | Casos de uso do [UC01](#uc01---visualizar-t%C3%B4-de-olho) ao [UC10](#uc10---eu-vi--n%C3%A3o-vi-incidente) | Gustavo         |
 | 0.3        | 01/09/2016 | Casos de uso do [UC11](#uc11---informar-pev) ao [UC17](#uc17---excluir-cadastros)                                   | Jeferson        |
 | 1.0        | 03/09/2016 | Adaptação para a wiki do projeto, sumário interativo e versão estável | Cauê            |
+| 1.1        | 20/09/2016 | Pós condição adicionado                                        | Cauê            |
 
 
 # UC01 - Visualizar Tô de Olho
@@ -50,9 +51,13 @@
 Este caso de uso tem como objetivo mostrar aos usuários os incidentes de resíduos sólidos nas proximidades.    
 ## 2. Atores    
 Usuário visitante e usuário cadastrado.    
-## 3. Condições    
+## 3. Condições 
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet.    
 * O usuário deve clicar na opção “Tô de olho” no menu principal. 
+
+### 3.2 Pós-condições
+* 
    
 ## 4. Fluxo de eventos        
 ### 4.1 Fluxo principal        
@@ -70,9 +75,13 @@ Usuário visitante e usuário cadastrado.
 Este caso de uso tem como objetivo mostrar aos usuários os artigos já publicados por outros usuários.    
 ## 2. Atores   
 Usuário cadastrado e usuário visitante.    
-## 3. Condições    
+## 3. Condições     
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet.    
-* O usuário deve clicar na opção “Tô Contribuindo” no menu principal.  
+* O usuário deve clicar na opção “Tô Contribuindo” no menu principal.
+
+### 3.2 Pós-condições
+*  
   
 ## 4. Fluxo de eventos    
    
@@ -92,8 +101,12 @@ Esse caso de uso tem como objetivo mostrar ao usuário os pontos de entrega volu
 ## 2. Atores    
 Usuário cadastrado e usuário visitante.     
 ## 3. Condições    
-* O aplicativo deve ter acesso à internet.     
+### 3.1 Pré-condições e Condições    
+* * O aplicativo deve ter acesso à internet.     
 * O usuário deve clicar na opção “PEVs” no menu principal. 
+
+### 3.2 Pós-condições
+* 
    
 ## 4. Fluxo de eventos      
   
@@ -113,10 +126,14 @@ Esse caso de uso tem como objetivo transformar o usuário visitante em usuário 
 ## 2. Atores    
 Usuário visitante.     
 ## 3. Condições     
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;    
 * O usuário deve clicar no ícone “Cadastrar”;    
 * O usuário precisa de um e-mail válido;    
 * O usuário precisa de uma senha com no mínimo 6 caracteres.
+
+### 3.2 Pós-condições
+* 
      
 ## 4. Fluxo de eventos       
 
@@ -143,10 +160,14 @@ Usuário visitante.
 Nesse caso de uso o usuário que já possuir um cadastro poderá acessar as funcionalidades exclusivas de usuários cadastrados.    
 ## 2. Atores    
 Usuários cadastrados.    
-## 3. Condições    
+## 3. Condições      
+### 3.1 Pré-condições e Condições    
 * O aplicativo precisa ter acesso à internet;    
 * O usuário precisa clicar na opção “Fazer Login” no menu superior;    
-* O usuário tem que possuir um cadastro;    
+* O usuário tem que possuir um cadastro;
+
+### 3.2 Pós-condições
+*   
 
 ## 4. Fluxo de eventos        
 
@@ -171,10 +192,14 @@ Esse caso de uso tem como objetivo adicionar um incidente de resíduo solido no 
 ## 2. Atores
 Usuário cadastrado.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa ser cadastrado;
 * O usuário precisa utilizar a câmera fotográfica do celular;
 * O sistema tem que ter acesso à localização do aparelho celular;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -196,9 +221,13 @@ Esse caso de uso tem como objetivo modificar os incidentes adicionados pelo usu�
 ## 2. Atores
 Usuário cadastrado.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa se cadastrado;
 * O usuário precisa ter indicado ao menos um incidente;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -222,9 +251,13 @@ Esse caso de uso tem como objetivo deletar um incidente adicionado pelo usuário
 ## 2. Atores
 Usuário cadastrado.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa se cadastrado;
 * O usuário precisa ter indicado ao menos um incidente;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -250,7 +283,11 @@ O usuário pode visualizar os pontos marcados no mapa.
 ## 2. Atores
 Usuários cadastrados.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -268,8 +305,12 @@ Confirmar um incidente marcado no mapa (eu vi), marcar como o incidente não se 
 ## 2. Atores
 Usuários cadastrados.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O sistema tem que ter acesso à localização do aparelho celular;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -288,10 +329,14 @@ Esse caso de uso tem como objetivo adicionar ao mapa um ponto de entrega volunt�
 ## 2. Atores
 Usuários cadastrados.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa ser cadastrado
 * O uso da câmera é opcional;
 * O sistema tem que ter acesso à localização do aparelho celular;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -312,9 +357,13 @@ Esse caso de uso tem como objetivo modificar os PEVs adicionados pelo usuário.
 ## 2. Atores
 Usuário cadastrado.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa se cadastrado;
 * O usuário precisa ter indicado ao menos um PEV;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -338,9 +387,13 @@ Esse caso de uso tem como objetivo deletar um PEV adicionado pelo usuário.
 ## 2. Atores
 Usuário cadastrado.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa se cadastrado;
 * O usuário precisa ter indicado ao menos um PEV;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -366,8 +419,12 @@ Confirmar o funcionamento de um PEV marcado no mapa (eu vi), marcar como o PEV n
 ## 2. Atores
 Usuários cadastrados.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O sistema tem que ter acesso à localização do aparelho celular;
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -386,8 +443,12 @@ Denuncia irregularidades decorrentes do mau uso da aplicação feito por outros 
 ## 2. Atores
 Usuários cadastrados.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa ser cadastrado
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -406,7 +467,11 @@ Verificar usuários em caso de denuncia de irregularidade.
 ## 2. Atores
 Administrador.
 ## 3. Condições
+### 3.1 Pré-condições e Condições    
 * O usuário precisa de permissões de administrador.
+
+### 3.2 Pós-condições
+* 
 
 ## 4. Fluxo de eventos
 
@@ -423,8 +488,12 @@ Não se aplica.
 Esse caso de uso tem o objetivo de excluir cadastros de usuários indisciplinados.     
 ## 2. Atores    
 Administrador.     
-## 3. Condições     
-* O usuário precisa de permissões de administrador.     
+## 3. Condições      
+### 3.1 Pré-condições e Condições    
+* O usuário precisa de permissões de administrador. 
+
+### 3.2 Pós-condições
+*    
 
 ## 4. Fluxo de eventos         
 
