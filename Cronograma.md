@@ -1,4 +1,4 @@
-A tabela a seguir mostra todos atividades do projeto relacionadas com suas respectivas datas de inicio, término, predecessor e responsável. Essa tabela foi extraída do Gantter.
+A tabela a seguir mostra todos atividades do projeto relacionadas com suas respectivas datas de inicio, término, predecessor e responsável. Essa tabela foi extraída do Gantter [clique aqui](https://drive.google.com/open?id=0B8aYp9Mlukvkb1BqQlBUUExnQkE) para visualizar na ferramenta.
 
 | ID | WBS        | Nome da Atividade                                | Data de Inicio | Dara de Término | Predecessor    | Envolvidos                                                                             |
 |----|------------|--------------------------------------------------|----------------|-----------------|----------------|----------------------------------------------------------------------------------------|
