@@ -31,7 +31,7 @@
 | Dojo de Ionic                                     | 11         | 15.73            | 100.00%                  | 35.75          | 39.77               | 75.52      |
 | Elaborar Matriz de Rastreabilidade de Requisitos  | 3          | 4.29             | 100.00%                  | 2.33           | 0.00                | 2.33       |
 | PG - Aquisições                                   | 1          | 2.86             | 100.00%                  | 1.75           | 0.00                | 1.75       |
-| PG - Qualidade                                    | 4          | 5.72             | 20.00%                   | 0.25           | 5.43                | 5.68       |
+| PG - Qualidade                                    | 4          | 5.72             | 100.00%                  | 0.25           | 5.43                | 5.68       |
 | PG - Custos                                       | 1          | 2.86             | 100.00%                  | 3.00           | 0.00                | 3.00       |
 | PG - Riscos                                       | 4          | 5.72             | 100.00%                  | 9.50           | 0.00                | 9.50       |
 | PG - Cronograma                                   | 4          | 5.72             | 100.00%                  | 9.50           | 0.00                | 9.50       |
@@ -44,30 +44,32 @@
 | Validação dos Documentos de MDS                   | 2          | 2.86             | 100.00%                  | 0.92           | 1.25                | 2.17       |
 | Validação Documentação GPP                        | 2          | 2.86             | 100.00%                  | 0.50           | 13.12               | 13.62      |
 | Dojo de Rails                                     | 6          | 21.45            | 0.00%                    | 0.00           | 32.17               | 32.17      |
-| Criar Cadastro                                    | 2          | 24.31            | 100.00%                  | 26.50          | 0.00                | 26.50      |
+| Criar Cadastro                                    | 2          | 24.31            | 100.00%                  | 29.50          | 0.00                | 29.50      |
 | Fazer Login                                       | 2          | 24.31            | 100.00%                  | 29.17          | 0.00                | 29.17      |
 | Autenticação com Redes Sociais                    | 2          | 11.44            | 100.00%                  | 16.33          | 0.00                | 16.33      |
 | Protótipo de Alta fidelidade                      | 3          | 10.725           | 100.00%                  | 10.25          | 0.00                | 10.25      |
-| Implementar Layout                                | 3          | 10.725           | 100.00%                  | 10.58          | 0.00                | 10.58      |
-| Criação de Menus                                  | 2          | 5.72             | 100.00%                  | 1.08           | 0.00                | 1.08       |
-| Mapa do Google                                    | 3          | 11.44            | 80.00%                   | 5.17           | 0.00                | 5.17       |
-| Refinamento de layout e documentos                | 2          | 5.72             | 100.00%                  | 10.58          | 0.00                | 10.58      |
+| Implementar Layout                                | 3          | 10.725           | 100.00%                  | 11.58          | 0.00                | 11.58      |
+| Criação de Menus                                  | 2          | 5.72             | 100.00%                  | 1.75           | 0.00                | 1.75       |
+| Mapa do Google                                    | 3          | 11.44            | 100.00%                  | 7.17           | 0.00                | 7.17       |
+| Refinamento de layout e documentos                | 2          | 5.72             | 100.00%                  | 19.08          | 0.00                | 19.08      |
 | Manual, Suporte e Ajuda ao Usuário                | 3          | 3.146            | 100.00%                  | 0.83           | 0.00                | 0.83       |
-| Publicação da aplicação                           | 10         | 14.30            | 0.00%                    | 0.00           | 0.00                | 0.00       |
+| Preparar ambiente para 2ª fase do projeto         | 3          | 5.36             | 100.00%                  | 11.42          | 0.00                | 11.42      |
 | Reuniao de Alinhamento 5                          | 7          | 7.01             | 100.00%                  | 6.00           | 0.00                | 6.00       |
-| Desenvolvimento de teste Unitario                 | 3          | 42.90            | 100.00%                  | 38.45          | 0.00                | 38.45      |
-| Controle e monitoramento                          | 3          | 62.06            | 100.00%                  | 61.57          | 0.00                | 61.57      |
-| Preparação para Entrega                           | 10         | 14.30            | 60.00%                   | 7.72           | 0.00                | 7.72       |
-| Preparar ambiente para 2ª fase do projeto         | 3          | 5.36             | 100.00%                  | 9.42           | 0.00                | 9.42       |
+| Desenvolvimento de teste Unitario                 | 3          | 42.90            | 100.00%                  | 44.45          | 0.00                | 44.45      |
+| Controle e monitoramento                          | 3          | 62.06            | 100.00%                  | 65.82          | 0.00                | 65.82      |
+| Publicação da aplicação                           | 10         | 14.30            | 100.00%                  | 7.00           | 0.00                | 7.00       |
+| Preparação para Entrega                           | 10         | 14.30            | 100.00%                  | 27.97          | 0.00                | 27.97      |
 
-Tabela extraída dia 21/09/2016 - 14:56. Valores finais da release serão apresentados no dia da entrega 24/09.
+[Clique aqui](https://drive.google.com/open?id=1oHtgS-DWSP0ip9eJrkTLURIcr3i99xPZHE14wnaCHsc) para visualizar as informações da tabela acima na planilha andamento.
 
 #2. Horas por integrante por semana em horas
 
+[Clique aqui](https://drive.google.com/open?id=1oHtgS-DWSP0ip9eJrkTLURIcr3i99xPZHE14wnaCHsc) para visualizar as informações da abaixo na planilha GPP horas e MDS horas.
+
 * GPP
 
-![](http://i.imgur.com/ySoxxgs.png)
+![](http://i.imgur.com/ADxYUwZ.png)
 
 * MDS
 
-![](http://i.imgur.com/wU6cuWk.png)
+![](http://i.imgur.com/PhOqwGm.png)
