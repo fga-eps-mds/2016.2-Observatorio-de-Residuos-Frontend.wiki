@@ -91,29 +91,29 @@ Dados dos gráficos acima são referentes a release 1 e seus dados podem ser vis
 
 | Iteração | Valor Agregado | Custo Real | Valor Planejado |
 |----------|----------------|------------|-----------------|
-| 1        | 351.38         | 411.32     | 837.97          |
-| 2        | 1,527.15       | 1,554.99   | 2,402.31        |
-| 3        | 2,979.92       | 3,024.30   | 4,045.43        |
-| 4        | 5,132.81       | 4,545.89   | 5,675.41        |
-| 5        | 9,008.68       | 9,221.06   | 9,008.68        |
-| 6        | 9,446.26       | 9,756.05   | 9,446.26        |
+| 1        | 570.17         | 629.85     | 1,056.76        |
+| 2        | 1,745.94       | 1,773.53   | 2,621.10        |
+| 3        | 3,198.71       | 3,242.84   | 4,264.22        |
+| 4        | 5,351.60       | 4,764.42   | 5,894.20        |
+| 5        | 9,227.47       | 9,439.59   | 9,227.47        |
+| 6        | 9,665.05       | 9,974.58   | 9,665.05        |
 
 | Iteração | SPI   | CPI   |
 |----------|-------|-------|
-| 1        | 0.419 | 0.854 |
-| 2        | 0.636 | 0.982 |
-| 3        | 0.737 | 0.985 |
-| 4        | 0.904 | 1.129 |
-| 5        | 1.000 | 0.977 |
-| 6        | 1.000 | 0.968 |
+| 1        | 0.540 | 0.905 |
+| 2        | 0.666 | 0.984 |
+| 3        | 0.750 | 0.986 |
+| 4        | 0.908 | 1.123 |
+| 5        | 1.000 | 0.978 |
+| 6        | 1.000 | 0.969 |
 
 | Iteração | CV      | SV        |
 |----------|---------|-----------|
-| 1        | -59.94  | -486.59   |
-| 2        | -27.84  | -875.16   |
-| 3        | -44.38  | -1,065.51 |
-| 4        | 586.93  | -542.60   |
-| 5        | -212.38 | 0.00      |
-| 6        | -309.79 | 0.00      |
+| 1        | -59.68  | -486.59   |
+| 2        | -27.58  | -875.16   |
+| 3        | -44.13  | -1,065.51 |
+| 4        | 587.18  | -542.60   |
+| 5        | -212.12 | 0.00      |
+| 6        | -309.53 | 0.00      |
 
 [Clique aqui](https://drive.google.com/open?id=1oHtgS-DWSP0ip9eJrkTLURIcr3i99xPZHE14wnaCHsc) para visualizar o google sheets que possui um total de 6 planilhas. A planilha custo de atividades possui todas informações dos gráficos e tabelas apresentados anteriormente nesse tópico. Essa planilha se comunica com a planilha de andamento, planejamento, mds horas e gpp horas, que também encontram-se nesse link.
