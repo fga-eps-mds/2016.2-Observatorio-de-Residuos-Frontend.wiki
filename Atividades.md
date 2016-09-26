@@ -57,3 +57,5 @@
 | 3.1 | Reuniao de Alinhamento 5                          | -   | 7       | 85            | 60          | 40          | 61                    | 1.01                |
 | 4.1 | Publicação da aplicação                           | 4.1 | 5       | 220           | 165         | 150         | 172                   | 2.86                |
 | 4.1 | Preparação para Entrega                           | 4.1 | 5       | 220           | 165         | 150         | 172                   | 2.86                |
+
+[Clique aqui ](https://drive.google.com/open?id=1oHtgS-DWSP0ip9eJrkTLURIcr3i99xPZHE14wnaCHsc)para visualizar as informações da tabela na planilha planejamento.
