@@ -83,36 +83,37 @@ A tabela a seguir apresenta os índices de custo que este projeto utiliza.
 
 ## 5.	Resultados do projeto
 
-![](http://i.imgur.com/K4QjZ4t.png)
-![](http://i.imgur.com/lEo6wRB.png)
-![](http://i.imgur.com/U6jUq7F.png)
+![](http://i.imgur.com/3Vp2Ubn.png)
+![](http://i.imgur.com/T7LN7KO.png)
+![](http://i.imgur.com/6atnRMD.png)
 
-Dados extraídos as 15:30 - 21/09/2016. Dados finais serão apresentados dias 24/09/2016. Valores apresentados no gráfico seguem abaixo. 
+Dados dos gráficos acima são referentes a release 1 e seus dados podem ser vistos abaixo.
 
-| Iteração | CV       | SV         | SPI   | CPI   |
-|-----------------|----------|------------|-------|-------|
-| 1               | -$59.94  | -$486.59   | 0.419 | 0.854 |
-| 2              | -$27.84  | -$875.16   | 0.636 | 0.982 |
-| 3              | -$44.38  | -$1,065.51 | 0.737 | 0.985 |
-| 4              | $516.92  | -$612.61   | 0.892 | 1.114 |
-| 5              | -$191.23 | -$166.28   | 0.982 | 0.979 |
-| 6              | -$178.02 | -$472.59   | 0.950 | 0.981 |
+| Iteração | Valor Agregado | Custo Real | Valor Planejado |
+|----------|----------------|------------|-----------------|
+| 1        | 351.38         | 411.32     | 837.97          |
+| 2        | 1,527.15       | 1,554.99   | 2,402.31        |
+| 3        | 2,979.92       | 3,024.30   | 4,045.43        |
+| 4        | 5,132.81       | 4,545.89   | 5,675.41        |
+| 5        | 9,008.68       | 9,221.06   | 9,008.68        |
+| 6        | 9,446.26       | 9,756.05   | 9,446.26        |
 
-| Iteração | Valor Agregado(EV)(BCWP) | Custo Real(AC)(ACWP) | Valor Planejado(PV)(BCWS) |
-|-----------------|--------------------------|----------------------|---------------------------|
-| 1               | $351.38                  | $411.32              | $837.97                   |
-| 2              | $1,527.15                | $1,554.99            | $2,402.31                 |
-| 3              | $2,979.92                | $3,024.30            | $4,045.43                 |
-| 4              | $5,062.80                | $4,545.89            | $5,675.41                 |
-| 5              | $8,842.40                | $9,033.63            | $9,008.68                 |
-| 6              | $8,973.67                | $9,151.70            | $9,446.26                 |
+| Iteração | SPI   | CPI   |
+|----------|-------|-------|
+| 1        | 0.419 | 0.854 |
+| 2        | 0.636 | 0.982 |
+| 3        | 0.737 | 0.985 |
+| 4        | 0.904 | 1.129 |
+| 5        | 1.000 | 0.977 |
+| 6        | 1.000 | 0.968 |
 
-A tabela a seguir apresenta os custos de cada atividade.
+| Iteração | CV      | SV        |
+|----------|---------|-----------|
+| 1        | -59.94  | -486.59   |
+| 2        | -27.84  | -875.16   |
+| 3        | -44.38  | -1,065.51 |
+| 4        | 586.93  | -542.60   |
+| 5        | -212.38 | 0.00      |
+| 6        | -309.79 | 0.00      |
 
-[Clique aqui](http://i.imgur.com/i2CF9iS.png) para visualizar ampliado.
-![](http://i.imgur.com/i2CF9iS.png)
-
-A tabela a seguir representa os débitos pendentes de iterações anteriores, por exemplo, as atividades do Débito 1, representam atividades que não foram finalizadas na Iteração 1, e assim por diante. Caso no débito a atividade ainda não tenha sido concluída, ela passa para o débito seguinte, até sua conclusão.
-
-[Clique aqui](http://i.imgur.com/wymjjTQ.png) para visualizar ampliado.
-![](http://i.imgur.com/wymjjTQ.png)
+[Clique aqui](https://drive.google.com/open?id=1oHtgS-DWSP0ip9eJrkTLURIcr3i99xPZHE14wnaCHsc) para visualizar o google sheets que possui um total de 6 planilhas. A planilha custo de atividades possui todas informações dos gráficos e tabelas apresentados anteriormente nesse tópico. Essa planilha se comunica com a planilha de andamento, planejamento, mds horas e gpp horas, que também encontram-se nesse link.
