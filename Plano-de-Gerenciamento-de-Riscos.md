@@ -5,6 +5,12 @@
 <p>2.3. [Realizar análise qualitativa e quantitativa](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#23-realizar-an%C3%A1lise-qualitativa-e-quantitativa)
 <p>2.4. [Planejar as repostas aos riscos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#24-planejar-as-repostas-aos-riscos)
 <p>2.5. [Controlar e monitorar](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos#25-controlar-e-monitorar)
+3. [Papéis e Responsabilidades]()
+4. [Identificar os riscos]()
+<p>4.1. [Estrutura Analítica dos Riscos]()
+<p>4.2. [Riscos]()
+5. [Realizar análise qualitativa e quantitativa]()
+6. [Planejar as respostas aos riscos]()
 
 ##Histórico da Revisão
 | Data  | Versão | Descrição | Autor |
