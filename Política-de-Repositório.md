@@ -7,6 +7,7 @@
 | -----      | -----      | -----                                                          | -----           |
 | 0.1      | 09/08/2016 | Criação do Documento e Elaboração da Política de Desenvolvimento da Segunda Release| Vitor |
 | 0.2      | 07/09/2016 | Elaboração da Política de Desenvolvimento da Primeira Release e Ferramenta de Integração Contínua| Lucas, Flávio |
+| 1.0      | 28/09/2016 | Postagem na Wiki                                                 | Vitor          |
 
 O desenvolvimento do projeto será guiado por duas políticas diferentes para o versionamento do produto, uma para cada entrega (release) planejada.
 
