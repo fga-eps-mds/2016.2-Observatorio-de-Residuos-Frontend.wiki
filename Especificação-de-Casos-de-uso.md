@@ -53,7 +53,7 @@ Este caso de uso tem como objetivo mostrar aos usuários os incidentes de resíd
 Usuário visitante e usuário cadastrado.    
 ## 3. Condições 
 ### 3.1 Pré-condições e Condições    
-* O aplicativo deve ter acesso à internet;    
+* O aplicativo deve ter acesso à internet e à localização do dispositivo;    
 * O usuário deve clicar na opção “Tô de olho” no menu principal. 
 
 ### 3.2 Pós-condições
@@ -61,14 +61,17 @@ Usuário visitante e usuário cadastrado.
    
 ## 4. Fluxo de eventos        
 ### 4.1 Fluxo principal        
-* P1. O usuário seleciona o ícone no menu principal;     
-* P2. Se tiver acesso à internet, o sistema abre o mapa da localização atual do usuário;    
+* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função no menu principal;     
+* P2. O sistema abre o mapa com a localização atual do usuário; 
 * P3. O usuário visualiza os incidentes presentes na sua região.
        
 ### 4.2 Fluxo alternativo       
-* P1. O usuário seleciona o ícone no menu principal;   
-* P2. Se não houver acesso à rede, o sistema mostra uma mensagem ao usuário de que é necessário conectar;    
-* P3. O usuário é redirecionado para o menu principal.   
+* P1. Se não for possível o acesso à rede, o sistema adverte o usuário;    
+* P2. O usuário é redirecionado para o menu principal. 
+
+### 4.3 Fluxo alternativo       
+* P1. Se não for possível o acesso à localização, o sistema adverte o usuário;    
+* P2. O usuário é redirecionado para o menu principal.
 
 # UC02 - Visualizar Tô Contribuindo    
 ## 1. Breve Descrição      
@@ -78,22 +81,17 @@ Usuário cadastrado e usuário visitante.
 ## 3. Condições     
 ### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;   
-* O usuário deve clicar na opção “Tô Contribuindo” no menu principal.
-
-### 3.2 Pós-condições
-* Mostrar artigos publicados.
   
 ## 4. Fluxo de eventos    
    
 ### 4.1 Fluxo principal       
-* P1. O usuário seleciona o ícone no menu principal;    
-* P2. Se tiver acesso à internet, o sistema abre a lista dos artigos publicados;    
-* P3. O usuário visualiza os artigos. 
+* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função no menu principal;    
+* P2. O sistema abre a lista dos artigos publicados;    
+* P3. O usuário pode visualizar os artigos. 
       
 ### 4.2 Fluxo alternativo       
-* P1. O usuário seleciona o ícone no menu principal;    
-* P2. Se não houver acesso à rede, o sistema mostra uma mensagem ao usuário de que é necessário conectar;   
-* P3. O usuário é redirecionado para o menu principal.    
+* P1. Se não for possível o acesso à rede, o sistema adverte o usuário;    
+* P2. O usuário é redirecionado para o menu principal.   
 
 # UC03 - Visualizar PEVs     
 ## 1. Breve Descrição     
@@ -103,57 +101,67 @@ Usuário cadastrado e usuário visitante.
 ## 3. Condições    
 ### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;    
-* O usuário deve clicar na opção “PEVs” no menu principal. 
-
-### 3.2 Pós-condições
-* Mostrar pontos de entrega voluntária na região no mapa.
    
 ## 4. Fluxo de eventos      
   
 ### 4.1 Fluxo principal        
-* P1. O usuário seleciona o ícone no menu principal;    
+* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função no menu principal;    
 * P2. Se tiver acesso à internet, o sistema abre o mapa da localização atual do usuário;    
 * P3. O usuário visualiza os PEVs presentes na sua região. 
       
 ### 4.2 Fluxo alternativo       
-* P1. O usuário seleciona o ícone no menu principal;      
-* P2. Se não houver acesso à rede, o sistema mostra uma mensagem ao usuário de que é necessário conectar;     
-* P3. O usuário é redirecionado para o menu principal.    
+* P1. Se não for possível o acesso à rede, o sistema adverte o usuário;    
+* P2. O usuário é redirecionado para o menu principal.     
 
 # UC04 - Criar cadastro    
 ## 1. Breve Descrição    
-Esse caso de uso tem como objetivo transformar o usuário visitante em usuário cadastrado, através da efetivação de um cadastro com e-mail e senha.    
+Esse caso de uso tem como objetivo transformar um visitante em usuário cadastrado, através da efetivação de um cadastro com nome, e-mail, senha, estado, gênero e perfil profissional.    
 ## 2. Atores    
 Usuário visitante.     
 ## 3. Condições     
 ### 3.1 Pré-condições e Condições    
-* O aplicativo deve ter acesso à internet;    
-* O usuário deve clicar no ícone “Cadastrar”;    
+* O aplicativo deve ter acesso à internet;        
 * O usuário precisa de um e-mail válido;    
 * O usuário precisa de uma senha com no mínimo 6 caracteres.
-
-### 3.2 Pós-condições
-* Cadastro efetuado.
      
 ## 4. Fluxo de eventos       
 
-### 4.1 Fluxo principal        
-* P1. O usuário seleciona a opção cadastrar no menu superior;    
-* P2. O sistema redireciona para a tela de login;    
-* P3. O usuário insere um e-mail;    
-* P4. O usuário insere uma senha duas vezes, para confirmação;     
-* P5. Em seguida o usuário confirma o cadastro;     
-* P6. O sistema retorna se o cadastro foi aceito ou não;     
-* P7. Se sim, retorna à tela principal.    
-    
+### 4.1 Fluxo principal  
+* P1. O caso de uso começa quando o usuário abre o aplicativo e clica na opção "Criar uma conta".      
+* P2. O usuário é redirecionado para uma tela de formulário;    
+* P3. O usuário preenche todos os campos;    
+* P4. O usuário clica na opção "Cadastrar";
+* P5. O sistema retorna uma mensagem com o status do cadastro;   
+* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+
 ### 4.2 Fluxo alternativo        
-* P1. O usuário seleciona a opção cadastrar no menu superior;    
-* P2. O sistema redireciona para a tela de login;    
-* P3. O usuário insere um e-mail;     
-* P4. O usuário insere uma senha duas vezes, para confirmação;    
-* P5. Em seguida o usuário confirma o cadastro;    
-* P6. O sistema retorna se o cadastro foi aceito ou não;    
-* P7. Se não, o sistema mostra o que não foi aceito ao usuário.    
+* P1. O usuário é notificado caso deixe algum campo vazio ou inválido;
+
+### 4.3 Fluxo alternativo        
+* P1. O usuário pode cancelar o cadastro a qualquer momento clicando na seta para voltar;
+* P2. O usuário é redirecionado para a tela de login.
+
+### 4.4 Fluxo alternativo        
+* P1. O usuário pode limpar os campos a qualquer momento e redigitar ou selecionar outra opção;    
+
+### 4.5 Fluxo alternativo        
+* P1. O usuário abre o aplicativo e na tela de login, clica no ícone do Facebook;
+* P2. Abre-se uma janela do Facebook para o usuário logar usando sua conta da rede social;
+* P3. Em caso de sucesso no login, o usuário é redirecionado para a tela de cadastro com alguns de seus dados preenchidos;
+* P4. O usuário preenche os campos restantes;
+* P5. O sistema retorna uma mensagem com o status do cadastro;   
+* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+
+### 4.7 Fluxo alternativo        
+* P1. O usuário abre o aplicativo e na tela de login, clica no ícone do Google;
+* P2. Abre-se uma janela do Google para o usuário logar usando sua conta;
+* P3. Em caso de sucesso no login, o usuário é redirecionado para a tela de cadastro com alguns de seus dados preenchidos;
+* P4. O usuário preenche os campos restantes;
+* P5. O sistema retorna uma mensagem com o status do cadastro;   
+* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+
+### 4.8 Fluxo alternativo 
+* P1. Em caso de erro no login com as redes sociais, o usuário é redirecionado para a tela de login do aplicativo.
 
 # UC05 - Fazer login    
 ## 1. Breve Descrição    
@@ -162,29 +170,44 @@ Nesse caso de uso o usuário que já possuir um cadastro poderá acessar as func
 Usuários cadastrados.    
 ## 3. Condições      
 ### 3.1 Pré-condições e Condições    
-* O aplicativo precisa ter acesso à internet;    
-* O usuário precisa clicar na opção “Fazer Login” no menu superior;    
-* O usuário tem que possuir um cadastro.
+* O aplicativo precisa ter acesso à internet;        
+* O usuário deve possuir um cadastro.
 
 ### 3.2 Pós-condições
 * Acesso as funcionalidades do aplicativo.
 
 ## 4. Fluxo de eventos        
 
-### 4.1 Fluxo principal        
-* P1. O usuário clica na opção “Fazer login”;    
-* P2. O sistema redireciona para a tela de login;     
-* P3. O usuário insere os dados da sua conta, e-mail e senha;    
-* P4. O sistema mostra se o login foi efetuado com sucesso ou não;    
-* P5. Se sim, o sistema redireciona para a tela principal;        
+### 4.1 Fluxo principal  
+* P1. O caso de uso começa quando o usuário abre o aplicativo e é levado para a tela de login.        
+* P2. O usuário preenche os campos de e-mail e senha;  
+* P3. O usuário clica na opção "Entrar"; 
+* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
 
-### 4.2 Fluxo alternativo       
-* P1. O usuário clica na opção “Fazer login”;    
-* P2. O sistema redireciona para a tela de login;    
-* P3. O usuário insere os dados da sua conta, e-mail e senha;    
-* P4. O sistema mostra se o login foi efetuado com sucesso ou não;     
-* P5. Se não, o sistema mostra uma mensagem de erro para o usuário;     
-* P6. O usuário pode escolher em voltar à tela principal ou se cadastrar;     
+### 4.2 Fluxo alternativo        
+* P1. O usuário pode limpar os campos a qualquer momento e redigitar;  
+
+### 4.3 Fluxo alternativo        
+* P1. O usuário é notificado caso deixe algum campo seja inválido;
+
+### 4.4 Fluxo alternativo        
+* P1. O usuário clica na opção "Esqueceu sua senha?";
+* P2. Um e-mail para redefinição de senha é enviado;   
+
+### 4.5 Fluxo alternativo        
+* P1. O usuário abre o aplicativo e na tela de login, clica no ícone do Facebook;
+* P2. Abre-se uma janela do Facebook para o usuário logar usando sua conta da rede social;
+* P3. O sistema retorna uma mensagem com o status do cadastro;   
+* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+
+### 4.6 Fluxo alternativo        
+* P1. O usuário abre o aplicativo e na tela de login, clica no ícone do Google;
+* P2. Abre-se uma janela do Facebook para o usuário logar usando sua conta da rede social;
+* P3. O sistema retorna uma mensagem com o status do cadastro;   
+* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+
+### 4.7 Fluxo alternativo 
+* P1. Em caso de erro no login com as redes sociais, o usuário é redirecionado para a tela de login do aplicativo.
 
 # UC06 - Informar Incidente
 ## 1. Breve Descrição
