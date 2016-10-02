@@ -144,7 +144,7 @@
   </tr>
   <tr>
     <th>Resumo</th>
-    <td>Esse caso de teste tem como objetivo testar a efetivação de um cadastro com e-mail e senha.</td>
+    <td>Esse caso de teste tem como objetivo testar a efetivação de um cadastro com nome, e-mail, senha, estado, gênero e perfil profissional.</td>
   </tr>
   <tr>
     <th rowspan="3">Requisitos</th>
