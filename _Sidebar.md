@@ -1,4 +1,4 @@
-![Imgur](http://i.imgur.com/HrussyS.jpg)
+<center><strong><span title="Logo do Observatório de Resíduos">![Imgur](http://i.imgur.com/HrussyS.jpg)</span></strong></center>
 
 ## **Sobre**
 * [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
