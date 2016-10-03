@@ -76,7 +76,9 @@ Usuário cadastrado e usuário visitante.
 ## 3. Condições     
 ### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;   
-  
+### 3.2 Pós-condições
+* Mostrar artigos e projetos socioambientais.
+
 ## 4. Fluxo de eventos    
    
 ### 4.1 Fluxo principal       
@@ -96,7 +98,9 @@ Usuário cadastrado e usuário visitante.
 ## 3. Condições    
 ### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet e à localização do dispositivo;    
-   
+### 3.2 Pós-condições
+* Mostrar pontos de entrega volutária de resíduos próximos no mapa.
+
 ## 4. Fluxo de eventos      
   
 ### 4.1 Fluxo principal        
