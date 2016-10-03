@@ -86,7 +86,7 @@
   </tr>
   <tr>
     <th>Resumo</th>
-    <td>Este caso de teste tem como objetivo testar se a função de visualizar o “Tô contribuindo” está mostrando aos usuários artigos já publicados por outros usuários.</td>
+    <td>Este caso de teste tem como objetivo testar se a função de visualizar o “Tô contribuindo” está mostrando aos usuários artigos já publicados e projetos socioambientais próximos.</td>
   </tr>
   <tr>
     <th rowspan="2">Requisitos</th>
@@ -227,7 +227,7 @@
     <td>* Usuário logado em sua conta;</td>
   </tr>
   <tr>  
-    <td>* Acesso a galeria de fotos.</td>
+    <td>* Acesso à câmera fotográfica e à galeria de fotos.</td>
   </tr>
   <tr>
     <th rowspan="5">Procedimento</th>
@@ -405,7 +405,7 @@
     <td>* Usuário logado em sua conta;</td>
   </tr>
   <tr>
-    <td>* Acesso a galeria de fotos.</td>
+    <td>* Acesso à câmera fotográfica e à galeria de fotos.</td>
   </tr>
   <tr>
     <th rowspan="4">Procedimento</th>
