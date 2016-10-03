@@ -239,7 +239,6 @@ Usuário cadastrado.
 * P7. O sistema acessa à localização do aparelho e associa ao incidente;
 * P8. O usuário confirma as informações; 
 * P9. O sistema adiciona o incidente no mapa.
-   
 
 ### 4.2 Fluxo alternativo        
 * P1. O usuário pode limpar os campos a qualquer momento e redigitar. 
@@ -250,7 +249,10 @@ Usuário cadastrado.
 ### 4.4 Fluxo alternativo       
 * P1. O usuário pode cancelar o processo a qualquer momento clicando para voltar;   
 
-### 4.5 Fluxo alternativo       
+### 4.5 Fluxo alternativo        
+* P1. O usuário pode selecionar uma imagem da galeria em vez de usar a câmera.
+
+### 4.6 Fluxo alternativo       
 * P1. Se não for possível o acesso à rede ou à localização do dispositivo, o sistema adverte o usuário;    
 * P2. O usuário é redirecionado para a tela principal.
 
@@ -395,7 +397,10 @@ Usuários cadastrados.
 ### 4.4 Fluxo alternativo       
 * P1. O usuário pode cancelar o processo a qualquer momento clicando para voltar;   
 
-### 4.5 Fluxo alternativo       
+### 4.5 Fluxo alternativo        
+* P1. O usuário pode selecionar uma imagem da galeria em vez de usar a câmera.
+
+### 4.6 Fluxo alternativo       
 * P1. Se não for possível o acesso à rede ou à localização do dispositivo, o sistema adverte o usuário;    
 * P2. O usuário é redirecionado para a tela principal.
 
