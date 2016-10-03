@@ -53,29 +53,24 @@ Este caso de uso tem como objetivo mostrar aos usuários os incidentes de resíd
 Usuário visitante e usuário cadastrado.    
 ## 3. Condições 
 ### 3.1 Pré-condições e Condições    
-* O aplicativo deve ter acesso à internet e à localização do dispositivo;    
-* O usuário deve clicar na opção “Tô de olho” no menu principal. 
+* O aplicativo deve ter acesso à internet e à localização do dispositivo;   
 
 ### 3.2 Pós-condições
 * Mostrar incidentes de resíduos sólidos próximos no mapa.
    
 ## 4. Fluxo de eventos        
 ### 4.1 Fluxo principal        
-* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função no menu principal;     
+* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função "Tô de Olho" no menu principal;     
 * P2. O sistema abre o mapa com a localização atual do usuário; 
 * P3. O usuário visualiza os incidentes presentes na sua região.
        
 ### 4.2 Fluxo alternativo       
-* P1. Se não for possível o acesso à rede, o sistema adverte o usuário;    
+* P1. Se não for possível o acesso à rede ou à localização do dispositivo, o sistema adverte o usuário;    
 * P2. O usuário é redirecionado para o menu principal. 
-
-### 4.3 Fluxo alternativo       
-* P1. Se não for possível o acesso à localização, o sistema adverte o usuário;    
-* P2. O usuário é redirecionado para o menu principal.
 
 # UC02 - Visualizar Tô Contribuindo    
 ## 1. Breve Descrição      
-Este caso de uso tem como objetivo mostrar aos usuários os artigos já publicados por outros usuários.    
+Este caso de uso tem como objetivo mostrar aos usuários projetos socioambientais e artigos relacionados já publicados.    
 ## 2. Atores   
 Usuário cadastrado e usuário visitante.    
 ## 3. Condições     
@@ -85,8 +80,8 @@ Usuário cadastrado e usuário visitante.
 ## 4. Fluxo de eventos    
    
 ### 4.1 Fluxo principal       
-* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função no menu principal;    
-* P2. O sistema abre a lista dos artigos publicados;    
+* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função "Tô Contribuindo" no menu principal;    
+* P2. O sistema abre uma lista de projetos socioambientais e artigos publicados;    
 * P3. O usuário pode visualizar os artigos. 
       
 ### 4.2 Fluxo alternativo       
@@ -100,18 +95,18 @@ Esse caso de uso tem como objetivo mostrar ao usuário os pontos de entrega volu
 Usuário cadastrado e usuário visitante.     
 ## 3. Condições    
 ### 3.1 Pré-condições e Condições    
-* O aplicativo deve ter acesso à internet;    
+* O aplicativo deve ter acesso à internet e à localização do dispositivo;    
    
 ## 4. Fluxo de eventos      
   
 ### 4.1 Fluxo principal        
-* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função no menu principal;    
-* P2. Se tiver acesso à internet, o sistema abre o mapa da localização atual do usuário;    
-* P3. O usuário visualiza os PEVs presentes na sua região. 
+* P1. O caso de uso se inicia quando o usuário seleciona o ícone da função "PEVs" no menu principal;    
+* P2. O sistema abre o mapa na localização atual do usuário;    
+* P3. O usuário visualiza as PEVs presentes na sua região. 
       
 ### 4.2 Fluxo alternativo       
-* P1. Se não for possível o acesso à rede, o sistema adverte o usuário;    
-* P2. O usuário é redirecionado para o menu principal.     
+* P1. Se não for possível o acesso à rede ou à localização do dispositivo, o sistema adverte o usuário;    
+* P2. O usuário é redirecionado para o menu principal. 
 
 # UC04 - Criar cadastro    
 ## 1. Breve Descrição    
@@ -132,17 +127,17 @@ Usuário visitante.
 * P3. O usuário preenche todos os campos;    
 * P4. O usuário clica na opção "Cadastrar";
 * P5. O sistema retorna uma mensagem com o status do cadastro;   
-* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta.
 
 ### 4.2 Fluxo alternativo        
-* P1. O usuário é notificado caso deixe algum campo vazio ou inválido;
+* P1. O usuário é notificado caso deixe algum campo vazio ou inválido.
 
 ### 4.3 Fluxo alternativo        
 * P1. O usuário pode cancelar o cadastro a qualquer momento clicando na seta para voltar;
 * P2. O usuário é redirecionado para a tela de login.
 
 ### 4.4 Fluxo alternativo        
-* P1. O usuário pode limpar os campos a qualquer momento e redigitar ou selecionar outra opção;    
+* P1. O usuário pode limpar os campos a qualquer momento e redigitar ou selecionar outra opção.   
 
 ### 4.5 Fluxo alternativo        
 * P1. O usuário abre o aplicativo e na tela de login, clica no ícone do Facebook;
@@ -150,7 +145,7 @@ Usuário visitante.
 * P3. Em caso de sucesso no login, o usuário é redirecionado para a tela de cadastro com alguns de seus dados preenchidos;
 * P4. O usuário preenche os campos restantes;
 * P5. O sistema retorna uma mensagem com o status do cadastro;   
-* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta.
 
 ### 4.7 Fluxo alternativo        
 * P1. O usuário abre o aplicativo e na tela de login, clica no ícone do Google;
@@ -158,10 +153,14 @@ Usuário visitante.
 * P3. Em caso de sucesso no login, o usuário é redirecionado para a tela de cadastro com alguns de seus dados preenchidos;
 * P4. O usuário preenche os campos restantes;
 * P5. O sistema retorna uma mensagem com o status do cadastro;   
-* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+* P6. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta.
 
 ### 4.8 Fluxo alternativo 
-* P1. Em caso de erro no login com as redes sociais, o usuário é redirecionado para a tela de login do aplicativo.
+* P1. Em caso de erro no login, o usuário é redirecionado para a tela de login do aplicativo.
+
+### 4.9 Fluxo alternativo 
+* P1. Se não for possível o acesso à rede, o sistema adverte o usuário;
+* P2. O usuário é redirecionado para a tela de login.
 
 # UC05 - Fazer login    
 ## 1. Breve Descrição    
@@ -182,29 +181,29 @@ Usuários cadastrados.
 * P1. O caso de uso começa quando o usuário abre o aplicativo e é levado para a tela de login.        
 * P2. O usuário preenche os campos de e-mail e senha;  
 * P3. O usuário clica na opção "Entrar"; 
-* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta.
 
 ### 4.2 Fluxo alternativo        
-* P1. O usuário pode limpar os campos a qualquer momento e redigitar;  
+* P1. O usuário pode limpar os campos a qualquer momento e redigitar. 
 
 ### 4.3 Fluxo alternativo        
-* P1. O usuário é notificado caso deixe algum campo seja inválido;
+* P1. O usuário é notificado caso deixe algum campo sem preencher ou caso o preenchimento seja inválido.
 
 ### 4.4 Fluxo alternativo        
 * P1. O usuário clica na opção "Esqueceu sua senha?";
-* P2. Um e-mail para redefinição de senha é enviado;   
+* P2. Um e-mail para redefinição de senha é enviado. 
 
 ### 4.5 Fluxo alternativo        
 * P1. O usuário abre o aplicativo e na tela de login, clica no ícone do Facebook;
 * P2. Abre-se uma janela do Facebook para o usuário logar usando sua conta da rede social;
 * P3. O sistema retorna uma mensagem com o status do cadastro;   
-* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta.
 
 ### 4.6 Fluxo alternativo        
 * P1. O usuário abre o aplicativo e na tela de login, clica no ícone do Google;
 * P2. Abre-se uma janela do Facebook para o usuário logar usando sua conta da rede social;
 * P3. O sistema retorna uma mensagem com o status do cadastro;   
-* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta;
+* P4. Em caso de sucesso, o usuário é redirecionado para a tela principal logado em sua conta.
 
 ### 4.7 Fluxo alternativo 
 * P1. Em caso de erro no login com as redes sociais, o usuário é redirecionado para a tela de login do aplicativo.
@@ -219,7 +218,7 @@ Usuário cadastrado.
 * O aplicativo deve ter acesso à internet;
 * O usuário precisa ser cadastrado;
 * O usuário precisa utilizar a câmera fotográfica do celular;
-* O sistema tem que ter acesso à localização do aparelho celular.
+* O sistema orecisa ter acesso à localização do aparelho celular.
 
 ### 3.2 Pós-condições
 * Ter incidente registrado no mapa.
@@ -228,15 +227,28 @@ Usuário cadastrado.
 
 ### 4.1 Fluxo principal
 * P1. O usuário clica na opção “Tô de Olho” no menu principal;
-* P2. Dentro da opção o usuário seleciona “Informar incidente”;
-* P3. O sistema automaticamente abre a câmera do celular;
-* P4. O usuário tira a foto;
-* P5. O usuário preenche a descrição do incidente;
-* P6. O sistema acessa à localização do aparelho;
-* P7. O sistema adiciona o incidente no mapa.    
+* P2. Dentro da opção o usuário seleciona “Marcar novo incidente”;
+* P3. O sistema redireciona o usuário para um formulário sobre o incidente;
+* P4. O usuário preenche as informações;
+* P5. O usuário seleciona o campo para adicionar uma imagem do incidente;
+* P6. O sistema abre a câmera do celular para a captura de uma fotografia;
+* P7. O sistema acessa à localização do aparelho e associa ao incidente;
+* P8. O usuário confirma as informações; 
+* P9. O sistema adiciona o incidente no mapa.
+   
 
-### 4.2 Fluxo alternativo
-Não se aplica.
+### 4.2 Fluxo alternativo        
+* P1. O usuário pode limpar os campos a qualquer momento e redigitar. 
+
+### 4.3 Fluxo alternativo        
+* P1. O usuário é notificado caso deixe algum campo sem preencher ou caso o preenchimento seja inválido.
+
+### 4.4 Fluxo alternativo       
+* P1. O usuário pode cancelar o processo a qualquer momento clicando para voltar;   
+
+### 4.5 Fluxo alternativo       
+* P1. Se não for possível o acesso à rede ou à localização do dispositivo, o sistema adverte o usuário;    
+* P2. O usuário é redirecionado para a tela principal.
 
 # UC07 - Editar Incidente
 ## 1. Breve Descrição
@@ -258,15 +270,17 @@ Usuário cadastrado.
 * P1. O usuário clina na opção “Tô de olho” no menu principal;
 * P2. Dentro da opção, o usuário seleciona “Editar incidente”;
 * P3. O sistema redireciona para uma página com os incidentes adicionados pelo usuário;
-* P4. Se existir algum incidente, o usuário seleciona qual incidente pretende modificar;
-* P5. Após a modificação o usuário confirma.
+* P4. O usuário seleciona um incidente para modificar;
+* P5. O usuário modifica os campos;
+* P6. Após a modificação, o usuário confirma.
+* P7. O usuário é redirecionado para lista de incidentes adicionados.
 
-### 4.2 Fluxo alternativo
-* P1. O usuário clina na opção “Tô de olho” no menu principal;
-* P2. Dentro da opção, o usuário seleciona “Editar incidente”;
-* P3. O sistema redireciona para uma página com os incidentes adicionados pelo usuário;		
-* P4. Se não existir nenhum incidente, o usuário pode selecionar a opção de voltar;
-* P5. O sistema redireciona para a tela do “Tô de Olho” novamente.
+### 4.3 Fluxo alternativo       
+* P1. O usuário pode cancelar o processo a qualquer momento clicando para voltar; 
+
+### 4.4 Fluxo alternativo       
+* P1. Se não for possível o acesso à rede, o sistema adverte o usuário;    
+* P2. O usuário é redirecionado para a tela principal.
 
 # UC08 - Apagar incidente
 ## 1. Breve Descrição
@@ -276,7 +290,7 @@ Usuário cadastrado.
 ## 3. Condições
 ### 3.1 Pré-condições e Condições    
 * O aplicativo deve ter acesso à internet;
-* O usuário precisa se cadastrado;
+* O usuário precisa ser cadastrado;
 * O usuário precisa ter indicado ao menos um incidente;
 
 ### 3.2 Pós-condições
@@ -286,19 +300,16 @@ Usuário cadastrado.
 
 ### 4.1 Fluxo principal
 * P1. O usuário clina na opção “Tô de olho” no menu principal;
-* P2. Dentro da opção, o usuário seleciona “Apagar incidente”;
-* P3. O sistema redireciona para uma página com os incidentes adicionados pelo usuário;
-* P4. Se existir algum incidente, o usuário seleciona qual incidente pretende apagar;
-* P5. O sistema mostra uma mensagem se o usuário deseja realmente apagar o incidente;
-* P6. Após a confirmação o sistema retira-o do mapa;
-* P7. O sistema volta para a tela do “Tô de Olho”.
+* P2. Clica em "Meus Incidentes";
+* P3. Dentro da opção, o usuário seleciona “Apagar incidente”;
+* P4. O usuário seleciona os incidentes que pretende apagar na lista de incidentes;
+* P5. O usuário clica na opção "Apagar";
+* P5. O sistema pede uma confirmação;
+* P6. Após a confirmado, o sistema retira o incidente do mapa;
+* P7. O sistema volta para a lista de incidentes adicionados.
 
 ### 4.2 Fluxo alternativo
-* P1. O usuário clina na opção “Tô de olho” no menu principal;
-* P2. Dentro da opção, o usuário seleciona “Apagar incidente”;
-* P3. O sistema redireciona para uma página com os incidentes adicionados pelo usuário;
-* P4. Se não existir nenhum incidente, o usuário pode selecionar a opção voltar;	
-* P5. O sistema volta para a tela do “Tô de Olho”.
+* P4. A qualquer momento o usuário pode desistir da ação e selecionar a opção voltar;	
 
 # UC09 - Monitorar incidentes
 ## 1. Breve Descrição
@@ -340,11 +351,8 @@ Usuários cadastrados.
 ### 4.1 Fluxo principal
 * P1. O caso de uso começa quando o usuário selecionar um ponto de incidente   no mapa;
 * P2. Abre-se uma janela com o incidente selecionado;
-* P3. No canto inferior pode-se selecionar um dos ícones e avaliar o incidente.
+* P3. No canto inferior pode-se selecionar um dos ícones, "eu vi" ou "não vi", e avaliar o incidente.
 * P4. O ícone selecionado ganha evidência.
-
-### 4.2 Fluxo alternativo
-Não se aplica.
 
 # UC11 - Informar PEV
 ## 1. Breve Descrição
@@ -365,14 +373,27 @@ Usuários cadastrados.
 
 ### 4.1 Fluxo principal
 * P1. O usuário clica na opção “PEVs” no menu principal;
-* P2. Dentro da opção, o usuário seleciona “Informar PEV”;
-* P3. O usuário preenche a descrição do PEV;
-* P4. O sistema acessa a localização do aparelho;
-* P5. O usuário pode ou não adicionar uma foto;
-* P6. O sistema adiciona o PEV no mapa;
+* P2. Dentro da opção o usuário seleciona “Marcar nova PEV";
+* P3. O sistema redireciona o usuário para um formulário sobre a PEV;
+* P4. O usuário preenche as informações;
+* P5. O usuário seleciona o campo para adicionar uma imagem da PEV;
+* P6. O sistema abre a câmera do celular para a captura de uma fotografia;
+* P7. O sistema acessa à localização do aparelho e associa à PEV;
+* P8. O usuário confirma as informações; 
+* P9. O sistema adiciona a PEV no mapa.
+   
+### 4.2 Fluxo alternativo        
+* P1. O usuário pode limpar os campos a qualquer momento e redigitar. 
 
-### 4.2 Fluxo alternativo
-Não se aplica.
+### 4.3 Fluxo alternativo        
+* P1. O usuário é notificado caso deixe algum campo sem preencher ou caso o preenchimento seja inválido.
+
+### 4.4 Fluxo alternativo       
+* P1. O usuário pode cancelar o processo a qualquer momento clicando para voltar;   
+
+### 4.5 Fluxo alternativo       
+* P1. Se não for possível o acesso à rede ou à localização do dispositivo, o sistema adverte o usuário;    
+* P2. O usuário é redirecionado para a tela principal.
 
 # UC12 - Editar PEV
 ## 1. Breve Descrição
@@ -391,18 +412,16 @@ Usuário cadastrado.
 ## 4. Fluxo de eventos
 
 ### 4.1 Fluxo principal
-* P1. O usuário clina na opção “Tô de olho” no menu principal;
-* P2. Dentro da opção, o usuário seleciona “Editar PEV”;
-* P3. O sistema redireciona para uma página com os PEVs adicionados pelo usuário;
-* P4. Se existir algum PEV, o usuário seleciona qual destes pretende modificar;
-* P5. Após a modificação o usuário confirma.
+* P1. O usuário clina na opção “PEVs” no menu principal;
+* P2. Dentro da opção, o usuário seleciona “Editar PEVs”;
+* P3. O sistema redireciona para uma página com as PEVs adicionadas pelo usuário;
+* P4. O usuário seleciona uma PEV para modificar;
+* P5. O usuário modifica os campos;
+* P6. Após a modificação, o usuário confirma.
+* P7. O usuário é redirecionado para lista de PEVs adicionadas.
 
-### 4.2 Fluxo alternativo
-* P1. O usuário clina na opção “Tô de olho” no menu principal;
-* P2. Dentro da opção, o usuário seleciona “Editar PEV”;
-* P3. O sistema redireciona para uma página com os PEVs adicionados pelo usuário;
-* P4. Se não existir nenhum, o usuário pode selecionar a opção de voltar;		
-* P5. O sistema redireciona para a tela do “Tô de Olho” novamente.
+### 4.2 Fluxo alternativo       
+* P1. O usuário pode cancelar o processo a qualquer momento clicando para voltar; 
 
 # UC13 - Apagar PEV
 ## 1. Breve Descrição
@@ -421,20 +440,14 @@ Usuário cadastrado.
 ## 4. Fluxo de eventos
 
 ### 4.1 Fluxo principal
-* P1. O usuário clina na opção “Tô de olho” no menu principal;
-* P2. Dentro da opção, o usuário seleciona “Apagar PEVs”;
-* P3. O sistema redireciona para uma página com os PEVs adicionados pelo usuário;
-* P4. Se existir algum, o usuário seleciona qual PEV pretende apagar;
-* P5. O sistema mostra uma mensagem se o usuário deseja realmente apagar o PEV;
-* P6. Após a confirmação o sistema retira-o do mapa;
-* P7. O sistema volta para a tela do “Tô de Olho”.
-
-### 4.2 Fluxo alternativo
-* P1. O usuário clina na opção “Tô de olho” no menu principal;
-* P2. Dentro da opção, o usuário seleciona “Apagar PEVs”;
-* P3. O sistema redireciona para uma página com os PEV adicionados pelo usuário;
-* P4. Se não existir nenhum PEV, o usuário pode selecionar a opção voltar;	
-* P5. O sistema volta para a tela do “Tô de Olho”.
+* P1. O usuário clina na opção “PEVs” no menu principal;
+* P2. Clica em "Meus PEVs";
+* P3. Dentro da opção, o usuário seleciona “Apagar PEVs”;
+* P4. O usuário seleciona as PEVS que pretende apagar na lista;
+* P5. O usuário clica na opção "Apagar";
+* P5. O sistema pede uma confirmação;
+* P6. Após a confirmado, o sistema retira a PEV do mapa;
+* P7. O sistema volta para a lista de PEVs adicionadas.
 
 # UC14 - Eu vi / não vi PEV
 ## 1. Breve Descrição
@@ -454,11 +467,14 @@ Usuários cadastrados.
 ### 4.1 Fluxo principal
 * P1. O caso de uso começa quando o usuário selecionar um ponto de PEV no mapa;
 * P2. Abre-se uma janela com o PEV selecionado;
-* P3. No canto inferior pode-se selecionar um dos ícones e avaliar o PEV.
+* P3. No canto inferior pode-se selecionar um dos ícones e avaliar a PEV.
 * P4. O ícone selecionado ganha evidência.
 
-### 4.2 Fluxo alternativo
-Não se aplica.
+### 4.1 Fluxo principal
+* P1. O caso de uso se aplica para incidentes no mapa ao serem selecionados;
+* P2. Abre-se uma janela com o incidente selecionado;
+* P3. No canto inferior pode-se selecionar um dos ícones e avaliar o incidente.
+* P4. O ícone selecionado ganha evidência.
 
 # UC15 - Denunciar irregularidade
 ## 1. Breve Descrição
@@ -479,10 +495,7 @@ Usuários cadastrados.
 * P1. O usuário seleciona um ponto de PEV ou incidente no mapa;
 * P2. Identifica comportamento irregular;
 * P3. Seleciona a opção denunciar irregularidade.
-* P4. O sistema volta para a tela do “Tô de Olho”.
-
-### 4.2 Fluxo alternativo
-Não se aplica.
+* P4. O sistema volta para a tela anterior.
 
 # UC16 - Verificar cadastro de usuários
 ## 1. Breve Descrição
@@ -501,10 +514,7 @@ Administrador.
 ### 4.1 Fluxo principal
 * P1. O caso de se inicia ao receber uma denuncia de irregularidade;
 * P2. O administrador seleciona a irregularidade;
-* P3. Avalia se esta foi decorrente de falta de disciplina e pode tomar uma decisão.
-
-### 4.2 Fluxo alternativo
-Não se aplica.
+* P3. O administrador acessa o perfil do denunciado.
 
 # UC17 - Excluir Cadastros    
 ## 1. Breve Descrição     
@@ -521,8 +531,6 @@ Administrador.
 ## 4. Fluxo de eventos         
 
 ### 4.1 Fluxo principal         
-* P1. Incluir “Verificar cadastro de usuários”;      
+* P1. Verificar o cadastro de usuários denunciados;      
 * P2. Caso avalie correto, o administrador poderá deletar o cadastro do usuário.         
-
-### 4.2 Fluxo alternativo        
 * Não se aplica.     
