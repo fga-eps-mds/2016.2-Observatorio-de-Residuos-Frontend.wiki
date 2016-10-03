@@ -12,6 +12,7 @@
      
      
 ## [**TC04 - Criar Cadastro**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-teste#tc04---criar-cadastro)
+### **Entrada dos Testes**
 |     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
 |:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
 | TC04 - Criar Cadastro | Primeiro nome        | Nome com caracteres de a-z e A-Z. Tamanho máximo de 30 caracteres.                                                                     | Números, caracteres especiais ou sem preenchimento. Tamanho superior a 30 caracteres.         |
@@ -23,6 +24,7 @@
 | TC04 - Criar Cadastro | Gênero               | Opção selecionada.                                                                                                                     | Opção não selecionada.                                                                        |
 | TC04 - Criar Cadastro | Tipo de Perfil       | Opção selecionada.                                                                                                                     | Opção não selecionada.                                                                        |
 
+### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
 | TC04 - Criar cadastro | Primeiro nome válido                             | Primeiro nome cadastrado com sucesso.        | Primeiro nome cadastrado com sucesso.        | Sucesso |
@@ -44,6 +46,7 @@
 
 
 ## [**TC05 - Fazer Login**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-teste#tc05---fazer-login)
+### **Entrada dos Testes**
 |     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
 |:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
 | TC05 - Fazer Login    | Login com Google+    | Ter uma conta no google+.                                                                                                              | Não ter uma conta no google+.                                                                 |
@@ -51,6 +54,7 @@
 | TC05 - Fazer Login    | Email                | Email cadastrado.                                                                                                                      | Email não cadastrado ou sem preenchimento.                                                    |
 | TC05 - Fazer Login    | Senha                | Senha correta de acordo com o e-mail cadastrado.                                                                                       | Senha incorreta de acordo com o e-mail cadastrado ou sem preenchimento.                       |
 
+### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
 | TC05 - Fazer login    | Login com google+ válido                         | Login com google+ cadastrado com sucesso.    | Login com google+ cadastrado com sucesso.    | Sucesso |
