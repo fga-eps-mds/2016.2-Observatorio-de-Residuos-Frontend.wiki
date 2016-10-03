@@ -23,7 +23,24 @@
 | TC04 - Criar Cadastro | Gênero               | Opção selecionada.                                                                                                                     | Opção não selecionada.                                                                        |
 | TC04 - Criar Cadastro | Tipo de Perfil       | Opção selecionada.                                                                                                                     | Opção não selecionada.                                                                        |
 
-
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC04 - Criar cadastro | Primeiro nome válido                             | Primeiro nome cadastrado com sucesso.        | Primeiro nome cadastrado com sucesso.        | Sucesso |
+| TC04 - Criar cadastro | Primeiro nome inválido                           | Primeiro nome não cadastrado.                | Primeiro nome não cadastrado.                | Sucesso |
+| TC04 - Criar cadastro | Último nome válido                               | Último nome cadastrado com sucesso.          | Último nome cadastrado com sucesso.          | Sucesso |
+| TC04 - Criar cadastro | Último nome inválido                             | Último nome não cadastrado.                  | Último nome não cadastrado.                  | Sucesso |
+| TC04 - Criar cadastro | Email válido                                     | Email cadastrado com sucesso.                | Email cadastrado com sucesso.                | Sucesso |
+| TC04 - Criar cadastro | Email inválido                                   | Email não cadastrado.                        | Email não cadastrado.                        | Sucesso |
+| TC04 - Criar cadastro | Senha válida                                     | Senha cadastrada com sucesso.                | Senha cadastrada com sucesso.                | Sucesso |
+| TC04 - Criar cadastro | Senha inválida                                   | Senha não cadastrada.                        | Senha não cadastrada.                        | Sucesso |
+| TC04 - Criar cadastro | Confirmação de senha válida                      | Confirmação de senha cadastrada com sucesso. | Confirmação de senha cadastrada com sucesso. | Sucesso |
+| TC04 - Criar cadastro | Confirmação de senha inválida                    | Confirmação de senha não cadastrada.         | Confirmação de senha não cadastrada.         | Sucesso |
+| TC04 - Criar cadastro | Estado válido                                    | Estado cadastrado com sucesso.               | Estado cadastrado com sucesso.               | Sucesso |
+| TC04 - Criar cadastro | Estado inválido                                  | Estado não cadastrado.                       | Estado não cadastrado.                       | Sucesso |
+| TC04 - Criar cadastro | Gênero válido                                    | Gênero cadastrado com sucesso.               | Gênero cadastrado com sucesso.               | Sucesso |
+| TC04 - Criar cadastro | Gênero inválido                                  | Gênero não cadastrado.                       | Gênero não cadastrado.                       | Sucesso |
+| TC04 - Criar cadastro | Tipo de Perfil válido                            | Tipo de perfil cadastrado com sucesso.       | Tipo de perfil cadastrado com sucesso.       | Sucesso |
+| TC04 - Criar cadastro | Tipo de Perfil inválido                          | Tipo de perfil não cadastrado.               | Tipo de perfil não cadastrado.               | Sucesso |
 
 
 ## [**TC05 - Fazer Login**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-teste#tc05---fazer-login)
@@ -33,3 +50,14 @@
 | TC05 - Fazer Login    | Login com Facebook   | Ter uma conta no facebook.                                                                                                             | Não ter uma conta no facebook.                                                                |
 | TC05 - Fazer Login    | Email                | Email cadastrado.                                                                                                                      | Email não cadastrado ou sem preenchimento.                                                    |
 | TC05 - Fazer Login    | Senha                | Senha correta de acordo com o e-mail cadastrado.                                                                                       | Senha incorreta de acordo com o e-mail cadastrado ou sem preenchimento.                       |
+
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC05 - Fazer login    | Login com google+ válido                         | Login com google+ cadastrado com sucesso.    | Login com google+ cadastrado com sucesso.    | Sucesso |
+| TC05 - Fazer login    | Login com google+ inválido                       | Login com google+ não cadastrado.            | Login com google+ não cadastrado.            | Sucesso |
+| TC05 - Fazer login    | Login com facebook válido                        | Login com facebook cadastrado com sucesso.   | Login com facebook cadastrado com sucesso.   | Sucesso |
+| TC05 - Fazer login    | Login com facebook inválido                      | Login com facebook não cadastrado.           | Login com facebook não cadastrado.           | Sucesso |
+| TC05 - Fazer login    | Email cadastrado                                 | Login com Email feito com sucesso.           | Login com Email feito com sucesso.           | Sucesso |
+| TC05 - Fazer login    | Email não cadastrado                             | Login com Email não realizado.               | Login com Email não realizado.               | Sucesso |
+| TC05 - Fazer login    | Senha está de acordo com o e-mail cadastrado     | Login com Senha correta feita com sucesso.   | Login com Senha correta feita com sucesso.   | Sucesso |
+| TC05 - Fazer login    | Senha não está de acordo com o e-mail cadastrado | Login com Senha errado não realizado.        | Login com Senha errado não realizado.        | Sucesso |
