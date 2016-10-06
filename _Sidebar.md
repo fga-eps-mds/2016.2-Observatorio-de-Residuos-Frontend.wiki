@@ -64,8 +64,8 @@
 * [[Sprint 5]]
 * [[Sprint 6]]
 * [[Sprint 7]]
-*[[Quadro de Conhecimento]]
-*[[Quadro de Pareamento]]
+* [[Quadro de Conhecimento]]
+* [[Quadro de Pareamento]]
 
 ## **Aplicações do Observatório de Resíduos**
 * [[Móvel]]
