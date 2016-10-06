@@ -66,6 +66,11 @@
 * [[Sprint 7]]
 * [[Quadro de Conhecimento]]
 * [[Quadro de Pareamento]]
+* [[EVM]]
+
+## **Postmortem**
+* [[Release 1]]
+* [[Release 2]]
 
 ## **Aplicações do Observatório de Resíduos**
 * [[Móvel]]
