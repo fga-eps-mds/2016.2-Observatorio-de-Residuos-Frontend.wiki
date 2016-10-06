@@ -11,7 +11,7 @@
 * [Release 1](https://1drv.ms/p/s!Aj3PT42OIGb3hstyYSPhIzYL_xFwXg)
 * [[Release 2]]
 
-## **Documentação**
+## **Release 1**
 ###Gerência de Projeto
 * [Termo de Abertura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Termo-de-Abertura)
 * [Plano de gerenciamento do Escopo] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo)
@@ -44,7 +44,7 @@
 * [[Relatório de Teste]]
 * [Glossário do Projeto] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Gloss%C3%A1rio-do-Projeto)
 
-## **Reuniões**
+###Reuniões
 * [Primeira Reunião de Alinhamento GPP/MDS] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Primeira-Reuni%C3%A3o-de-Alinhamento-GPP-MDS)
 * [Segunda Reunião de Alinhamento GPP/MDS 1ª Parte](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Segunda-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AAParte)
 * [Primeira Reunião com o Cliente] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Primeira-Reuni%C3%A3o-com-o-Cliente)
@@ -55,9 +55,21 @@
 * [Quarta Reunião de Alinhamento GPP/MDS 2ª Parte] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Quarta-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-2%C2%AA-Parte)  
 * [[Quinta Reunião de Alinhamento GPP/MDS]]
 
-## **Desenvolvimento**
-* [[Aplicação para Dispositivos Móveis]]
-* [Aplicação Web] (http://observatorioderesiduos.unb.br/)
+## **Release 2**
+* [[Sprint 0]]
+* [[Sprint 1]]
+* [[Sprint 2]]
+* [[Sprint 3]]
+* [[Sprint 4]]
+* [[Sprint 5]]
+* [[Sprint 6]]
+* [[Sprint 7]]
+*[[Quadro de Conhecimento]]
+*[[Quadro de Pareamento]]
+
+## **Aplicações do Observatório de Resíduos**
+* [[Móvel]]
+* [Web] (http://observatorioderesiduos.unb.br/)
 
 ## **Ferramentas**
 * [Ionic Framework] (http://ionicframework.com/)
