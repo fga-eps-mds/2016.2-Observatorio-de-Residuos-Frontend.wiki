@@ -64,8 +64,7 @@
 * [[Sprint 5]]
 * [[Sprint 6]]
 * [[Sprint 7]]
-* [[Quadro de Conhecimento]]
-* [[Quadro de Pareamento]]
+* [[Quadro de Habilidades/Pareamento]]
 * [[EVM]]
 
 ## **Postmortem**
