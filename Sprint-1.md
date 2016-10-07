@@ -1,8 +1,41 @@
 ##Pareamento
 
-##História
+Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é importante ressaltar que isso não impende que haja o pareamento com outros integrantes na mesma sprint, mas para tal é necessário uma prévia negociação, além disso, todo o pareamente feito deve ser registrado na [planilha de habilidades/pareamente](https://drive.google.com/open?id=1b-2iI0cAxdfqu05aVFa03mdkzptkIzL-VYGqPe8S9RI).
+
+| Dupla | Integrante 1 | Integrante 2 |
+|-------|--------------|--------------|
+| 1     |      Cauê        |         Gustavo     |
+| 2     |       Pablo        |        Luiz      |
+| 3     |        Jeferson      |       Amoêdo       |
+| 4     |           -   |     -         |
+| 5     |        -      |      -        |
+
+##Estórias
+
+Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de x pontos.
+
+
+| História | Pontuação | Dupla Responsável |
+|----------|-----------|-------------------|
+|          |           |                   |
+|          |           |                   |
+|          |           |                   |
+|          |           |                   |
+|          |           |                   |
+|          |           |                   |
 
 ##Presença
+
+Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
+
+| | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
+|----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
+| Retrospectiva/Planejamento | P     | P      | P        | P        | P       | P       | P    | P      | P    | P |
+| stand-up meeting 1         |       |        |          |          |         |         | P    |        | P    |   |
+| stand-up meeting 2         | F     | P      | P        | P        | P       | P       | P    | P      | P    | P |
+| stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
+| stand-up meeting 4         |       |        |          |          |         |         |      |        |      |   |
+| stand-up meeting 5         |       |        |          |          |         |         |      |        |      |   |
 
 ##Burn Down
 
