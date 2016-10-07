@@ -36,6 +36,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
 | stand-up meeting 4         |       |        |          |          |         |         |      |        |      |   |
 | stand-up meeting 5         |       |        |          |          |         |         |      |        |      |   |
+| stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
 
 ##Burn Down
 
