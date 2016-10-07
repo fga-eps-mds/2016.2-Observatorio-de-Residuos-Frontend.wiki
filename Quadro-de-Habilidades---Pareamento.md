@@ -1,0 +1,1 @@
+[Clique aqui](https://drive.google.com/open?id=1b-2iI0cAxdfqu05aVFa03mdkzptkIzL-VYGqPe8S9RI) para visualizar o quadro de habilidades de cada integrante da equipe em cada sprint e, também, o quadro de pareamento, que foi sempre definido com base no quadro de habilidades, afim de no final da release 2 todos os integrantes possam estar nivelados.
