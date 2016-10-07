@@ -64,7 +64,7 @@
 * [[Sprint 5]]
 * [[Sprint 6]]
 * [[Sprint 7]]
-* [[Habilidades/Pareamento]]
+* [Habilidades/Pareamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Quadro-de-Habilidades---Pareamento)
 * [[EVM]]
 
 ## **Postmortem**
