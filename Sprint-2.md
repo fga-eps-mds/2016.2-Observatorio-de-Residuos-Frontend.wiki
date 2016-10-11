@@ -4,18 +4,18 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 
 | Dupla | Integrante 1 | Integrante 2 |
 |-------|--------------|--------------|
-| 1     | Antonio      | Amoedo       |
-| 2     | Jeferson     | Pablo        |
-| 3     | Leonardo     | Vitor        |
-| 4     | Luiz         | Gustavo      |
-| 5     | Cauê         | Flávio       |
+| 1     |     |       |
+| 2     |     |         |
+| 3     |     |         |
+| 4     |         |    |
+| 5     |          |      |
 
 ##Estórias
 
 Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de x pontos.
 
 
-| História | Pontuação | Dupla Responsável |
+| Estória | Pontuação | Dupla Responsável |
 |----------|-----------|-------------------|
 
 
@@ -25,7 +25,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 | | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
 |----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
-| Retrospectiva/Planejamento | P     | P      | P        | P        | P       | P       | P    |    P   | P    | P |
+| Retrospectiva/Planejamento |      |       |         |         |        |        |     |       |     |  |
 | stand-up meeting 1         |       |        |          |          |         |         |     |        |     |   |
 | stand-up meeting 2         |      |       |         |         |        |        |     |      |     |  |
 | stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
@@ -39,7 +39,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Débito Técnico
 
-| História | Pontuação | Posição Kanban |
+| Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
 |          |           |                |
 |          |           |                |
