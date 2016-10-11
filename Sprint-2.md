@@ -4,11 +4,11 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 
 | Dupla | Integrante 1 | Integrante 2 |
 |-------|--------------|--------------|
-| 1     |              |              |
-| 2     |              |             |
-| 3     |              |              |
-| 4     |              |              |
-| 5     |              |              |
+| 1     | Antonio      | Amoedo       |
+| 2     | Jeferson     | Pablo        |
+| 3     | Leonardo     | Vitor        |
+| 4     | Luiz         | Gustavo      |
+| 5     | Cauê         | Flávio       |
 
 ##Estórias
 
