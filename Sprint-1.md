@@ -41,7 +41,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ##Reunião com o PO
 ##Burn Down
 
-Clique aqui (https://vitornere.tpondemand.com/restui/board.aspx#page=report/4843670141387925304&appConfig=eyJhY2lkIjoiMTA1MTA5MDU0OEY2QTUyQjlFM0JCODkwRjYwQUVGMEIifQ==) para visualizar o Burn Down da sprint.
+[Clique aqui] (https://vitornere.tpondemand.com/restui/board.aspx#page=report/4843670141387925304&appConfig=eyJhY2lkIjoiMTA1MTA5MDU0OEY2QTUyQjlFM0JCODkwRjYwQUVGMEIifQ==) para visualizar o Burn Down da sprint.
 
 ##Débito Técnico
 
