@@ -43,13 +43,12 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Débito Técnico
 
-| História | Pontuação | Posição Kanban |
-|----------|-----------|----------------|
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
+| História                                                                                                                                               | Pontuação | Posição Kanban |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|----------------|
+| Eu, como usuário desejo visualizar o Tô de Olho no mapa para me informar sobre incidentes próximos                                                     | 5         | Planned        |
+| Eu, como usuário cadastrado desejo informar um incidente para alertar o descarte inapropriado de resíduos                                              | 5         | In Progress    |
+| Eu, como usuário cadastrado desejo informar uma PEV para que os outros usuários saibam onde depositar o seu resíduo                                    | 8         | In progress    |
+| Eu, como desenvolvedor desejo refatorar o código da controller registerSocial para obter melhor desempenho, manutenabilidade e documentação de código. | 2         | In Testing     |
 
 ##Retrospectiva
 
@@ -71,3 +70,4 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 |                                                              | Ter menos dificuldades com o backend            |
 |                                                              | Me adaptar melhor ao ágil                       |
 
+Com o objetivo de atender os itens apresentados no "gostaria" pela equipe, foi definido um horário fixo para as reuniões diárias (Dailys), nas segundas, quartas e sextas o horário definido para a reunião foi ás 21:00, nas quintas 15:45 e nos finais de semanas ás 15:00. Outro item explorada foi aumentar apoio técnico, melhorar a presença em conversas e reuniões, principalmente, nos finais de semana, aumentando assim a participação, esse item foi direcionado com um maior foca para GPP. Além disso, um acompanhamento maior do andamento da sprint pelo Scrum Master e uma modelagem mais amigável para a ferramente de gerenciamento de projeto, Target Process.
