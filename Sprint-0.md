@@ -15,7 +15,7 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de x pontos.
 
 
-| História | Pontuação | Dupla Responsável |
+| Estória | Pontuação | Dupla Responsável |
 |----------|-----------|-------------------|
 
 
