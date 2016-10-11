@@ -46,7 +46,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 * Reputação do Usuário.
 
 ### Remoção de estórias
-* Todas estórias relacionadas a administrador foram removidas, funcionalidades do ator serão disponibilizadas apenas na versão Web.
+* Todas estórias relacionadas ao administrador foram removidas, funcionalidades do ator serão disponibilizadas apenas na versão Web.
 
 ### Decisões técnicas
 * Esqueci/Recuperar senha SOMENTE na Web.
