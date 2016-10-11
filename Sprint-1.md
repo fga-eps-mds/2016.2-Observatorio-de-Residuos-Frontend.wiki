@@ -40,7 +40,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Reunião com o PO
 
-### Novas estórias
+### Novas estórias e critérios de aceitação
 * Integração Web/Mobile (Banco de dados).
 * Validação de alterações - Web autenticação e Mobile pop-up.
 * Reputação do Usuário.
