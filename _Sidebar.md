@@ -66,7 +66,7 @@
 * [[Sprint 6]]
 * [[Sprint 7]]
 * [[Quadro Kanban]]
-* [Quadro Habilidades/Pareamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Quadro-de-Habilidades---Pareamento)
+* [Quadro Habilidades/Pareamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Quadro-de-Habilidades-e-Pareamento)
 * [[EVM]]
 
 ## **Postmortem**
