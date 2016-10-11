@@ -40,12 +40,17 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Reunião com o PO
 
-* Nova Estória de Usuário - Integração Web/Mobile (Banco de dados).
+# Novas estórias
+* Integração Web/Mobile (Banco de dados).
+* Validação de alterações - Web autenticação e Mobile pop-up.
+* Reputação do Usuário.
+
+#Remoção de estórias
+* Todas estórias relacionadas a administrador foram removidas, funcionalidades do ator serão disponibilizadas apenas na versão Web.
+
+# Decisões técnicas
 * Esqueci/Recuperar senha SOMENTE na Web.
 * Padronização de estilo - Designer irá disponibilizar logo, cores e fonte para a equipe.
-* Novas estórias - Validação de alterações - Web autenticação e Mobile pop-up.
-* Nova estória - Reputação do Usuário.
-* Remoção de administrador da versão mobile (Apenas Web).
 * Interface intermediária para seleção das 3 funções principais da aplicação.
 
 ##Burn Down
