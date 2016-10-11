@@ -33,6 +33,8 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 5         |       |        |          |          |         |         |      |        |      |   |
 | stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
 
+##Reunião com o PO
+
 ##Burn Down
 
 ##Débito Técnico
