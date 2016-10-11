@@ -39,7 +39,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Débito Técnico
 
-| História | Pontuação | Posição Kanban |
+| Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
 |          |           |                |
 |          |           |                |
