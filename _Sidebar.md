@@ -56,6 +56,7 @@
 * [[Quinta Reunião de Alinhamento GPP/MDS]]
 
 ## **Release 2**
+* [[Product Backlog]]
 * [[Sprint 0]]
 * [[Sprint 1]]
 * [[Sprint 2]]
@@ -64,7 +65,8 @@
 * [[Sprint 5]]
 * [[Sprint 6]]
 * [[Sprint 7]]
-* [Habilidades/Pareamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Quadro-de-Habilidades---Pareamento)
+* [[Quadro Kanban]]
+* [Quadro Habilidades/Pareamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Quadro-de-Habilidades---Pareamento)
 * [[EVM]]
 
 ## **Postmortem**
