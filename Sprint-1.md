@@ -12,10 +12,10 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 
 ##Estórias
 
-Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de x pontos.
+Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de 23 pontos.
 
 
-| História | Pontuação | Dupla Responsável |
+| Estória | Pontuação | Dupla Responsável |
 |----------|-----------|-------------------|
 |  Eu, como usuário desejo visualizar o Tô de Olho no mapa para me informar sobre incidentes próximos        |    5       |           Cauê e Gustavo          |
 |Eu, como desenvolvedor desejo refatorar o código da controller registerSocial para obter melhor desempenho, manutenabilidade e documentação de código.          |       2    |       Pablo e Luiz              |
@@ -57,7 +57,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ![](http://i.imgur.com/goSCGze.png)
 ##Débito Técnico
 
-| História                                                                                                                                               | Pontuação | Posição Kanban |
+| Estória                                                                                                                                               | Pontuação | Posição Kanban |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|----------------|
 | Eu, como usuário desejo visualizar o Tô de Olho no mapa para me informar sobre incidentes próximos                                                     | 5         | Planned        |
 | Eu, como usuário cadastrado desejo informar um incidente para alertar o descarte inapropriado de resíduos                                              | 5         | In Progress    |
