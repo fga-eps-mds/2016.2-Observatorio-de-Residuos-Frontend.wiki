@@ -47,20 +47,3 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Retrospectiva
 
-| Gostei                                                       | Gostaria                                        |
-|--------------------------------------------------------------|-------------------------------------------------|
-| Especificação de tempos para realização das tarefas (sprint) | Der ter mais auxílio com "MDS"                  |
-| Pesquisas relacionadas ao projeto                            | De parar de negligenciar as Daily               |
-| Aula sobre testes                                            | Maior integração entre GPP e MDS                |
-| "Aprender" algumas coisas do mapa                            | Maior participação de GPP e mais presença       |
-| Produtividade de MDS                                         | Maior organização das reuniões                  |
-| MDS empenhado em completar as USs da sprint                  | Não atrasar o desenvolvimento                   |
-| Avanços no Jasmine                                           | Que todos participassem das aulas (DEV, Testes) |
-| "Alguém de MDS" ainda muito animado                          | Maior cobrança no Kanban                        |
-| "Alguém de GPP" caiu para MDS (Programar)                    | Melhor comunicação                              |
-|                                                              | Parar de jogar jogo viciante                    |
-|                                                              | Target mais intuitivo                           |
-|                                                              | Ser mais ágil                                   |
-|                                                              | Ter mais animo                                  |
-|                                                              | Ter menos dificuldades com o backend            |
-|                                                              | Me adaptar melhor ao ágil                       |
