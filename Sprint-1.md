@@ -43,9 +43,12 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 * Nova Estória de Usuário - Integração Web/Mobile (Banco de dados).
 * Esqueci/Recuperar senha SOMENTE na Web.
 * Padronização de estilo:
+
 - Designer irá disponibilizar logo, cores e fonte para a equipe.
 * Novas estórias - Validação de alterações
+
 - Web autenticação;
+
 - Mobile pop-up.
 * Nova estória - Reputação do Usuário.
 * Remoção de administrador da versão mobile (Apenas Web).
