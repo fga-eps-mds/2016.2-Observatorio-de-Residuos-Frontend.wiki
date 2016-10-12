@@ -31,7 +31,8 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 | | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
 |----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
-| Retrospectiva/Planejamento |      |       |         |         |        |        |     |       |     |  |
+| Retrospectiva |   P   |    P   |      P   |     P    |      P  |  P      |    P |   P    |  P   |P  |
+| Planejamento |     P |     P  |    P     |     P    |     P   |      F  |   P  |     F  |    P | F |
 | stand-up meeting 1         |       |        |          |          |         |         |     |        |     |   |
 | stand-up meeting 2         |      |       |         |         |        |        |     |      |     |  |
 | stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
