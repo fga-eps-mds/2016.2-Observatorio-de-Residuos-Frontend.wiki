@@ -9,8 +9,8 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 | 3     | Luiz         | Gustavo      |
 | 4     | Cauê         | Flávio       |
 
-Scrum Master - Antonio
-PO - Leonardo
+* Scrum Master - Antonio
+* PO - Leonardo
 
 ##Estórias
 
