@@ -4,19 +4,25 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 
 | Dupla | Integrante 1 | Integrante 2 |
 |-------|--------------|--------------|
-| 1     | Antonio      | Amoedo       |
-| 2     | Jeferson     | Pablo        |
-| 3     | Leonardo     | Vitor        |
-| 4     | Luiz         | Gustavo      |
-| 5     | Cauê         | Flávio       |
+| 1     | Jeferson     | Pablo        |
+| 2     | Amoedo       | Vitor        |
+| 3     | Luiz         | Gustavo      |
+| 4     | Cauê         | Flávio       |
+
+Scrum Master - Antonio
+PO - Leonardo
 
 ##Estórias
 
 Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de x pontos.
 
 
-| Estória | Pontuação | Dupla Responsável |
-|----------|-----------|-------------------|
+| Estória                                                                                                                             | Pontuação | Dupla Responsável |
+|-------------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------|
+| Eu, como usuário cadastrado desejo informar uma PEV para que os outros usuários saibam onde depositar o seu resíduo                 | 8         | Luiz e Gustavo    |
+| Eu, como desenvolvedor, desejo implementar a criptografia de senhas de usuário para obter maior nível de segurança para a aplicação | 5         | Amoêdo e Vitor    |
+| Eu como usuário desejo visualizar todas as funcionalidades da aplicação para selecionar a funcionalidade que desejo                 | 3         | Cauê e Flávio     |
+| Eu como desenvolvedor desejo refatorar o login com firebase para adequar o sistema para o login com redes sociais                   | 13        | Pablo e Jefferson |
 
 
 ##Presença
