@@ -9,7 +9,7 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 | 3     |        Jeferson      |       Amoêdo       |
 
 * Scrum Master - Leonardo
-* PO - Amoedo
+* PO - Vitor
 
 
 ##Estórias
