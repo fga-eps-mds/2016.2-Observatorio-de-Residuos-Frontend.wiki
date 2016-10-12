@@ -53,7 +53,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 * Interface intermediária para seleção das 3 funções principais da aplicação.
 
 ##Burn Down
-![](http://i.imgur.com/goSCGze.png)
+
 ##Débito Técnico
 
 | Estória                                                                                                                                               | Pontuação | Posição Kanban |
