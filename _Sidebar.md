@@ -69,6 +69,7 @@
 * [Kanban](https://tauboard.com/v/b47811815442f01539e1240b9b78e0bb)
 * [Dashboard](https://tauboard.com/v/1428f6c22dc6a0414093ee7f910840b5)
 * [Habilidades/Pareamento](https://drive.google.com/open?id=1b-2iI0cAxdfqu05aVFa03mdkzptkIzL-VYGqPe8S9RI)
+* [Timeline](https://tauboard.com/v/aad93c0a3cebeb97f9111d5242623d48)
 * [EVM](https://drive.google.com/open?id=1600BnPwDSzGmkDsMiKpcF9SnKo8ne1Sti1TdVzAIaVA)
 
 ## **Postmortem**
