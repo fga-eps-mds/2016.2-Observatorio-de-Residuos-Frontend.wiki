@@ -1,7 +1,9 @@
 ## Papéis
 Na imagem abaixo, pode-se visualizar os papéis presentes na equipe e suas respectivas responsabilidades. 
 ![](http://i.imgur.com/qsDXk2b.png)
+
 Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
+
 | Papel            | Responsável |
 |------------------|-------------|
 | Scrum Master     | Antonio     |
