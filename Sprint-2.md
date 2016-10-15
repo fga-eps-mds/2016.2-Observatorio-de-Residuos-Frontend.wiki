@@ -59,6 +59,23 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Reunião com o PO
 
+###Decisões Técnicas
+
+* Necessidade de mudança do nome da funcionalidade "Mapa"  
+* Definição de um tutorial estilo "pop-up" para todas as funcionalidades
+* Decisões de design da tela intermediária do aplicativo  
+  
+    >Utilização de uma barra de navegação;  
+    >Tela introdutória no primeiro acesso;  
+    >Iniciar no mapa a partir do segundo acesso;  
+    >Gerar um protótipo para a próxima reunião com o P.O.  
+  
+* Detalhes das marcações criadas  
+  
+    >Não necessitam de título;  
+    >O primeiro detalhe deve ser o tipo do incidente;  
+    >Deve ser recuperado o endereço da marcação (pelo GPS).  
+
 ##Burn Down
 
 ##Débito Técnico
