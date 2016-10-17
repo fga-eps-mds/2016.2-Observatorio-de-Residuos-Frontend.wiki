@@ -69,7 +69,14 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 * Padronização de estilo - Designer irá disponibilizar logo, cores e fonte para a equipe.
 * Interface intermediária para seleção das 3 funções principais da aplicação.
 
-##Burn Down
+##Métricas
+###Burn Down
+
+###Velocity
+
+###GPA
+
+Não obtivemos valores.
 
 ##Débito Técnico
 
