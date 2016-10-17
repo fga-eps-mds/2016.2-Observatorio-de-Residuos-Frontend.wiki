@@ -36,7 +36,6 @@ Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação
 |----------|-----------|-------------------|
 |  Eu, como usuário desejo visualizar o Tô de Olho no mapa para me informar sobre incidentes próximos        |    8       |           Cauê e Gustavo          |
 |Eu, como desenvolvedor desejo refatorar o código da controller registerSocial para obter melhor desempenho, manutenabilidade e documentação de código.          |       5    |       Pablo e Luiz              |
-|    Eu, como usuário cadastrado desejo informar um incidente para alertar o descarte inapropriado de resíduos      |13           |           Cauê e Gustavo          |
 |Eu, como usuário cadastrado desejo informar uma PEV para que os outros usuários saibam onde depositar o seu resíduo          |      8     |       Pablo e Luiz              |
 |    Eu, como desenvolvedor, desejo implementar a criptografia de senhas de usuário para obter maior nível de segurança para a aplicação      |    5       |             Jeferson e Amoêdo         |
 
