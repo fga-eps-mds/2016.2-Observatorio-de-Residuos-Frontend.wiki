@@ -78,6 +78,8 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Burn Down
 
+#Métricas
+
 ##Débito Técnico
 
 | Estória | Pontuação | Posição Kanban |
