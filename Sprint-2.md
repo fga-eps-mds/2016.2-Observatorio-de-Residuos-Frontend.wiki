@@ -56,7 +56,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 3         |     F  |    P    |       P   |      P    |       F  |      F   |      P|    P    |  P    | P  |
 | stand-up meeting 4         |    P   |     P   |   P       |       P   |      P   |     P    |   P   |      F  |   P   | P  |
 | stand-up meeting 5         |    P   |     P   |     P     |      P    |      P   |   P      |   F   |   P     |   P   |  P |
-| stand-up meeting 6         |         P   |     P   |     P     |      P    |      P   |   P      |   F   |   P     |   P   |  P |
+| stand-up meeting 6         |         P   |     P   |     P     |      P    |      P   |   P      |   P   |   P     |   P   |  P |
 
 ##Reunião com o PO
 
