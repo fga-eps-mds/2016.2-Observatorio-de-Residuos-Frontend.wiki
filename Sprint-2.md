@@ -36,11 +36,12 @@ Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação
 
 | Estória                                                                                                                             | Pontuação | Dupla Responsável |
 |-------------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------|
-| Eu, como usuário cadastrado desejo informar uma PEV para que os outros usuários saibam onde depositar o seu resíduo                 | 8         | Luiz e Gustavo    |
-| Eu, como desenvolvedor, desejo implementar a criptografia de senhas de usuário para obter maior nível de segurança para a aplicação | 5         | Amoêdo e Vitor    |
+| Eu, como usuário cadastrado desejo informar uma PEV para que os outros usuários saibam onde depositar o seu resíduo                 | 8*         | Luiz e Gustavo    |
+| Eu, como desenvolvedor, desejo implementar a criptografia de senhas de usuário para obter maior nível de segurança para a aplicação | 5*         | Amoêdo e Vitor    |
 | Eu como usuário desejo visualizar todas as funcionalidades da aplicação para selecionar a funcionalidade que desejo                 | 3         | Cauê e Flávio     |
 | Eu como desenvolvedor desejo refatorar o login com firebase para adequar o sistema para o login com redes sociais                   | 13        | Pablo e Jefferson |
 
+*Débitos
 
 ##Presença
 
