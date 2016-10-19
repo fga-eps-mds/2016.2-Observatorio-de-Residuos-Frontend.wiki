@@ -63,7 +63,6 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###Decisões Técnicas
 
 * Necessidade de mudança do nome da funcionalidade "Mapa"  
-* Definição de um tutorial estilo "pop-up" para todas as funcionalidades
 * Decisões de design da tela intermediária do aplicativo  
   
     >Utilização de uma barra de navegação;  
