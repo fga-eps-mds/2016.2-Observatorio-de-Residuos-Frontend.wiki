@@ -29,7 +29,7 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 
 ##Estórias
 
-Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de 39 pontos.
+Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de 26 pontos.
 
 
 | Estória | Pontuação | Dupla Responsável |
