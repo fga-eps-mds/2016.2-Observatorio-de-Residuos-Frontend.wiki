@@ -91,6 +91,30 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 |     Eu como usuário desejo visualizar todas as funcionalidades da aplicação para selecionar a funcionalidade que desejo     |      3     |          In Progress     |
 |Eu, como usuário desejo visualizar Incidentes no mapa para me informar sobre incidentes próximos	|8	|Planned|
 
-
 ##Retrospectiva
 
+| Gostei                                                                | Gostaria                                                     |
+|-----------------------------------------------------------------------|--------------------------------------------------------------|
+| Hangouts bem sucedidos                                                | Mais slackbot, menos geekbot                                 |
+| Trabalhos da sprint bem sucedidos                                     | Que o trabalho não fosse deixado para domingo                |
+| De ver todo mundo empenhado                                           | Que certas pessoas tivessem mais commits                     |
+| Da iteração do grupo                                                  | Mais felicidade                                              |
+| De aprender Jasmine                                                   | De ser o amoedo                                              |
+| De terminar minha US                                                  | De matar o slackbot                                          |
+| GPP muito mais participativo                                          | De estar de férias                                           |
+| Várias pessoas usaram Jasmine                                         | Que as pessoas olhassem os critérios de aceitação            |
+| Velocity bom                                                          | De ter critérios de aceitação melhor definidos.              |
+| Slackbot                                                              | Que as atividades fossem terminadas na segunda antes das 0h. |
+| Daylies com o Geekbot, as respostas de certas pessoas são fantásticas | Que os jogos realmente parassem de influenciar o DEV.        |
+| Do desempenho do grupo                                                | De melhorar a daily.                                         |
+| Da iteração do grupo                                                  | Pessoal começar a fazer as coisas mais cedo.                 |
+| De ter ficado mais animado                                            | Não deixar as coisas para última hora.                       |
+| Pessoal mais integrado                                                | Parar de sumir, comos um time.                               |
+| Slack ta bem mais agitado, o que facilita a comunicação               | Continuar os pareamento constante.                           |
+| Integração do time                                                    | O Geekbot precisa melhorar                                   |
+| Melhor controle e planejamento                                        | Pontualidade dos integrantes.                                |
+| Estar indo bem com testes com ionic                                   |                                                              |
+| A comunicação do time melhorou                                        |                                                              |
+| A equipe aparenta está mais empenhada                                 |                                                              |
+| As histórias começaram a sair                                         |                                                              |
+| Fazer testes é legal                                                  |                                                              |
