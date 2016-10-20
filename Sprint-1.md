@@ -71,12 +71,12 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Métricas
 ###Burn Down
-
+![](http://i.imgur.com/tCLcqby.png)
 ###Velocity
-
+![](http://i.imgur.com/WOPvJTP.png)
 ###GPA
 
-Não obtivemos valores.
+Não obtivemos valores devido a problemas com o code climate.
 
 ##Débito Técnico
 
