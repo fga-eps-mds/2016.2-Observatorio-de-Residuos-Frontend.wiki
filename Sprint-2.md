@@ -76,9 +76,13 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
     >O primeiro detalhe deve ser o tipo do incidente;  
     >Deve ser recuperado o endereço da marcação (pelo GPS).  
 
-##Burn Down
-
 ##Métricas
+
+###Burn Down
+![](http://i.imgur.com/fkTtZGH.png)
+###Velocity
+![](http://i.imgur.com/joQ2pEZ.png)
+###GPA
 
 ##Débito Técnico
 
