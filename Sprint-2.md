@@ -85,6 +85,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
 |     Eu como usuário desejo visualizar todas as funcionalidades da aplicação para selecionar a funcionalidade que desejo     |      3     |          In Progress     |
+|Eu, como usuário desejo visualizar Incidentes no mapa para me informar sobre incidentes próximos	|8	|Planned|
 
 
 ##Retrospectiva
