@@ -35,11 +35,12 @@ Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação
 
 | Estória | Pontuação | Dupla Responsável |
 |----------|-----------|-------------------|
-|Eu como usuário desejo visualizar todas as funcionalidades da aplicação para selecionar a funcionalidade que desejo|	3	| Amoedo e Leonardo |
+|Eu como usuário desejo visualizar todas as funcionalidades da aplicação para selecionar a funcionalidade que desejo|	3*	| Amoedo e Leonardo |
 |Eu, como usuário desejo visualizar Incidentes no mapa para me informar sobre incidentes próximos	|8	|Cauê e Luiz|
 |Eu, como usuário cadastrado desejo editar uma PEV para corrigir informações errôneas ou atualizar status|3|Pablo e Flávio|
 |Eu, como usuário desejo visualizar PEVs no mapa para me informar sobre PEVs próximos|8|Gustavo e Jeferson|
 
+*Débito técnico
 ##Presença
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
@@ -61,13 +62,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Débito Técnico
 
-| Estória | Pontuação | Posição Kanban |
-|----------|-----------|----------------|
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
+Não houve.
 
 ##Retrospectiva
 
