@@ -79,7 +79,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ##Métricas
 
 ###Burn Down
-![](http://i.imgur.com/zQ1ykmj.png)
+![](http://i.imgur.com/cYL85ON.png)
 ###Velocity
 ![](http://i.imgur.com/joQ2pEZ.png)
 ###GPA
