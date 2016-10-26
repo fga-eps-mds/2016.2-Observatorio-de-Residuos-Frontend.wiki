@@ -66,7 +66,6 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ![](http://i.imgur.com/dGK608N.png)
 ###GPA
 
-Não houve.
-
 ##Retrospectiva
 
+Será adicionado dia 31/10, mas já encontra-se disponível no quadro no mocap.
