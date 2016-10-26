@@ -58,9 +58,13 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Reunião com o PO
 
-##Burn Down
+##Métricas
 
-##Débito Técnico
+###Burn Down
+![](http://i.imgur.com/joQ2pEZ.png)
+###Velocity
+![](http://i.imgur.com/dGK608N.png)
+###GPA
 
 Não houve.
 
