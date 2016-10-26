@@ -46,14 +46,14 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 | | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
 |----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
-| Retrospectiva |      |       |         |         |        |        |     |       |     |  |
-| Planejamento |      |       |         |         |        |        |     |       |     |  |
-| stand-up meeting 1         |       |        |          |          |         |         |     |        |     |   |
-| stand-up meeting 2         |      |       |         |         |        |        |     |      |     |  |
-| stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 4         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 5         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
+| Retrospectiva |       P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
+| Planejamento |       P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
+| stand-up meeting 1          |P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
+| stand-up meeting 2         |   P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
+| stand-up meeting 3         |     P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
+| stand-up meeting 4         |    P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
+| stand-up meeting 5         |   P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
+| stand-up meeting 6         |    P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
 
 ##Reunião com o PO
 
