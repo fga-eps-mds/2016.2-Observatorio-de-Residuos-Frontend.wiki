@@ -8,14 +8,14 @@ Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 |------------------|-------------|
 | Scrum Master     | Vitor     |
 | Product Owner    | Antonio    |
-| Project Tracker  | Amoêdo      |
-| Developer 1      | Leonardo       |
-| Developer 2      | Flávio      |
-| Developer 3      | Luiz        |
-| Developer 4      | Jefferson   |
-| Developer 5      | Pablo       |
-| Developer 6      | Cauê        |
-| Developer 7      | Gustavo     |
+| Developer 1/Project Tracker  | Amoêdo      |
+| Developer 2      | Leonardo       |
+| Developer 3      | Flávio      |
+| Developer 4      | Luiz        |
+| Developer 5      | Jefferson   |
+| Developer 6      | Pablo       |
+| Developer 7      | Cauê        |
+| Developer 8      | Gustavo     |
 
 ##Pareamento
 
