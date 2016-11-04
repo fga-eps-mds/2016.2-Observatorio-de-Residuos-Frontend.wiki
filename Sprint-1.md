@@ -74,8 +74,11 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###Velocity
 ![](http://i.imgur.com/WOPvJTP.png)
 ###GPA
-
-Não obtivemos valores devido a problemas com o code climate.
+![](http://i.imgur.com/z3tAChX.png)
+###Coverage Ruby
+![](http://i.imgur.com/2o5bBuT.png)
+###Coverage JavaScript
+![](http://i.imgur.com/hEegFMU.png)
 
 ##Débito Técnico
 
