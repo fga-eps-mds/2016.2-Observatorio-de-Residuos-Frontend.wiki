@@ -64,11 +64,7 @@ Não houve devido a semana universitária.
 
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
+| Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web                                            | 5         | to do     |
 
 ##Retrospectiva
 
