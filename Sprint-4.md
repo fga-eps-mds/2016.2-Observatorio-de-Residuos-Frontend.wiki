@@ -23,36 +23,40 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 
 | Dupla | Integrante 1 | Integrante 2 |
 |-------|--------------|--------------|
-| 1     |     |       |
-| 2     |     |         |
-| 3     |     |         |
-| 4     |         |    |
-| 5     |          |      |
+| 1     |  Amoêdo   |  Antonio     |
+| 2     |   Pablo  |      Gustavo   |
+| 3     |  Cauê   |     Jeferson    |
+| 4     |     Luiz    |  Vitor  |
 
 ##Estórias
 
-Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de x pontos.
+Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de 24 pontos.
 
-
-| Estória | Pontuação | Dupla Responsável |
-|----------|-----------|-------------------|
+| Estória                                                                                                                         | Pontuação | Dupla Responsável |
+|---------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------|
+| Eu, como usuário gostaria de ver os detalhes de uma marcação para saber o conteúdo dela                                         | 3         | Antonio e Amoedo  |
+| Eu, como usuário gostaria de ter uma introdução ao aplicativo de como utilizar para ter o entendimento sobre as funcionalidades | 3         | Cauê e Jeferson   |
+| Eu como desenvolvedor desejo integrar o banco de dados da aplicação mobile com a aplicação web para unificar as aplicações      | 13        | Pablo e Gustavo   |
+| Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web                                            | 5         | Vitor e Luiz      |
 
 
 ##Presença
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
-| | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
-|----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
-| Retrospectiva/Planejamento |      |       |         |         |        |        |     |       |     |  |
-| stand-up meeting 1         |       |        |          |          |         |         |     |        |     |   |
-| stand-up meeting 2         |      |       |         |         |        |        |     |      |     |  |
-| stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 4         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 5         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
+|                            | Vitor | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê |
+|----------------------------|-------|-------|--------|----------|----------|---------|---------|------|--------|------|
+| Retrospectiva/Planejamento | P     | P     | P      | P        | P        | P       | P       | P    | P      | P    |
+| stand-up meeting 1         | -     | -     | -      | -        | -        | -       | -       | -    | -      | -    |
+| stand-up meeting 2         | P     | P     | P      | F        | P        | P       | P       | P    | P      | P    |
+| stand-up meeting 3         | P     | P     | F      | F        | P        | P       | F       | P    | P      | P    |
+| stand-up meeting 4         | F     | P     | P      | P        | P        | P       | P       | P    | P      | P    |
+| stand-up meeting 5         | F     | P     | P      | P        | F        | P       | F       | P    | P      | P    |
+| stand-up meeting 6         | F     | P     | P      | P        | P        | P       | P       | P    | P      | P    |
 
 ##Reunião com o PO
+
+Não houve devido a semana universitária.
 
 ##Burn Down
 
