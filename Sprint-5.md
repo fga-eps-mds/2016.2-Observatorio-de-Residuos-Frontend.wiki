@@ -33,24 +33,28 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 
 Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de x pontos.
 
+| Estória                                                                                                       | Pontuação | Dupla Responsável |
+|---------------------------------------------------------------------------------------------------------------|-----------|-------------------|
+| Eu, como usuário cadastrado desejo editar um incidente para corrigir informações errôneas ou atualizar status |  3        | Flávio e Gustavo  |
+| Eu, como usuário cadastro desejo editar meu próprio cadastro para atualizar minhas informações no aplicativo  | 3         | Cauê e Pablo      |
+| Eu, como usuário cadastro desejo excluir meu próprio cadastro para deletar minha inscrição do aplicativo      | 2         | Lucas e Vitor     |
+| Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web                          | 5*        | Jeferson e Luiz   |
 
-| Estória | Pontuação | Dupla Responsável |
-|----------|-----------|-------------------|
-
+*Débito técnico
 
 ##Presença
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
-| | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
-|----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
-| Retrospectiva/Planejamento |      |       |         |         |        |        |     |       |     |  |
-| stand-up meeting 1         |       |        |          |          |         |         |     |        |     |   |
-| stand-up meeting 2         |      |       |         |         |        |        |     |      |     |  |
-| stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 4         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 5         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
+|                            | Vitor | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê |
+|----------------------------|-------|-------|--------|----------|----------|---------|---------|------|--------|------|
+| Retrospectiva/Planejamento | P     | P     | F      | F        | P        | P       | P       | P    | P      | P    |
+| stand-up meeting 1         | F     | P     | P      | F        | F        | P       | P       | F    | P      | P    |
+| stand-up meeting 2         | F     | P     | P      | F        | F        | P       | P       | P    | P      | P    |
+| stand-up meeting 3         |       |       |        |          |          |         |         |      |        |      |
+| stand-up meeting 4         |       |       |        |          |          |         |         |      |        |      |
+| stand-up meeting 5         |       |       |        |          |          |         |         |      |        |      |
+| stand-up meeting 6         |       |       |        |          |          |         |         |      |        |      |
 
 ##Reunião com o PO
 
