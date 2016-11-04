@@ -58,9 +58,14 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 Não houve devido a semana universitária.
 
-##Burn Down
+##Métricas
 
-##Débito Técnico
+###Burn Down
+![](http://i.imgur.com/yrUPnz9.png)
+###Velocity
+![](http://i.imgur.com/LNAqpcQ.png)
+###GPA
+
 
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
