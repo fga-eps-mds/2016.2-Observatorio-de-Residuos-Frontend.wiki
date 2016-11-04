@@ -66,7 +66,7 @@ Não houve devido a semana universitária.
 ![](http://i.imgur.com/LNAqpcQ.png)
 ###GPA
 
-
+##Débito Técnico
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
 | Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web                                            | 5         | to do     |
