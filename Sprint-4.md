@@ -73,3 +73,19 @@ Não houve devido a semana universitária.
 
 ##Retrospectiva
 
+| Gostei                                                                         | Gostaria                                            |
+|--------------------------------------------------------------------------------|-----------------------------------------------------|
+| De ter aprendido umas manhas para debugar o frontend                           | Que a semana universitário tivesse rendido mais     |
+| De adaptar o banco de dados                                                    | De perder meu bloqueio com o frontend               |
+| Da comunicação do time                                                         | De não perder 1 semana só com PIBIC                 |
+| De dar commit no meio do mato                                                  | Que o banco de dados da versão web fosse melhor     |
+| Da ajuda do amoedo                                                             | Que a chuva não fizesse minha net para de funcionar |
+| Da semana universitária                                                        | Que o Amoedo não sumisse                            |
+| De ter feriado essa semana                                                     | Que as US tivessem um ordem                         |
+| Da equipe ser dinâmica                                                         | Ter entendido o agile EVM 100%                      |
+| Da comunicação boa                                                             | Que essa sprint tivesse sido melhor elaborada       |
+| De ter amendoim e jujuba na reunião                                            | Que não tivesse semana universitária                
+| Da facilidade da troca para o MySQL                                            |                                                     
+| Do Hangout até na chacará                                                      |                                                     
+| Que aprendi banco suficiente parar ver que o banco da verão web não estava bom |                                                     
+| De trabalho como P.O.                                                          |                                                     
