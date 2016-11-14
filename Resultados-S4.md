@@ -14,17 +14,14 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
 
 ###2.Burn Down
+![](http://i.imgur.com/OGLRoqC.jpg)
 ###3.Velocity
+![](http://i.imgur.com/Hv7Ww26.jpg)
 ###4.Débito Técnico
 
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
-
+|    Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web      |        5   |           Planned     |
 
 ###5.EVM Agile
 ![](http://i.imgur.com/LzPckNK.jpg)
