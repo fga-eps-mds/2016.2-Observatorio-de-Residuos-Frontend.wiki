@@ -26,9 +26,24 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | Eu, como usuário cadastrado desejo informar uma PEV para que os outros usuários saibam onde depositar o seu resíduo                                    | 8         | In progress    |
 |Eu, como desenvolvedor, desejo implementar a criptografia de senhas de usuário para obter maior nível de segurança para a aplicação| 5| In Testing|
 
+###5.EVM Agile
+![](http://i.imgur.com/Yhqgv21.jpg)
+| -   | Sprint 1   |
+|-----|------------|
+| RPC | 5          |
+| APC | 5.88%      |
+| PPC | 30.59%     |
+| AC  | $781.96    |
+| PV  | $4,066.18  |
+| EV  | $781.96    |
+| CV  | $0.00      |
+| SV  | -$3,284.22 |
+| SPI | 0.192      |
+| CPI | 1.000      |
+
 **Análise Scrum Master:**
 
-###5.Retrospectiva
+###6.Retrospectiva
 
 | Gostei                                                       | Gostaria                                        |
 |--------------------------------------------------------------|-------------------------------------------------|
