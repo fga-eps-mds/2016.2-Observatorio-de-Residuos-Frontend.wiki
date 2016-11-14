@@ -58,19 +58,19 @@
 ## **Release 2**
 
 * [[Sprint 1]]
-   * [[Resultados]]
+   * [[Resultados S1]]
 * [[Sprint 2]]
-   * [[Resultados]]
+   * [[Resultados S2]]
 * [[Sprint 3]]
-   * [[Resultados]]
+   * [[Resultados S3]]
 * [[Sprint 4]]
-   * [[Resultados]]
+   * [[Resultados S4]]
 * [[Sprint 5]]
-   * [[Resultados]]
+   * [[Resultados S5]]
 * [[Sprint 6]]
-   * [[Resultados]]
+   * [[Resultados S6]]
 * [[Sprint 7]]
-   * [[Resultados]]
+   * [[Resultados S7]]
 * [Product Backlog](https://tauboard.com/v/07ca61c3beb15beb4254d350f2b5481d)
 * [Kanban](https://tauboard.com/v/b47811815442f01539e1240b9b78e0bb)
 * [Dashboard](https://tauboard.com/v/1428f6c22dc6a0414093ee7f910840b5)
