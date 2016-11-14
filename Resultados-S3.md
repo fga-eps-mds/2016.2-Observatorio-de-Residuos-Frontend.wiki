@@ -30,7 +30,7 @@ Será adicionado em breve.
 ##Métricas Produto
 
 ###1.GPA Front-End
-![](http://i.imgur.com/dN7Jq5b.png)
+![](http://i.imgur.com/J8hr3vb.png)
 ###2.GPA Back-End
 ![](http://i.imgur.com/r7HiaRy.png)
 ###3.Covrage Back-end
