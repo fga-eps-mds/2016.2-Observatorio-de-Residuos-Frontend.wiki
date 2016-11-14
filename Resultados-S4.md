@@ -55,3 +55,5 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 **Análise Scrum Master e Tracker:**
 ##Relatório - Reunião com PO
+
+Não houve devido a semana universitária, todos os esclarecimentos e priorizações foram adiantadas na reunião da semana anterior, uma vez que já era sabido da impossibilidade de encontro.
