@@ -25,10 +25,25 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 |     Eu como usuário desejo visualizar todas as funcionalidades da aplicação para selecionar a funcionalidade que desejo     |      3     |          In Progress     |
 |Eu, como usuário desejo visualizar Incidentes no mapa para me informar sobre incidentes próximos	|8	|Planned|
 
+###5.EVM Agile
+![](http://i.imgur.com/UJdhrwq.jpg)
 
+| -   | Sprint 2  |
+|-----|-----------|
+| RPC | 31        |
+| APC | 30.59%    |
+| PPC | 18.82%    |
+| AC  | $4,848.14 |
+| PV  | $2,502.26 |
+| EV  | $4,066.18 |
+| CV  | -$781.96  |
+| SV  | $1,563.92 |
+| SPI | 0.738     |
+| CPI | 1.000     |
 **Análise Scrum Master:**
 
-##5.Retrospectiva
+###6.Retrospectiva
+
 
 | Gostei                                                                | Gostaria                                                     |
 |-----------------------------------------------------------------------|--------------------------------------------------------------|
