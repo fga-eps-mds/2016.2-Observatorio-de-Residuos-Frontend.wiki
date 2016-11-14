@@ -1,5 +1,5 @@
 ##Métricas Time
-###Participação em Reuniões
+###1. Participação em Reuniões
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
@@ -13,12 +13,12 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 5         |    -   |   -     |      -    |       -   |      -   |     -    |   -   |    -   |    -  |   |
 | stand-up meeting 6         |    P   |     P   |    P      |     P     |     P    |     P    |   P   |    P    |    P  | P  |
 
-###Burn Down
+###2. Burn Down
 ![](http://i.imgur.com/ZrefO0B.png)
-###Velocity
+###3. Velocity
 ![](http://i.imgur.com/WOPvJTP.png)
 
-##Débito Técnico
+###4. Débito Técnico
 
 | Estória                                                                                                                                               | Pontuação | Posição Kanban |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|----------------|
@@ -28,7 +28,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 **Análise Scrum Master:**
 
-##Retrospectiva
+###Retrospectiva
 
 | Gostei                                                       | Gostaria                                        |
 |--------------------------------------------------------------|-------------------------------------------------|
@@ -52,11 +52,11 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Métricas Produto
 
-###GPA
+###1. GPA
 ![](http://i.imgur.com/z3tAChX.png)
-###Coverage Ruby
+###2. Coverage Ruby
 ![](http://i.imgur.com/2o5bBuT.png)
-###Coverage JavaScript
+###3. Coverage JavaScript
 ![](http://i.imgur.com/hEegFMU.png)
 **Análise Scrum Master e Tracker:**
 
