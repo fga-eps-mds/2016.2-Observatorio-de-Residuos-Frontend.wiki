@@ -1,10 +1,10 @@
-**Período:** xx/xx/xxxx a xx/xx/xxxx (Uma semana)
+**Período:** 18-Out — 24-Out (Uma semana)
 
-**Pontos Planejados**: xx
+**Pontos Planejados**: 11
 
-**Pontos Adicionados**: xx
+**Pontos Adicionados**: 00
 
-**Pontos Totais**: xx
+**Pontos Totais**: 11
 
 ## Papéis
 Na imagem abaixo, pode-se visualizar os papéis presentes na equipe e suas respectivas responsabilidades. 
@@ -49,46 +49,3 @@ Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação
 |Eu, como usuário desejo visualizar PEVs no mapa para me informar sobre PEVs próximos|8|Gustavo e Jeferson|
 
 *Débito técnico
-##Presença
-
-Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
-
-| | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
-|----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
-| Retrospectiva |       P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
-| Planejamento |       P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
-| stand-up meeting 1          |P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
-| stand-up meeting 2         |   P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
-| stand-up meeting 3         |     P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
-| stand-up meeting 4         |    P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
-| stand-up meeting 5         |   P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
-| stand-up meeting 6         |    P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
-
-##Reunião com o PO
-
-* Idéias para tornar aplicação mais intuitiva: 
-  
-    >**Tutorial inicial;**  
-    >Pop-up.  
-
-* Nomenclatura das funcionalidades: 
-  
-    >'P.E.Vs' não muda; 
-    >'Incidentes' pode ser alterado (Buscar alternativas) - Primeiras ideias: Lixo encontrado e lixo point.
-
-* Prioridades para próxima Sprint:
-  
-    >Intuição;  
-    >Integração do Banco de dados.  
-
-##Métricas
-
-###Burn Down
-![](http://i.imgur.com/Hu49Wrl.png)
-###Velocity
-![](http://i.imgur.com/RWgbftZ.png)
-###GPA
-
-##Retrospectiva
-
-Será adicionado dia 31/10, mas já encontra-se disponível no quadro no mocap.
