@@ -1,3 +1,11 @@
+**Período:** xx/xx/xxxx a xx/xx/xxxx (Uma semana)
+
+**Pontos Planejados**: xx
+
+**Pontos Adicionados**: xx
+
+**Pontos Totais**: xx
+
 ##Pareamento
 
 Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é importante ressaltar que isso não impende que haja o pareamento com outros integrantes na mesma sprint, mas para tal é necessário uma prévia negociação, além disso, todo o pareamente feito deve ser registrado na [planilha de habilidades/pareamente](https://drive.google.com/open?id=1b-2iI0cAxdfqu05aVFa03mdkzptkIzL-VYGqPe8S9RI), cada planilha representa uma sprint.
