@@ -1,5 +1,3 @@
-**_Sprint_ 1**
-
 **Período:** xx/xx/xxxx a xx/xx/xxxx (Uma semana)
 
 **Pontos Planejados**: 26
