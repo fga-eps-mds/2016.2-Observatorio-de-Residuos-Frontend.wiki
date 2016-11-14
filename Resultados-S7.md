@@ -33,13 +33,13 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 **Análise Scrum Master:**
 ##Métricas Produto
 ###1. GPA Back-end
-![](http://i.imgur.com/dJ4bwke.png)
+![]()
 ###2. GPA Front-end
-![](http://i.imgur.com/DprClAi.png)
+![]()
 ###3. Coverage Back-end
-![](http://i.imgur.com/2EhGruD.png)
+![]()
 ###4. Coverage Front-end
-![](http://i.imgur.com/dhOQztz.png)
+![]()
 
 **Análise Scrum Master e Tracker:**
 ##Relatório - Reunião com PO
