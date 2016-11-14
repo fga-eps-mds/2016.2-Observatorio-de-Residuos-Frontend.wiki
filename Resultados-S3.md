@@ -21,8 +21,26 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ###4.Débito Técnico
 
+###5.EVM Agile
+
+![](http://i.imgur.com/R1uMCgf.jpg)
+
+| -   | Sprint 3   |
+|-----|------------|
+| RPC | 53         |
+| APC | 25.88%     |
+| PPC | 12.94%     |
+| AC  | $8,288.75  |
+| PV  | $1,720.31  |
+| EV  | $3,440.61  |
+| CV  | -$4,848.14 |
+| SV  | $1,720.31  |
+| SPI | 1.000      |
+| CPI | 1.000      |
+
 **Análise Scrum Master:**
-##5. Retrospectiva
+
+###6.Retrospectiva
 
 Será adicionado em breve.
 
