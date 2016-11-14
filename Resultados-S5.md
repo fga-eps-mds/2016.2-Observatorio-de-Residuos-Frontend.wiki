@@ -24,8 +24,24 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 |      Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web    |      5     |    In Progress            |
 
 
+###5.EVM Agile
+![](http://i.imgur.com/cDqqYrm.jpg)
+
+| -   | Sprint 5    |
+|-----|-------------|
+| RPC | 78          |
+| APC | 7.06%       |
+| PPC | 9.41%       |
+| AC  | $12,198.54  |
+| PV  | $1,251.13   |
+| EV  | $938.35     |
+| CV  | -$11,260.19 |
+| SV  | -$312.78    |
+| SPI | 0.918       |
+| CPI | 1.000       |
 **Análise Scrum Master:**
-###5.Retrospectiva
+
+###6.Retrospectiva
 
 
 **Análise Scrum Master:**
