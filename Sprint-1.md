@@ -1,4 +1,4 @@
-**Período:** xx/xx/xxxx a xx/xx/xxxx (Uma semana)
+**Período:** 4-Out — 10-Out (Uma semana)
 
 **Pontos Planejados**: 26
 
