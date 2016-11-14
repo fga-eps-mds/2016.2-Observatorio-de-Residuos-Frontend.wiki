@@ -26,9 +26,24 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 |          |           |                |
 
 
-**Análise Scrum Master:**
-###5.Retrospectiva
+###5.EVM Agile
+![](http://i.imgur.com/LzPckNK.jpg)
 
+| -   | Sprint 4   |
+|-----|------------|
+| RPC | 72         |
+| APC | 22.35%     |
+| PPC | 28.24%     |
+| AC  | $11,260.19 |
+| PV  | $3,753.40  |
+| EV  | $2,971.44  |
+| CV  | -$8,288.75 |
+| SV  | -$781.96   |
+| SPI | 0.935      |
+| CPI | 1.000      |
+**Análise Scrum Master:**
+
+###6.Retrospectiva
 
 **Análise Scrum Master:**
 ##Métricas Produto
