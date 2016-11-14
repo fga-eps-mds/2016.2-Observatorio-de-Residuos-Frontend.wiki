@@ -40,4 +40,4 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Retrospectiva
 
-Será adicionado dia 31/10, mas já encontra-se disponível no quadro no mocap.
+Será adicionado dia 15/11, mas já encontra-se disponível no quadro no mocap.
