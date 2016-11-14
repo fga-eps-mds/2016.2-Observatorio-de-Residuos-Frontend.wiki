@@ -1,5 +1,5 @@
-##Presença
-
+##Métricas Time
+###1. Participação em Reuniões
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
 |                            | Vitor | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê |
@@ -12,11 +12,9 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 5         |       |       |        |          |          |         |         |      |        |      |
 | stand-up meeting 6         |       |       |        |          |          |         |         |      |        |      |
 
-##Reunião com o PO
-
-##Burn Down
-
-##Débito Técnico
+###2.Burn Down
+###3.Velocity
+###4.Débito Técnico
 
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
@@ -26,4 +24,21 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 |          |           |                |
 |          |           |                |
 
-##Retrospectiva
+
+**Análise Scrum Master:**
+###5.Retrospectiva
+
+
+**Análise Scrum Master:**
+##Métricas Produto
+###1. GPA Back-end
+![](http://i.imgur.com/dJ4bwke.png)
+###2. GPA Front-end
+![](http://i.imgur.com/DprClAi.png)
+###3. Coverage Back-end
+![](http://i.imgur.com/2EhGruD.png)
+###4. Coverage Front-end
+![](http://i.imgur.com/dhOQztz.png)
+
+**Análise Scrum Master e Tracker:**
+##Relatório - Reunião com PO
