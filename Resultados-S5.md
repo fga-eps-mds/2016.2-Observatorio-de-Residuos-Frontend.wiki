@@ -20,11 +20,8 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
-|          |           |                |
+|      Eu, como usuário cadastro desejo excluir meu próprio cadastro para deletar minha inscrição do aplicativo    |    2       |     Planned           |
+|      Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web    |      5     |    In Progress            |
 
 
 **Análise Scrum Master:**
