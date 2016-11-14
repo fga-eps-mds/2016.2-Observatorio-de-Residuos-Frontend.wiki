@@ -1,4 +1,5 @@
-##Presença
+##Métricas Time
+###1. Participação em Reuniões
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
@@ -13,47 +14,21 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 5         |    P   |     P   |     P     |      P    |      P   |   P      |   F   |   P     |   P   |  P |
 | stand-up meeting 6         |         P   |     P   |     P     |      P    |      P   |   P      |   P   |   P     |   P   |  P |
 
-##Reunião com o PO
-
-###Decisões Técnicas
-
-* Necessidade de mudança do nome da funcionalidade "Mapa"  
-* Decisões de design da tela intermediária do aplicativo  
-  
-    >Utilização de uma barra de navegação;  
-    >Tela introdutória no primeiro acesso;  
-    >Iniciar no mapa a partir do segundo acesso;  
-    >Gerar um protótipo para a próxima reunião com o P.O.  
-  
-* Detalhes das marcações criadas  
-  
-    >Não necessitam de título;  
-    >O primeiro detalhe deve ser o tipo do incidente;  
-    >Deve ser recuperado o endereço da marcação (pelo GPS).  
-
-##Métricas
-
-###Burn Down
+###2.Burn Down
 ![](http://i.imgur.com/cYL85ON.png)
-###Velocity
+###3.Velocity
 ![](http://i.imgur.com/joQ2pEZ.png)
-###GPA Front-End
-![](http://i.imgur.com/dN7Jq5b.png)
-###GPA Back-End
-![](http://i.imgur.com/XEfoWHk.png)
-###Coverage Front-End
-![](http://i.imgur.com/slSUPOp.png)
-###Coverage Back-End
-![](http://i.imgur.com/cPU7TO5.png)
-
-##Débito Técnico
+##4.Débito Técnico
 
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
 |     Eu como usuário desejo visualizar todas as funcionalidades da aplicação para selecionar a funcionalidade que desejo     |      3     |          In Progress     |
 |Eu, como usuário desejo visualizar Incidentes no mapa para me informar sobre incidentes próximos	|8	|Planned|
 
-##Retrospectiva
+
+**Análise Scrum Master:**
+
+##5.Retrospectiva
 
 | Gostei                                                                | Gostaria                                                     |
 |-----------------------------------------------------------------------|--------------------------------------------------------------|
@@ -80,3 +55,35 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | A equipe aparenta está mais empenhada                                 |                                                              |
 | As histórias começaram a sair                                         |                                                              |
 | Fazer testes é legal                                                  |                                                              |
+
+**Análise Scrum Master:**
+
+##Métricas Produto
+###1.GPA Front-End
+![](http://i.imgur.com/dN7Jq5b.png)
+###2.GPA Back-End
+![](http://i.imgur.com/XEfoWHk.png)
+###3.Coverage Front-End
+![](http://i.imgur.com/slSUPOp.png)
+###4.Coverage Back-End
+![](http://i.imgur.com/cPU7TO5.png)
+
+**Análise Scrum Master e Tracker:**
+
+##Relatório - Reunião com PO
+
+###Decisões Técnicas
+
+* Necessidade de mudança do nome da funcionalidade "Mapa"  
+* Decisões de design da tela intermediária do aplicativo  
+  
+    >Utilização de uma barra de navegação;  
+    >Tela introdutória no primeiro acesso;  
+    >Iniciar no mapa a partir do segundo acesso;  
+    >Gerar um protótipo para a próxima reunião com o P.O.  
+  
+* Detalhes das marcações criadas  
+  
+    >Não necessitam de título;  
+    >O primeiro detalhe deve ser o tipo do incidente;  
+    >Deve ser recuperado o endereço da marcação (pelo GPS).  
