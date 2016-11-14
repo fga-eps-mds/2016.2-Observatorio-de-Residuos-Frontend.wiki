@@ -1,10 +1,10 @@
-**Período:** xx/xx/xxxx a xx/xx/xxxx (Uma semana)
+**Período:** 25-Out — 31-Out (Uma semana)
 
-**Pontos Planejados**: xx
+**Pontos Planejados**: 24
 
-**Pontos Adicionados**: xx
+**Pontos Adicionados**: 00
 
-**Pontos Totais**: xx
+**Pontos Totais**: 24
 
 ## Papéis
 Na imagem abaixo, pode-se visualizar os papéis presentes na equipe e suas respectivas responsabilidades. 
