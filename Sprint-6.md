@@ -49,4 +49,4 @@ Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação
 | Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web                                      | 5*        | Pablo e Luiz      |
 | Eu, como usuário cadastro desejo excluir meu próprio cadastro para deletar minha inscrição do aplicativo                  | 2*        | Amoêdo e Leonardo |
 
-
+* Débito Técnico
