@@ -1,3 +1,13 @@
+**_Sprint_ 1**
+
+*Período**: xx/xx/xxxx a xx/xx/xxxx (Uma semana)
+
+**Pontos Planejados**: 26
+
+**Pontos Adicionados**: 0
+
+**Pontos Totais**: 26
+
 ## Papéis
 Na imagem abaixo, pode-se visualizar os papéis presentes na equipe e suas respectivas responsabilidades. 
 ![](http://i.imgur.com/qsDXk2b.png)
