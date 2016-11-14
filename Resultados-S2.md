@@ -37,14 +37,14 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ![](http://i.imgur.com/cYL85ON.png)
 ###Velocity
 ![](http://i.imgur.com/joQ2pEZ.png)
-###GPA FrontEnd
-![](http://i.imgur.com/raXRWa0.png)
-###GPA BackEnd
-![](http://i.imgur.com/OyfWzNN.png)
-###Coverage FrontEnd
-![](http://i.imgur.com/8A1PL9a.png)
-###Coverage BackEnd
-![](http://i.imgur.com/yCVZ2Te.png)
+###GPA Front-End
+![](http://i.imgur.com/dN7Jq5b.png)
+###GPA Back-End
+![](http://i.imgur.com/XEfoWHk.png)
+###Coverage Front-End
+![](http://i.imgur.com/slSUPOp.png)
+###Coverage Back-End
+![](http://i.imgur.com/cPU7TO5.png)
 
 ##Débito Técnico
 
