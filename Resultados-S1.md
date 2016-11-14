@@ -28,7 +28,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 **Análise Scrum Master:**
 
-###Retrospectiva
+###5.Retrospectiva
 
 | Gostei                                                       | Gostaria                                        |
 |--------------------------------------------------------------|-------------------------------------------------|
@@ -54,10 +54,11 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ###1. GPA
 ![](http://i.imgur.com/z3tAChX.png)
-###2. Coverage Ruby
+###2. Coverage Back-end
 ![](http://i.imgur.com/2o5bBuT.png)
-###3. Coverage JavaScript
+###3. Coverage Front-end
 ![](http://i.imgur.com/hEegFMU.png)
+
 **Análise Scrum Master e Tracker:**
 
 ##Relatório - Reunião com PO
