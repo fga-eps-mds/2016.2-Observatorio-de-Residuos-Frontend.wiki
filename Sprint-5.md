@@ -1,3 +1,11 @@
+**Período:** 1-Nov — 7-Nov  (Uma semana)
+
+**Pontos Planejados**: 8
+
+**Pontos Adicionados**: 00
+
+**Pontos Totais**: 8
+
 ## Papéis
 Na imagem abaixo, pode-se visualizar os papéis presentes na equipe e suas respectivas responsabilidades. 
 ![](http://i.imgur.com/qsDXk2b.png)
