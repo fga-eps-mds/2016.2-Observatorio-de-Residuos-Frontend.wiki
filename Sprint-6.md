@@ -12,24 +12,6 @@ Na imagem abaixo, pode-se visualizar os papéis presentes na equipe e suas respe
 
 Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 
-| Papel            | Responsável |
-|------------------|-------------|
-| Scrum Master     | Antonio     |
-| Product Owner    | Leonardo   |
-| Developer 1/Project Tracker  | Amoêdo      |
-| Developer 2      | Vitor     |
-| Developer 3      | Flávio      |
-| Developer 4      | Luiz        |
-| Developer 5      | Jefferson   |
-| Developer 6      | Pablo       |
-| Developer 7      | Cauê        |
-| Developer 8      | Gustavo     |
-
-
-##Pareamento
-
-Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é importante ressaltar que isso não impende que haja o pareamento com outros integrantes na mesma sprint, mas para tal é necessário uma prévia negociação, além disso, todo o pareamente feito deve ser registrado na [planilha de habilidades/pareamente](https://drive.google.com/open?id=1b-2iI0cAxdfqu05aVFa03mdkzptkIzL-VYGqPe8S9RI), cada planilha representa uma sprint.
-
 | Papel                       | Responsável |
 |-----------------------------|-------------|
 | Scrum Master                | Vitor       |
@@ -42,6 +24,19 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 | Developer 6                 | Pablo       |
 | Developer 7                 | Cauê        |
 | Developer 8                 | Gustavo     |
+
+
+##Pareamento
+
+Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é importante ressaltar que isso não impende que haja o pareamento com outros integrantes na mesma sprint, mas para tal é necessário uma prévia negociação, além disso, todo o pareamente feito deve ser registrado na [planilha de habilidades/pareamente](https://drive.google.com/open?id=1b-2iI0cAxdfqu05aVFa03mdkzptkIzL-VYGqPe8S9RI), cada planilha representa uma sprint.
+
+| Dupla | Integrante 1 | Integrante 2 |
+|-------|--------------|--------------|
+| 1     | Amoêdo       | Leonardo     |
+| 2     | Jeferson     | Flávio       |
+| 3     | Cauê         | Gustavo      |
+| 4     | Luiz         | Pablo        |
+
 ##Estórias
 
 Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação e a dupla responsável pela mesma. Nessa sprint houve um total de 8 pontos.
