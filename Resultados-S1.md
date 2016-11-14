@@ -63,17 +63,17 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ##Relatório - Reunião com PO
 
-### Novas estórias e critérios de aceitação
+* Novas estórias e critérios de aceitação:
 
     >Integração Web/Mobile (Banco de dados).
     >Validação de alterações - Web autenticação e Mobile pop-up.
     >Reputação do Usuário.
 
-### Remoção de estórias
+* Remoção de estórias:
 
     >Todas estórias relacionadas ao administrador foram removidas, funcionalidades do ator serão disponibilizadas apenas na versão Web.
 
-### Decisões técnicas
+* Decisões técnicas:
 
     >Esqueci/Recuperar senha SOMENTE na Web.
     >Padronização de estilo - Designer irá disponibilizar logo, cores e fonte para a equipe.
