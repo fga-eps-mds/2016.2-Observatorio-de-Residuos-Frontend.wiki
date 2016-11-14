@@ -1,4 +1,5 @@
-##Presença
+##Métricas Time
+###1. Participação em Reuniões
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
@@ -13,7 +14,30 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 5         |   P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
 | stand-up meeting 6         |    P     | P     | P      | P        | P        | P       | P       | P    | P      | P    | 
 
-##Reunião com o PO
+###2.Burn Down
+![](http://i.imgur.com/Hu49Wrl.png)
+###3.Velocity
+![](http://i.imgur.com/RWgbftZ.png)
+
+###4.Débito Técnico
+
+**Análise Scrum Master:**
+##5. Retrospectiva
+
+Será adicionado em breve.
+
+**Análise Scrum Master:**
+##Métricas Produto
+
+###GPA Front-End
+###GPA Back-End
+##Covrage Back-end
+##Coverge fom-End
+
+**Análise Scrum Master e Tracker:**
+
+##Relatório - Reunião com PO
+
 
 * Idéias para tornar aplicação mais intuitiva: 
   
@@ -29,15 +53,3 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
   
     >Intuição;  
     >Integração do Banco de dados.  
-
-##Métricas
-
-###Burn Down
-![](http://i.imgur.com/Hu49Wrl.png)
-###Velocity
-![](http://i.imgur.com/RWgbftZ.png)
-###GPA
-
-##Retrospectiva
-
-Será adicionado dia 15/11, mas já encontra-se disponível no quadro no mocap.
