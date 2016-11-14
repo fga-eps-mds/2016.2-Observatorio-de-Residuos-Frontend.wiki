@@ -30,10 +30,15 @@ Será adicionado em breve.
 ##Métricas Produto
 
 ###1.GPA Front-End
+![](http://i.imgur.com/dN7Jq5b.png)
 ###2.GPA Back-End
+![](http://i.imgur.com/r7HiaRy.png)
 ###3.Covrage Back-end
-###4.overge fom-End
+![](http://i.imgur.com/cuXu0ZG.png)
+###4.Coverge fom-End
+![](http://i.imgur.com/1ppblQD.png)
 ###5.Retrospectiva
+
 **Análise Scrum Master e Tracker:**
 
 ##Relatório - Reunião com PO
