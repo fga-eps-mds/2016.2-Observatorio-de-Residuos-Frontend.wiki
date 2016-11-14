@@ -1,4 +1,4 @@
-**Período:** xx/xx/xxxx a xx/xx/xxxx (Uma semana)
+**Período:** 15-Nov — 21-Nov (Uma semana)
 
 **Pontos Planejados**: xx
 
@@ -14,10 +14,10 @@ Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 
 | Papel            | Responsável |
 |------------------|-------------|
-| Scrum Master     | Antonio     |
-| Product Owner    | Leonardo    |
+| Scrum Master     | Leonardo    |
+| Product Owner    |   Vitor    |
 | Developes 1/Project Tracker  | Amoêdo      |
-| Developer 2      | Vitor       |
+| Developer 2      |   Antonio   |
 | Developer 3      | Flávio      |
 | Developer 4      | Luiz        |
 | Developer 5      | Jefferson   |
@@ -43,11 +43,10 @@ Na tabela a seguir, pode-se visualizar o pareamento fixo da sprint, é important
 
 | Dupla | Integrante 1 | Integrante 2 |
 |-------|--------------|--------------|
-| 1     |     |       |
-| 2     |     |         |
-| 3     |     |         |
-| 4     |         |    |
-| 5     |          |      |
+| 1     | Amoêdo       | Antonio      |
+| 2     | Jeferson     | Pablo        |
+| 3     | Cauê         | Flávio       |
+| 4     | Luiz         | Gustavo      |
 
 ##Estórias
 
