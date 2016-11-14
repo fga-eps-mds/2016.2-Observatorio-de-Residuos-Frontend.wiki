@@ -28,6 +28,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ###5.EVM Agile
 ![](http://i.imgur.com/Yhqgv21.jpg)
+
 | -   | Sprint 1   |
 |-----|------------|
 | RPC | 5          |
