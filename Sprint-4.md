@@ -1,3 +1,11 @@
+**Período:** xx/xx/xxxx a xx/xx/xxxx (Uma semana)
+
+**Pontos Planejados**: xx
+
+**Pontos Adicionados**: xx
+
+**Pontos Totais**: xx
+
 ## Papéis
 Na imagem abaixo, pode-se visualizar os papéis presentes na equipe e suas respectivas responsabilidades. 
 ![](http://i.imgur.com/qsDXk2b.png)
