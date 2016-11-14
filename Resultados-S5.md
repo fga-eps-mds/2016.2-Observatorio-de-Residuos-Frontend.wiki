@@ -57,3 +57,5 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 **Análise Scrum Master e Tracker:**
 ##Relatório - Reunião com PO
+
+Não houve Reunião Devido a Paralisação
