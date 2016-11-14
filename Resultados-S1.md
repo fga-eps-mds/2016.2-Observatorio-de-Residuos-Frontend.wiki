@@ -53,11 +53,11 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ##Métricas Produto
 
 ###1. GPA
-![](http://i.imgur.com/z3tAChX.png)
+![](http://i.imgur.com/XEfoWHk.png)
 ###2. Coverage Back-end
-![](http://i.imgur.com/2o5bBuT.png)
+![](http://i.imgur.com/QDruXg1.png)
 ###3. Coverage Front-end
-![](http://i.imgur.com/hEegFMU.png)
+![](http://i.imgur.com/z7jhbBJ.png)
 
 **Análise Scrum Master e Tracker:**
 
