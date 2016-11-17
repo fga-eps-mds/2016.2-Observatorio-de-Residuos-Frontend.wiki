@@ -25,18 +25,18 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ![](http://i.imgur.com/R1uMCgf.jpg)
 
-| -   | Sprint 3   |
-|-----|------------|
-| RPC | 53         |
-| APC | 25.88%     |
-| PPC | 12.94%     |
-| AC  | $8,288.75  |
-| PV  | $1,720.31  |
-| EV  | $3,440.61  |
-| CV  | -$4,848.14 |
-| SV  | $1,720.31  |
-| SPI | 1.000      |
-| CPI | 1.000      |
+| -   | Sprint 3   | Significado                       |
+|-----|------------|-----------------------------------|
+| RPC | 53         | Pontos completados da release     |
+| APC | 25.88%     | Porcentagem completada da release |
+| PPC | 12.94%     | Porcentagem planejada concluída   |
+| AC  | $8,288.75  | Valor Real                        |
+| PV  | $1,720.31  | Valor Planejado                   |
+| EV  | $3,440.61  | Valor Agregado                    |
+| CV  | -$4,848.14 | Variação de Custos                |
+| SV  | $1,720.31  | Variação de Prazos                |
+| SPI | 1.000      | Indíce de Desempenho de Prazo     |
+| CPI | 1.000      | Indíce de Desempenho de Custos    |
 
 **Análise Scrum Master:**
 
