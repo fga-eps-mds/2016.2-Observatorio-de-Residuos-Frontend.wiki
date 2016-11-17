@@ -62,17 +62,17 @@ Será adicionado em breve.
 ##Relatório - Reunião com PO
 
 
-* Idéias para tornar aplicação mais intuitiva: 
+* Aprovação das funcionalidades atuais: 
   
-    >**Tutorial inicial;**  
-    >Pop-up.  
+    >**Aprovação do novo layout**  
+    >Polir algumas funcionalidades e layout.  
 
-* Nomenclatura das funcionalidades: 
+* Esclarecimento de dúvidas sobre o banco de dados da aplicação: 
   
-    >'P.E.Vs' não muda; 
-    >'Incidentes' pode ser alterado (Buscar alternativas) - Primeiras ideias: Lixo encontrado e lixo point.
+    > PEVs podem ter mais de um tipo; 
+    > As tabelas 'cores' e 'tonalidades' são dispensáveis para a aplicação.
 
 * Prioridades para próxima Sprint:
   
-    >Intuição;  
-    >Integração do Banco de dados.  
+    >Polimento;  
+    >Finalização das funcionalidades programadas.  
