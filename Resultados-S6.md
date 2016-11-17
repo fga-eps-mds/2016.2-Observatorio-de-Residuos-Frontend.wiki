@@ -21,6 +21,20 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 |----------|-----------|----------------|
 |     Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web	     |       5  |    In progress     |
 
+###5.EVM Agile
+
+| -   | Sprint 6    | Significado                       |
+|-----|-------------|-----------------------------------|
+| RPC | 88          | Pontos completados da release     |
+| APC | 11.76%      | Porcentagem completada da release |
+| PPC | 9.41%       | Porcentagem planejada concluída   |
+| AC  | $13,762.45  | Valor Real                        |
+| PV  | $1,251.13   | Valor Planejado                   |
+| EV  | $1,563.92   | Valor Agregado                    |
+| CV  | -$12,198.54 | Variação de Custos                |
+| SV  | $312.78     | Variação de Prazos                |
+| SPI | 0.946       | Indíce de Desempenho de Prazo     |
+| CPI | 1.000       | Indíce de Desempenho de Custos    |
 
 **Análise Scrum Master:**
 ###5.Retrospectiva
