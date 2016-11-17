@@ -25,7 +25,23 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 **Análise Scrum Master:**
 ###5.Retrospectiva
 
-
+| Gostei                                                                                              | Gostaria                                                                                                            |
+|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| Estou empolgado para terminar a aplicação.                                                          | De terminar logo a aplicação, pois já estou cansado                                                                 |
+| Do progresso do pessoal.                                                                            | De terminar a aplicação                                                                                             |
+| Que a equipe estava mais unida do que na sprint passada.                                            | De gerar a build para IOS                                                                                           |
+| Gostei de ver quase tudo do banco resolvido.                                                        | Que as pessoas olhassem as issues e trabalhassem nelas mais diretamente                                             |
+| A sprint foi mais dinâmica.                                                                         | Que todo mundo utilizasse o aplicativo no celular pra ter ctz que tá rodando lá. ( mas a maioria nem baixou o sdk ) |
+| Gostei de saber que já da pra rodar no android (mesmo que bugado).                                  | Semana bola de neve rolando                                                                                         |
+| Aplicação andou bastante, estamos mais alinhados com as coisas que faltam e os ausentes apareceram. | GPP is dead                                                                                                         |
+| Gostei de ver QUASE todo mundo aqui na retrospectiva.                                               | As issues não foram feitas                                                                                          |
+| Alguns bugs do celular já foram solucionados.                                                       | O time parece muito cansado e acaba se descuidando                                                                  |
+| Alguém arrumou a wiki e manteve toda a documentação sob controle.                                   | Gostaria que as pessoas do grupo me escutassem                                                                      |
+| Os conhecimentos foram muito melhores destribuídos.                                                 |                                                                                                                     |
+| Métricas de todas sprints terem sido geradas.                                                       |                                                                                                                     |
+| Novo visual da wiki                                                                                 |                                                                                                                     |
+| Todas ferramentas estarem em sincronia de informação.                                               |                                                                                                                     |
+| Muitos atrasos foram feitos.                                                                        |                                                                                                                     |
 **Análise Scrum Master:**
 ##Métricas Produto
 ###1. GPA Back-end
