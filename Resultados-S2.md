@@ -28,18 +28,18 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###5.EVM Agile
 ![](http://i.imgur.com/UJdhrwq.jpg)
 
-| -   | Sprint 2  |
-|-----|-----------|
-| RPC | 31        |
-| APC | 30.59%    |
-| PPC | 18.82%    |
-| AC  | $4,848.14 |
-| PV  | $2,502.26 |
-| EV  | $4,066.18 |
-| CV  | -$781.96  |
-| SV  | $1,563.92 |
-| SPI | 0.738     |
-| CPI | 1.000     |
+| -   | Sprint 2  | Significado                       |
+|-----|-----------|-----------------------------------|
+| RPC | 31        | Pontos completados da release     |
+| APC | 30.59%    | Porcentagem completada da release |
+| PPC | 18.82%    | Porcentagem planejada concluída   |
+| AC  | $4,848.14 | Valor Real                        |
+| PV  | $2,502.26 | Valor Planejado                   |
+| EV  | $4,066.18 | Valor Agregado                    |
+| CV  | -$781.96  | Variação de Custos                |
+| SV  | $1,563.92 | Variação de Prazos                |
+| SPI | 0.738     | Indíce de Desempenho de Prazo     |
+| CPI | 1.000     | Indíce de Desempenho de Custos    |
 **Análise Scrum Master:**
 
 ###6.Retrospectiva
