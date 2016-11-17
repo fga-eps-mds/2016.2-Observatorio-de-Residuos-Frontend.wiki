@@ -19,7 +19,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 | Estória | Pontuação | Posição Kanban |
 |----------|-----------|----------------|
-|     Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web	     |       5*	    |    Pablo e Luiz            |
+|     Eu, como desenvolvedor desejo refatorar o layout para padronizar com a aplicação web	     |       5  |    In progress     |
 
 
 **Análise Scrum Master:**
