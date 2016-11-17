@@ -56,5 +56,23 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ![](http://i.imgur.com/ks8t3Az.png)
 
 **Análise Scrum Master e Tracker:**
+
 ##Relatório - Reunião com PO
+
+
+* Aprovação das funcionalidades atuais: 
+  
+    >**Aprovação do novo layout**  
+    >Polir algumas funcionalidades e layout.  
+
+* Esclarecimento de dúvidas sobre o banco de dados da aplicação: 
+  
+    > PEVs podem ter mais de um tipo; 
+    > As tabelas 'cores' e 'tonalidades' são dispensáveis para a aplicação.
+
+* Prioridades para próxima Sprint:
+  
+    >Polimento;  
+    >Finalização das funcionalidades programadas.  
+
 
