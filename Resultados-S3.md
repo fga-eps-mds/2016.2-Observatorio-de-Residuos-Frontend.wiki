@@ -55,7 +55,73 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ###6.Retrospectiva
 
-Será adicionado em breve.
+Twitter
+File 
+Edit 
+Table 
+Column 
+Row 
+Help 
+Show Example
+  
+A	B
+1	
+Gostei
+Gostaria
+2	
+Aprendi a fazer os testes de JS no Jarmine
+Dia com 30 horas
+3	
+Consegui arrumar uma parada no JS
+Que verificassem as estórias depois de feitas ou a cada status
+4	
+Terminamos a edição das PEVs
+Target parasse de bugar
+5	
+Aprendi melhor teste
+Ter uma sprint mais organizada
+6	
+Melhorei meu rendimento
+Parar de dormir tão tarde por conta de teste
+7	
+De o apk ter sido gerado
+Mais tempo para as outras matérias
+8	
+De não ter sobrado débito técnico
+Melhorar daily, continuo achando as perguntas repetitivas
+9	
+Ter rodado o app
+10	
+Geral codando
+11	
+Coverege bonito
+12	
+13	
+14	
+15	
+16	
+17	
+18	
+19	
+20	
+21	
+22	
+23	
+24	
+ GeneratePut tabs between columnsCompact mode
+Result (click "Generate" to refresh)
+| Gostei                                     | Gostaria                                                       |
+|--------------------------------------------|----------------------------------------------------------------|
+| Aprendi a fazer os testes de JS no Jarmine | Dia com 30 horas                                               |
+| Consegui arrumar uma parada no JS          | Que verificassem as estórias depois de feitas ou a cada status |
+| Terminamos a edição das PEVs               | Target parasse de bugar                                        |
+| Aprendi melhor teste                       | Ter uma sprint mais organizada                                 |
+| Melhorei meu rendimento                    | Parar de dormir tão tarde por conta de teste                   |
+| De o apk ter sido gerado                   | Mais tempo para as outras matérias                             |
+| De não ter sobrado débito técnico          | Melhorar daily, continuo achando as perguntas repetitivas      |
+| Ter rodado o app                           |                                                                |
+| Geral codando                              |                                                                |
+| Coverege bonito                            |                                                                |
 
 **Análise Scrum Master:**
 ##Métricas Produto
