@@ -56,8 +56,6 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###6.Retrospectiva
 
 
- GeneratePut tabs between columnsCompact mode
-Result (click "Generate" to refresh)
 | Gostei                                                                                        | Gostaria                                        |
 |-----------------------------------------------------------------------------------------------|-------------------------------------------------|
 | Que aprendi banco o suficiente para saber que o banco da versão web da aplicação não está bom | que a sprint tivesse sido melhor elaborada      |
