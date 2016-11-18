@@ -27,7 +27,9 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
 
 ###2.Burn Down
+![](http://i.imgur.com/29fjO00.png)
 ###3.Velocity
+![](http://i.imgur.com/gReSrVD.png)
 ###4.Débito Técnico
 
 | Estória | Pontuação | Posição Kanban |
