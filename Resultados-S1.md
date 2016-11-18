@@ -10,7 +10,7 @@ As métricas do time são analisadas com o objetivo de proporcionar uma melhora 
 4. **Débito técnico:** Indica quais estórias não foram integralmente implementadas e em que posição no kanban permaneceram, ajudando assim a identificar problemas e replanejamento da execução das mesmas.
 5. **EVM Agile:** Indica como está sendo empregado o custo, o cronograma e o escopo, auxiliando a verificar objetivamente como está o desempenho e o progresso do projeto.
 
-Essas métricas associadas refletem muitos dos itens abordados na retrospectiva, **item 6**, por meio do gostei/gostaria e dão embasamento para a discussão de melhorias. 
+Essas métricas associadas refletem muitos dos itens abordados na **retrospectiva**, item 6, por meio do gostei/gostaria e dão embasamento para a discussão de melhorias. 
 
 ###1. Participação em Reuniões
 
