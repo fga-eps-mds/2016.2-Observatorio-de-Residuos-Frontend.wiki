@@ -26,7 +26,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | stand-up meeting 6         |         P   |     P   |     P     |      P    |      P   |   P      |   P   |   P     |   P   |  P |
 
 ###2.Burn Down
-![](http://i.imgur.com/cYL85ON.png)
+![](http://i.imgur.com/ZZnYanO.png)
 ###3.Velocity
 ![](http://i.imgur.com/joQ2pEZ.png)
 ##4.Débito Técnico
