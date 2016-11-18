@@ -55,6 +55,25 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ###6.Retrospectiva
 
+
+ GeneratePut tabs between columnsCompact mode
+Result (click "Generate" to refresh)
+| Gostei                                                                                        | Gostaria                                        |
+|-----------------------------------------------------------------------------------------------|-------------------------------------------------|
+| Que aprendi banco o suficiente para saber que o banco da versão web da aplicação não está bom | que a sprint tivesse sido melhor elaborada      |
+| Hangout até na chacará                                                                        | Que as US's fossem ordenadas                    |
+| Trocar para o MySQL foi fácil                                                                 | não perder uma semana so com PIBIC              |
+| Equipe dinâmica                                                                               | De perder meu bloqueio com front-end            |
+| Comunicação boa                                                                               | Que a semana universitária tivesse rendido mais |
+| Amendoim e jujuba na reunião                                                                  |                                                 |
+| Ajuda do amoedo                                                                               |                                                 |
+| Semana Universitária                                                                          |                                                 |
+| Feriado essa semana                                                                           |                                                 |
+| De dar commit no meio do mato                                                                 |                                                 |
+| De adaptar o banco de dados                                                                   |                                                 |
+| Da comunicação do time                                                                        |                                                 |
+| Aprendi umas técnicas para debugar front-end                                                  |                                                 |
+
 **Análise Scrum Master:**
 ##Métricas Produto
 ###1. GPA Back-end
