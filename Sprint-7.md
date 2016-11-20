@@ -54,6 +54,10 @@ Abaixo pode-se visualizar as estórias planejadas para a sprint, sua pontuação
 
 
 | Estória | Pontuação | Dupla Responsável |
-|----------|-----------|-------------------|
+|----------|-----------|-------------------|  
+| Eu, como usuário cadastrado desejo acompanhar um incidente para manter-me informado sobre alterações em um incidente específico | 5 | Cauê e Flávio |  
+| Eu, como usuário cadastrado desejo denunciar irregularidades para ajudar a evitar conteúdo impróprio | 5 | Luiz e Gustavo |  
+| Eu, como usuário cadastrado desejo desejo marcar um incidente ou uma PEV como Eu Vi / Eu Não Vi para validar a marcação do mesmo | 5* | Pablo e Jeferson |  
+*Débito Técnico
 
 
