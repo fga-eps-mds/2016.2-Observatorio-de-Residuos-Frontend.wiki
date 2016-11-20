@@ -55,4 +55,14 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ![]()
 
 **Análise Scrum Master e Tracker:**
-##Relatório - Reunião com PO
+##Relatório - Reunião com PO  
+* Aprovações das funcionalidades atuais:  
+> Pop ups de intordução ao aplicativo;  
+> Novos ícones para PEVs e incidentes no mapa;  
+> Novo layout;  
+> Funcionalidade de desativação de conta de usuário;  
+
+* Considerações do PO:  
+> Inverter ordem dos ícones de "Mapa" e "Criar Marcação" no layout;  
+> Alterar o termo "contribuinte" na página de dados de incidente;  
+> Retirar informações do autor de uma marcação de sua página - anonimato;  
