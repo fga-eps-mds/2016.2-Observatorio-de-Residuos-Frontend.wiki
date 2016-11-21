@@ -16,15 +16,15 @@ Essas métricas associadas refletem muitos dos itens abordados na **retrospectiv
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
-| | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
-|----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
-| Retrospectiva/Planejamento |      |       |         |         |        |        |     |       |     |  |
-| stand-up meeting 1         |       |        |          |          |         |         |     |        |     |   |
-| stand-up meeting 2         |      |       |         |         |        |        |     |      |     |  |
-| stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 4         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 5         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
+|                            | Vitor | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê |
+|----------------------------|-------|-------|--------|----------|----------|---------|---------|------|--------|------|
+| Retrospectiva/Planejamento | P     | P     | P      | P        | P        | P       | P       | P    | P      | P    |
+| stand-up meeting 1         | P     | P     | P      | F        | P        | P       | P       | P    | P      | P    |
+| stand-up meeting 2         | P     | P     | F      | F        | P        | P       | F       | P    | P      | P    |
+| stand-up meeting 3         | F     | P     | P      | P        | P        | P       | P       | P    | P      | P    |
+| stand-up meeting 4         | F     | P     | P      | P        | F        | P       | F       | P    | P      | P    |
+| stand-up meeting 5         | F     | P     | P      | P        | P        | P       | P       | P    | P      | P    |
+| stand-up meeting 6         | F     | P     | P      | P        | P        | P       | P       | P    | P      | P    |
 
 ###2.Burn Down
 ![](http://i.imgur.com/OGLRoqC.jpg)
