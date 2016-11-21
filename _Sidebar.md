@@ -77,7 +77,8 @@
 * [Habilidades/Pareamento](https://drive.google.com/open?id=1b-2iI0cAxdfqu05aVFa03mdkzptkIzL-VYGqPe8S9RI)
 * [Épicos, features e estórias](https://tauboard.com/v/cd116fd6737eb967d1d32ac767d178cd)
 * [Plano de Iteração] (https://tauboard.com/v/df3d34c6455ee2bafc4975e61a12e480)
-* [EVM](https://drive.google.com/open?id=1600BnPwDSzGmkDsMiKpcF9SnKo8ne1Sti1TdVzAIaVA)
+* [EVM Release](https://drive.google.com/open?id=1600BnPwDSzGmkDsMiKpcF9SnKo8ne1Sti1TdVzAIaVA)
+* [Burn Down Release](https://drive.google.com/open?id=1qN1Hpioh99JOGh9Ob0LGHwtSfnbeieR1bjmZZ74zpVw)
 
 ## **Postmortem**
 * [[Release 1]]
