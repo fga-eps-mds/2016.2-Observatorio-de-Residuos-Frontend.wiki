@@ -48,6 +48,26 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 ###6.Retrospectiva
 
+| Gostei | Gostaria |  
+|--------|----------|  
+|        | Que GPP voltasse a trabalhar com ânimo, estamos atrasados |  
+|        | De mais foco no projeto pelo Scrum Master e Product Owner |  
+|        | Que os jogos realmente parassem de impactar no desenvolvimento |  
+|        | Maior presença de GPP                                     |
+|        | Melhor escolha das US                                     |  
+|        | De terminar essa coisa logo                               |
+|        | De superar a depressão                                    |  
+|        | De que quando alguém pareasse comigo não me esquecesse    |  
+|        | De que alguém não sumisse e terminasse a US dele de 2 Sprints já |  
+|        | Presença de membros                                       |  
+|        | GPP tem que entender de código                            |
+|        | Planejar melhor as Sprints                                |  
+|        | Fazer merge na terça-feira                                |  
+|        | Mais GPP                                                  |  
+|        | Dormir mais                                               |  
+|        | Grupo com mais conhecimento técnico                       |  
+|        | Coaches mais presentes                                    |  
+|        | MDS não desanimasse                                       |  
 
 **Análise Scrum Master:**
 ##Métricas Produto
