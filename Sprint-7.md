@@ -1,4 +1,4 @@
-**Período:** 15-Nov — 21-Nov (Uma semana)
+**Período:** 15-Nov — 25-Nov (Uma semana)
 
 **Pontos Planejados**: 10
 
