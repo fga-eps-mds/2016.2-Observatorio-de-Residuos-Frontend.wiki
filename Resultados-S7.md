@@ -27,6 +27,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 Não houve.
 ###5.EVM Agile
 ![](http://i.imgur.com/J4R5XAR.png)
+
 | -   | Sprint 7    |
 |-----|-------------|
 | SPI | 1.000       |
