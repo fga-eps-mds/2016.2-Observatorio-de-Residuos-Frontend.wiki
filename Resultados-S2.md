@@ -72,7 +72,8 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | As histórias começaram a sair                                         |                                                              |
 | Fazer testes é legal                                                  |                                                              |
 
-**Análise Scrum Master:**
+**Análise Scrum Master:**  
+Pode ser observado que, nessa sprint, a interação entre os membros aumentou. As mudanças realizadas com foco nos ítens de "gostaria" da sprint anterior obtiveram um bom nível de sucesso, especialmente a automatização das dailies por meio da ferramenta _geekbot_. Alguns problemas de comunicação ainda existem neste momento - isto pois alguns membros do grupo reduzem suas atividade em determinados dias da semana. Apesar de a utilização do _geekbot_ para realizar as dailies automatizadas, ainda há certos detalhes que devem ser melhorados, especialmente com relação às perguntas realizads pelo mesmo. 
 
 ##Métricas Produto
 ###1.GPA Front-End
