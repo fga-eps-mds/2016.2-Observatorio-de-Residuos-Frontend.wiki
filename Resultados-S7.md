@@ -16,15 +16,7 @@ Essas métricas associadas refletem muitos dos itens abordados na **retrospectiv
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
-| | Vitor                      | Pablo | Amoedo | Jeferson | Leonardo | Gustavo | Antonio | Luiz | Flávio | Cauê | 
-|----------------------------|-------|--------|----------|----------|---------|---------|------|--------|------|---|
-| Retrospectiva/Planejamento |      |       |         |         |        |        |     |       |     |  |
-| stand-up meeting 1         |       |        |          |          |         |         |     |        |     |   |
-| stand-up meeting 2         |      |       |         |         |        |        |     |      |     |  |
-| stand-up meeting 3         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 4         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 5         |       |        |          |          |         |         |      |        |      |   |
-| stand-up meeting 6         |       |        |          |          |         |         |      |        |      |   |
+![](http://i.imgur.com/HYRUcGo.png)
 
 ###2.Burn Down
 ###3.Velocity
