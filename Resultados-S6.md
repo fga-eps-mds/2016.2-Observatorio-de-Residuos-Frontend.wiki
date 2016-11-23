@@ -20,7 +20,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###2.Burn Down
 ![](http://i.imgur.com/29fjO00.png)
 ###3.Velocity
-![](http://i.imgur.com/gReSrVD.png)
+![](http://i.imgur.com/p3A76Nh.png)
 ###4.Débito Técnico
 
 | Estória | Pontuação | Posição Kanban |
