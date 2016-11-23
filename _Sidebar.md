@@ -44,6 +44,9 @@
 * [[Relatório de Teste]]
 * [Glossário do Projeto] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Gloss%C3%A1rio-do-Projeto)
 
+####Extra
+* [[Diário de Bordo: Testando AngularJS]]
+
 ###Reuniões
 * [Primeira Reunião de Alinhamento GPP/MDS] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Primeira-Reuni%C3%A3o-de-Alinhamento-GPP-MDS)
 * [Segunda Reunião de Alinhamento GPP/MDS 1ª Parte](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Segunda-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AAParte)
