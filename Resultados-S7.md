@@ -27,6 +27,18 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 Não houve.
 ###5.EVM Agile
 ![](http://i.imgur.com/J4R5XAR.png)
+| -   | Sprint 7    |
+|-----|-------------|
+| SPI | 1.000       |
+| CPI | 1.000       |
+| RPC | 103         |
+| APC | 17.65%      |
+| PPC | 11.76%      |
+| AC  | $16,108.33  |
+| PV  | $1,563.92   |
+| EV  | $2,345.87   |
+| CV  | -$13,762.45 |
+| SV  | $781.96     |
 ###6.Retrospectiva
 
 
