@@ -9,6 +9,8 @@ As métricas do time são analisadas com o objetivo de proporcionar uma melhora 
 3. **Velocity:** Expressa o quanto de trabalho o time consegue concluir em uma Sprint. Servindo de base para o planejamento das próximas e em caso de queda, tentar identificar o que a causou. 
 4. **Débito técnico:** Indica quais estórias não foram integralmente implementadas e em que posição no kanban permaneceram, ajudando assim a identificar problemas e replanejamento da execução das mesmas.
 5. **EVM Agile:** Indica como está sendo empregado o custo, o cronograma e o escopo, auxiliando a verificar objetivamente como está o desempenho e o progresso do projeto.
+6. **GPA:** Métrica definida pela ferramenta Code Climate, ele atribui uma nota que varia de 0.0 a 4.0 ao repositório do produto, baseado no tamanho do código e quantidade de problemas encontrados, como a duplicação de código.
+7. **Cobertura de código:** Uma porcentagem indicativa da cobertura alcançada pelos teste sobre o código, a fim de garantir que o código está operando da maneira correta. Está cobertura está sincronizada com a ferramenta Code Climate, entretanto foi feita utilizando o simplecov e o karma coverage para análise da cobertura antes de sincronizar com a branch default do projeto de ambos os repositórios.
 
 Essas métricas associadas refletem muitos dos itens abordados na **retrospectiva**, item 6, por meio do gostei/gostaria e dão embasamento para a discussão de melhorias. 
 
@@ -80,7 +82,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###4. Coverage Front-end
 ![](http://i.imgur.com/ks8t3Az.png)
 
-**Análise Scrum Master e Tracker:**
+**Análise Scrum Master e Tracker:** Conseguimos concertar o coverage badge na ferramenta Code Climate para ambos os repositórios. Sobre o GPA, ele se manteve alto no backend, e isso se deve ao fato de ser baixo a quantidade de código gerado nesse repositório, no frontend muito código foi alterado para reduzir a quantidade de duplicação dentro do mesmo. A cobertura no backend foi se mantendo a mesma, e isso está se tornando um problema, a cobertura baixa apresentada no frontend se deve ao fato de terensido alterado códigos em algumas controllers e não terem sido refeito os testes além de outros testes que foram negligenciados. O foco para a proxima sprint será garantir a cobertura em ambos backend e frontend.
 
 ##Relatório - Reunião com PO
 
