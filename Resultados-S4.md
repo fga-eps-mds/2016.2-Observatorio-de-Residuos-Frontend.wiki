@@ -63,7 +63,9 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | Da comunicação do time                                                                        |                                                 |
 | Aprendi umas técnicas para debugar front-end                                                  |                                                 |
 
-**Análise Scrum Master:**
+**Análise Scrum Master:**  
+Durente essa sprint ocorreu a Semana Universitária, logo as aulas foram canceladas. Por motivos diversos, alguns membros da equipe se distanciaram durante este período. Isto pôde ser observado na retrospectiva pois os próprios membros que tiveram de se afastar trouxeram isto como um fator negativo da sprint. Ainda é possível se observar uma dificuldade em selecionar estórias significativas para a sprint, algo que ainda deve ser melhorado pela equipe.
+
 ##Métricas Produto
 ###1. GPA Back-end
 ![](http://i.imgur.com/dJ4bwke.png)
