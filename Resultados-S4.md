@@ -9,6 +9,8 @@ As métricas do time são analisadas com o objetivo de proporcionar uma melhora 
 3. **Velocity:** Expressa o quanto de trabalho o time consegue concluir em uma Sprint. Servindo de base para o planejamento das próximas e em caso de queda, tentar identificar o que a causou. 
 4. **Débito técnico:** Indica quais estórias não foram integralmente implementadas e em que posição no kanban permaneceram, ajudando assim a identificar problemas e replanejamento da execução das mesmas.
 5. **EVM Agile:** Indica como está sendo empregado o custo, o cronograma e o escopo, auxiliando a verificar objetivamente como está o desempenho e o progresso do projeto.
+6. **GPA:** Métrica definida pela ferramenta Code Climate, ele atribui uma nota que varia de 0.0 a 4.0 ao repositório do produto, baseado no tamanho do código e quantidade de problemas encontrados, como a duplicação de código.
+7. **Cobertura de código:** Uma porcentagem indicativa da cobertura alcançada pelos teste sobre o código, a fim de garantir que o código está operando da maneira correta. Está cobertura está sincronizada com a ferramenta Code Climate, entretanto foi feita utilizando o simplecov e o karma coverage para análise da cobertura antes de sincronizar com a branch default do projeto de ambos os repositórios.
 
 Essas métricas associadas refletem muitos dos itens abordados na **retrospectiva**, item 6, por meio do gostei/gostaria e dão embasamento para a discussão de melhorias. 
 
@@ -64,7 +66,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | Aprendi umas técnicas para debugar front-end                                                  |                                                 |
 
 **Análise Scrum Master:**  
-Durente essa sprint ocorreu a Semana Universitária, logo as aulas foram canceladas. Por motivos diversos, alguns membros da equipe se distanciaram durante este período. Isto pôde ser observado na retrospectiva pois os próprios membros que tiveram de se afastar trouxeram isto como um fator negativo da sprint. Ainda é possível se observar uma dificuldade em selecionar estórias significativas para a sprint, algo que ainda deve ser melhorado pela equipe.
+Durente essa sprint ocorreu a Semana Universitária, logo as aulas foram canceladas. Por motivos diversos, alguns membros da equipe se distanciaram durante este período. Isto pôde ser observado na retrospectiva pois os próprios membros que tiveram de se afastar trouxeram isto como um fator negativo da sprint. Ainda é possível se observar uma dificuldade em selecionar estórias significativas para a sprint, algo que ainda deve ser melhorado pela equipe. Sobre o GPA, ele apresentou um aumento no significativo no backend porem cse manteve o mesmo no frontend, a cobertura do backend se manteve novamente, sendo uma nova preocupação por parte da equipe, os testes do frontend ainda são complicados de serem realizados, pelo fato de algumas controllers apresentarem um comportamento diferente das já testadas.
 
 ##Métricas Produto
 ###1. GPA Back-end
