@@ -30,16 +30,16 @@ Não houve.
 
 | -   | Sprint 7    | Significado                       |
 |-----|-------------|-----------------------------------|
-| RPC | 1.000       | Pontos completados da release     |
-| APC | 1.000       | Porcentagem completada da release |
-| PPC | 103         | Porcentagem planejada concluída   |
-| AC  | 17.65%      | Valor Real                        |
-| PV  | 11.76%      | Valor Planejado                   |
-| EV  | $16,108.33  | Valor Agregado                    |
-| CV  | $1,563.92   | Variação de Custos                |
-| SV  | $2,345.87   | Variação de Prazos                |
-| SPI | -$13,762.45 | Indíce de Desempenho de Prazo     |
-| CPI | $781.96     | Indíce de Desempenho de Custos    |
+| RPC | 103         | Pontos completados da release     |
+| APC | 17.65%      | Porcentagem completada da release |
+| PPC | 11.76%      | Porcentagem planejada concluída   |
+| AC  | $16,108.33  | Valor Real                        |
+| PV  | $1,563.92   | Valor Planejado                   |
+| EV  | $2,345.87   | Valor Agregado                    |
+| CV  | -$13,762.45 | Variação de Custos                |
+| SV  | $781.96     | Variação de Prazos                |
+| SPI | 1.000       | Indíce de Desempenho de Prazo     |
+| CPI | 1.000       | Indíce de Desempenho de Custos    |
 ###6.Retrospectiva
 
 
