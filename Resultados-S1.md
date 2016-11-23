@@ -82,7 +82,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###3. Coverage Front-end
 ![](http://i.imgur.com/z7jhbBJ.png)
 
-**Análise Scrum Master e Tracker:** 
+**Análise Scrum Master e Tracker:** Na primeira sprint conseguimos manter o valor do GPA alto e alcançamos a cobertura desejada no backend, entretando a cobertura de testes no frontend ainda é uma complicação, sendo necessário aplicar mais um dojo para ensinar os desenvolvedores a fazerem o teste utilizando o karma jasmine para o frontend.
 
 ##Relatório - Reunião com PO
 
