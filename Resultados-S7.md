@@ -28,18 +28,18 @@ Não houve.
 ###5.EVM Agile
 ![](http://i.imgur.com/J4R5XAR.png)
 
-| -   | Sprint 7    |
-|-----|-------------|
-| SPI | 1.000       |
-| CPI | 1.000       |
-| RPC | 103         |
-| APC | 17.65%      |
-| PPC | 11.76%      |
-| AC  | $16,108.33  |
-| PV  | $1,563.92   |
-| EV  | $2,345.87   |
-| CV  | -$13,762.45 |
-| SV  | $781.96     |
+| -   | Sprint 7    | Significado                       |
+|-----|-------------|-----------------------------------|
+| RPC | 1.000       | Pontos completados da release     |
+| APC | 1.000       | Porcentagem completada da release |
+| PPC | 103         | Porcentagem planejada concluída   |
+| AC  | 17.65%      | Valor Real                        |
+| PV  | 11.76%      | Valor Planejado                   |
+| EV  | $16,108.33  | Valor Agregado                    |
+| CV  | $1,563.92   | Variação de Custos                |
+| SV  | $2,345.87   | Variação de Prazos                |
+| SPI | -$13,762.45 | Indíce de Desempenho de Prazo     |
+| CPI | $781.96     | Indíce de Desempenho de Custos    |
 ###6.Retrospectiva
 
 
