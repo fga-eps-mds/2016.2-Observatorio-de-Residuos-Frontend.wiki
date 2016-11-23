@@ -25,8 +25,9 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###4.Débito Técnico
 
 Não houve.
-
-###5.Retrospectiva
+###5.EVM Agile
+![](http://i.imgur.com/J4R5XAR.png)
+###6.Retrospectiva
 
 
 **Análise Scrum Master:**
