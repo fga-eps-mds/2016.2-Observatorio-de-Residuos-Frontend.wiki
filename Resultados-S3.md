@@ -59,7 +59,9 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | Geral codando                              |                                                                |
 | Coverege bonito                            |                                                                |
 
-**Análise Scrum Master:**
+**Análise Scrum Master:**  
+A partir dos resultados dessa retrospectiva, podemos observar que alguns dos problemas vistos na sprint anterior, como o distanciamento de alguns membros, foram sanados. Entretanto, ainda devem ser feitos ajustes nas dailies automatizadas, assim como no planejamento das sprints. Um problema levantado foi a priorização das estórias de usuário. Por falta de experiência, a equipe está tendo dificuldades em negociar com o cliente de forma correta a priorização, e isto acaba afetando o desenvolvimento. 
+
 ##Métricas Produto
 
 ###1.GPA Front-End
