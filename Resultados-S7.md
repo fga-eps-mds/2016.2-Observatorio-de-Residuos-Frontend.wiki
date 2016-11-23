@@ -26,7 +26,6 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 
 Não houve.
 
-**Análise Scrum Master:**
 ###5.Retrospectiva
 
 
