@@ -71,7 +71,9 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 |        | Coaches mais presentes                                    |  
 |        | MDS não desanimasse                                       |  
 
-**Análise Scrum Master:**
+**Análise Scrum Master:**  
+Essa sprint foi um momento crítico do desenvolvimento. Como é possível observar pelo resultado da retrospectiva, houve um distanciamento dos membros da equipe. Alguns tiveram problemas pessoais e outros diminuíram a produtividade por outros motivos. É clara a necessidade de mudanças na dinâmica da equipe, tanto em comunicação, quanto em trabalho. Um dos principais problemas enfrentados neste momento foi a falta de motivação que se alastrou pelos membros. A maior presença dos papéis de Scrum Master e Product Owner seria uma forma de amenizar esta dificuldade.
+
 ##Métricas Produto
 ###1. GPA Back-end
 ![](http://i.imgur.com/fBF77Mn.png)
