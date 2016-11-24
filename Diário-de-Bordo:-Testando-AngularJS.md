@@ -1,6 +1,12 @@
 #Testando AngularJS com Jasmine
 ##Diário de Bordo
-###JavasCript, AngularJS e Jasmine
+###Índice
+1. [JavaScript, AngularJS e Jasmine](#javascript-angularjs-e-jasmine)
+2. [Instalando o Ambiente](#instalando-o-ambiente)
+  * [Instalações](#instala%C3%A7%C3%B5es)
+3. [Primeiro Teste](#primeiro-teste)
+
+###JavaScript, AngularJS e Jasmine
 JavaScript é lindo. Coisas realmente fantásticas que vemos em páginas da web são feitas com Javascript. Por si só, o HTML é só uma página estática, impressa em seu monitor, eternamente congelada. Enquanto o CSS torna essa página mais bonita, elegante, atrativa, o JavaScript torna tudo dinâmico e vivo. 
 
 [AngularJS](https://angularjs.org/), por sua vez, é um framework para Javascript. Fácil de se aprender, intuitivo, e voltado para aplicações web, o AngularJS é uma maneira interessante de se ter o primeiro contato com JavaScript.
