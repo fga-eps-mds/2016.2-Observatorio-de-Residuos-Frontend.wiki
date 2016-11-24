@@ -5,8 +5,8 @@
 <p>2.1. [Pontos Fracos](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Release-1#21-pontos-fracos)</p>
 <p>2.2. [Pontos Fortes](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Release-1#22-pontos-fortes)</p>
 3. [Lições Aprendidas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Release-1#3-lições-aprendidas)
-<p>3.1. [Lições Positivas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Release-1#31-lições-positivas)</p>
-<p>3.2. [Lições Negativas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Release-1#32-lições-negativas)</p>
+<p>3.1. [Lições Negativas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Release-1#31-lições-negativas)</p>
+<p>3.2. [Lições Positivas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Release-1#32-lições-positivas)</p>
 4. [Recomendações](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Release-1#4-recomendações)  
   
 
