@@ -24,21 +24,12 @@ TODO
 
 A melhor maneira de mostrar a sintaxe e lógica do Jasmine é aplicando-as em um teste real. Portanto, considere o seguinte HTML:
 
+index.html:
 ```html
 <html>
 <head>
   <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.5.8/angular.min.js"></script>
-  <script>
-    angular.module('app', [])
-    .controller('counterCtrl', function($scope) {
-      $scope.counter = 0;
-
-      $scope.increment = function() {
-        $scope.counter += 1;
-      }
-      
-    })
-  </script>
+  <script src="app.js"></script>
 </head>
 <body ng-app="app" ng-controller="counterCtrl">
   <h1>Counter</h1>
@@ -48,8 +39,43 @@ A melhor maneira de mostrar a sintaxe e lógica do Jasmine é aplicando-as em um
 </html>
 ```
 
+app.js:
+```javascript
+ angular.module('app', [])
+ 
+ .controller('counterCtrl', function($scope) {
+  $scope.counter = 0;
+
+  $scope.increment = function() {
+    $scope.counter += 1;
+  }
+  
+})
+```
+
 O código acima (que importa o AngularJS pela CDN, sem a necessidade de nenhum download prévio) gera um botão e um contador, iniciado em 0. Toda vez que o botão é clicado, o contador aumenta em 1. Simples assim.
 Agora, um teste unitário para o bloco de JavaScript seria o seguinte:
 
+app_spec.js:
+```javascript
+describe('counterCtrl', function() {
+  var $controller;
+  var $scope;
+
+  beforeEach(module('app'));
+
+  beforeEach(inject(function(_$controller_, _$rootScope_) {
+    $controller = _$controller_;
+    $scope = _$rootScope_.$new();
+  }));
+
+  it('should increment the counter by one when button is clicked', function() {
+    var controller = $controller('counterCtrl', {$scope: $scope});
+    $scope.increment();
+    expect($scope.counter).toEqual(1);
+  });
+
+});
+```
 
 
