@@ -44,16 +44,17 @@ Conseguimos através das observações feitas acerca do andamento do projeto dur
 * Não se preocupar com documentação é um pensamento errado  
 * Não procurar a ajuda dos membros para solução de problemas  
 * Não procurar os coaches para auxílio técnico no desenvolvimento  
+* Slackbot muito inteligente ficou irritante
   
 ### 3.2. Lições Positivas  
   
 * Manter a comunicação entre a equipe de MDS e GPP  
 * Continuar com o engajamento na disciplina  
 * Aumentando do conhecimento sobre a tecnologia utilizada no desenvolvimento  
-* Garantir a integração da equipe em geral  
+* Garantir a integração da equipe em geral 
+* Configurar slackbot nos momentos de raiva e descontração
   
 ## 4. Recomendações  
   
 Com o final da release, observamos que as falhas e acertos influenciaram no decorrer do projeto, sendo que não foi totalmente negativo esse impacto causado, o que podendo ser visto pelo resultado entregue ao final desta release. Como recomendação, é importante garantir que os pontos positivos continuem ficando evidentes para a segunda release e não cometer os mesmos erros.
-
-
+OBS: Não deem inteligência artificial com reconhecimento de muitas frases ao slackbot...fica um negócio bem bizarro!
