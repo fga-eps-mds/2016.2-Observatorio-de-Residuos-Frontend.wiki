@@ -15,7 +15,7 @@ Este documento tem por finalidade auto-avaliar a equipe em diversos aspectos, do
   
 ## 2. Resumo da Equipe  
   
-Durante a execução da segunda Release, foi possível observar a diferença entre as metodologias de desenvolvimento utilizadas, especialmente no que está relacionado à dinâmica de equipe. A mudança de foco apresentada entre a metodologia tradicional e a ágil se tornou evidente pelas atividades executadas, pelo nível de comunicação e pelo gerenciamento da equipe.  
+Durante a execução da segunda Release, foi possível observar a diferença entre as metodologias de desenvolvimento utilizadas, especialmente no que está relacionado à dinâmica de equipe. A mudança de foco apresentada entre a metodologia tradicional e a ágil se tornou evidente pelas atividades executadas, pelo nível de comunicação e pelo gerenciamento da equipe. Equipe ficou bem mais integrada na release 2. 
   
 ### 2.1. Pontos Fracos  
   
@@ -30,6 +30,7 @@ Durante a execução da segunda Release, foi possível observar a diferença ent
 * Equipe entusiasmada após a adaptação à tecnologia  
 * Bom relacionamento entre os membros da equipe  
 * Equipe dinâmica  
+* Teste no ruby on rails e no javascript
   
 ## 3. Lições Aprendidas  
   
@@ -40,6 +41,8 @@ Este foi um primeiro contato de todos os membros da equipe com a metodologia de 
 * Encontrar formas de solucionar diferentes problemas que afetem o desenvolvimento e que possam surgir ao longo da execução do projeto  
 * Tecnologia  
 * Importância do otimismo na equipe  
+* Ter retirado todas as frases registradas no slackbot      
+* Geekbot para fazer as dailys
   
 ### 3.2. Lições Negativas  
   
@@ -49,7 +52,5 @@ Este foi um primeiro contato de todos os membros da equipe com a metodologia de 
   
 ## 4. Recomendações  
   
-Com o término do semestre é evidente que toda a equipe acaba ficando sobrecarregada, considerando a quantidade de diferentes atividades e projetos com os quais cada membro deve lidar. Este é um momento crucial de foco e atenção, para que as prioridades se mantenham e o desenvolvimento continue constante.
-
-
-
+Com o término do semestre é evidente que toda a equipe acaba ficando sobrecarregada, considerando a quantidade de diferentes atividades e projetos com os quais cada membro deve lidar. Este é um momento crucial de foco e atenção, para que as prioridades se mantenham e o desenvolvimento continue constante.    
+OBS: Equipe com sintonia muito boa entre os integrantes aumenta muito a produtividade.
