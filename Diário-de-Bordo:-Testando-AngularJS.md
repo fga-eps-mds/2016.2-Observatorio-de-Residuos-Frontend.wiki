@@ -24,6 +24,8 @@ As seguintes ferramentas e versões foram utilizadas:
 
 O [Karma](https://karma-runner.github.io/1.0/index.html) é uma ferramenta responsável por rodar testes em JavaScript. Permite que o código seja testado em múltiplos navegadores simultaneamente, inclusive em dispositivos móveis, e possui plugins que estendem suas funcionalidades.
 
+Angular-Mocks é uma biblioteca que contém o módulo angular ngMock. É usada para que possamos fazer o mock dos vários serviços do angular em nossos testes unitários. Simplificando um pouco as coisas, um mock é uma imitação de um objeto ou função real. Uma das razões para usá-los é que, por vezes, o objeto ou função real possui dependências demais, tornando complexa sua instanciação. 
+
 ###Instalações
 
 TODO
@@ -172,3 +174,124 @@ $scope.increment();
 $scope.increment();
 expect($scope.counter).toEqual(3);
 ```
+
+###Experiências de Testes
+
+Sabendo-se como é a estrutura básica de um teste, em tese já seria possível enfrentar alguns dos mais comuns desafios encontrados em códigos JavaScript. Contudo, em muitos casos, o testador acaba encontrado serviços bem específicos do angular que requerem abordagens também específicas. Logo, a cada novo teste, havia um novo desafio a ser superado.
+
+A seguir estão relatadas as experiências vividas pelo time de desenvolvimento durante a elaboração dos testes unitários. Os relatos estão separados por serviço do AngularJS, para facilitar eventuais consultas. 
+
+Além disso, como o projeto foi desenvolvido no framework Ionic, alguns serviços são específicos deste, tais quais o $ionicPopup. Entretanto, serviços como este costumam ser equivalentes a outros encontrados em outras bibliotecas.
+
+####$http
+
+Muito usado quando sua aplicação se alimenta de um banco de dados para obter informações, ou até mesmo quando há um formulário que deve enviar informações para fora, o serviço $http serve para executar requisições GET, POST, UPDATE e DELETE. 
+
+Por exemplo, considere o seguinte trecho de código:
+
+```javascript
+$http.get('http://localhost:3000/profiles')
+.success(function(content){
+  $scope.profiles = content;
+})
+.error(function(error){
+  $scope.error = true;
+})
+```
+
+O serviço $http envia uma requisição GET para a URL http://localhost:3000/profiles, onde há um servidor local rodando. Quando a requisição é corretamente atendida, o serviço obtém um array de objetos Json, guardando-os no escopo. Em caso de falha, um `$scope.error` é criado, e recebe `true`.
+
+Nota: os parâmetros content e error são a resposta devolvida pelo servidor para o qual a requisição foi feita. No exemplo acima, content é um array de objetos, que poderia ser:
+
+```json
+[{
+  "name": "profile1",
+  "id": 1
+ },
+ {
+  "name": "profile2",
+  "id": 2
+ }]
+```
+
+Já o parâmetro error seria um objeto contendo um código e um status, como por exemplo:
+
+```json
+{
+  "status": 404,
+  "message": "not found"
+}
+```
+
+#####Teste
+
+Para testar o serviço $http, a biblioteca angular-mocks oferece um serviço chamado $httpBackend. Ele serve para simular requisições sem efetuá-las de verdade, e ainda permite que uma resposta seja definida. Segue um exemplo de teste para o código acima.
+
+```javascript
+describe('EditProfileCtrl', function(){
+  var $controller;
+  var $scope;
+  var $httpBackend;
+  
+  beforeEach(module('app'));
+
+  beforeEach(inject(function(_$controller_, _$rootScope_, _$httpBackend_) {
+    $controller = _$controller_;
+    $scope = _$rootScope_.$new();
+    $httpBackend = _$httpBackend_;
+  }));
+
+  describe('when initializing controller', function() {
+    var controller = $controller('editProfileCtrl', {$scope: $scope});
+    var profiles = [{"name": "profile1", "id": 1 }, {"name": "profile2", "id": 2 }];
+
+    it('should get and store all profiles from database', function() {
+      $httpBackend.expectGET('http://localhost/profiles').respond(200, profiles);
+      $httpBackend.flush();
+      expect($scope.profiles).toEqual(profiles);
+    });
+
+    it('should do nothing on failed connection to database when getting\
+     profiles', function() {
+      $httpBackend.expectGET(URL + '/profiles').respond(400);
+      $httpBackend.flush();
+      expect($scope.error).toBeTruthy();
+    });
+  });
+```
+
+Como se pode notar, o serviço $httpBackend é normalmente injetado em nosso teste, e uma variável mock $httpBackend é criada. Há duas instruções que precisam de atenção:
+
+```javascript
+$httpBackend.expectGET('http://localhost:3000/profiles').respond(200, profiles);
+$httpBackend.flush();
+```
+
+A primeira, `expectGET(URL)`, significa algo como "espera-se que a aplicação faça uma requisição get para tal URL)". O final desta linha, `.respond(RESPOSTA)` especifica qual a resposta da requisição. Como parâmetro, passamos o código da resposta e, opcionalmente, um objeto (neste caso, a variável profiles. Os códigos de resposta são os comuns para requisições HTTP, e podem ser consultados [aqui](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes).
+
+A segunda, `$httpBackend.flush()`, faz com que o método sendo testado acione suas funções assíncronas, no caso enviando as requisições para o servidor. Portanto, sem o `flush()`, o teste não funciona.
+
+Após o `flush()`, o teste verifica todas as requisições feitas. Se alguma delas não era esperada (se um expectGET, expectPUT etc não foi feito para ela), o teste retornará um erro. O mesmo acontece se uma requisição esperada não foi realizada.
+
+Nota: o framework Ionic carrega todas as páginas HTML no início da aplicação. Quando o `flush()` é acionado, ele considera todas as páginas carregadas como requisições. Se não há um expectGET para cada uma delas, o teste quebra. Contudo, como é trabalhoso criar um expect para cada um deles, é possível generalizar todas elas usando REGEX:
+
+```javascript
+ beforeEach(inject(function(_$controller_, _$rootScope_, _$httpBackend_) {
+    $controller = _$controller_;
+    $scope = _$rootScope_.$new();
+    $httpBackend = _$httpBackend_;
+    $httpBackend.when('GET', /\.html$/).respond('');
+  }));
+```
+
+Leia a [documentação oficial](https://docs.angularjs.org/api/ngMock/service/$httpBackend) para mais detalhes.
+
+
+####$ionicPopup
+
+####$state
+
+####$timeout
+
+####then
+
