@@ -140,6 +140,12 @@ A arquitetura MVC definida previamente descreve que existem Models, Views e Cont
 * **Visão (views)** - Controle de layout e definição de design. A visão é controlada pelo Ionic e o Firebase.
 * **Controles (controllers)** - Tráfego de informações entre todas as camadas, principalmente entre o Ruby on Rails e o Ionic Framework 
 
+###5.3 Diagrama de Classes  
+Para visualizar as classes principais da aplicação em seus respectivos pacotes, foi montado um diagrama de classes de especificação. A paritr dele, é possível observar de forma mais detalhada como as classes estão organizadas em seus devidos arquivos dentro da aplicação. 
+![Diagrama de classes](http://i.imgur.com/BgCCS5w.png)  
+
+Figura 4: Diagrama de Classes
+
 ##6. Visão de Implantação
 O projeto do site do observatório de resíduos foi desenvolvido em PHP e hoje se encontra funcionando em um servidor web e banco de dados MySQL. Utilizando Ionic desenvolveremos o aplicativo para Android e IOS sendo assim disponibilizado nas respectivas lojas dos sistemas, mas além dos recursos do próprio celular em que foi instalado o aplicativo iremos utilizar um servidor web com Ruby on Rails para responder algumas requisições do aplicativo e conectar os usuários com o banco de dados central do projeto.  
 
