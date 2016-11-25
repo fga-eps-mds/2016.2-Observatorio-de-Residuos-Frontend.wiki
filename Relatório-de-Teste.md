@@ -9,7 +9,8 @@
 | 0.3        | 21/09/2016 | Comentários sobre os testes                                    | Cauê            |
 | 1.0        | 21/09/2016 | Adaptação para a wiki do relatório de teste                    | Cauê            |
 | 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
-| 1.2        | 25/11/2016 | Inserção do TC01, TC02 e TC03                                  | Cauê            |
+| 1.2        | 24/11/2016 | Inserção do TC01, TC02 e TC03                                  | Cauê            |
+| 1.3        | 25/11/2016 | Inserção do TC08 e TC13                                        | Cauê            |
      
 
 ## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
@@ -120,6 +121,8 @@
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC08 - Apagar Incidente | - | Ter apagado um incidente ao fazer uma denúncia | Incidente apagado ao fazer a denúncia     | Sucesso   |
+| TC08 - Apagar Incidente | - | Ter apagado um incidente ao fazer uma denúncia | Incidente não apagado ao fazer a denúncia | Insucesso |
 
 
 ## [**TC09 - Monitorar incidentes**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc09---monitorar-incidentes)
@@ -154,6 +157,8 @@
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC08 - Apagar Pev | - | Ter apagado uma pev ao fazer uma denúncia | Pev apagada ao fazer a denúncia     | Sucesso   |
+| TC08 - Apagar Pev | - | Ter apagado uma pev ao fazer uma denúncia | Pev não apagada ao fazer a denúncia | Insucesso |
 
 
 ## [**TC14 - Eu vi / não vi PEV**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc14---eu-vi--n%C3%A3o-vi-pev)
