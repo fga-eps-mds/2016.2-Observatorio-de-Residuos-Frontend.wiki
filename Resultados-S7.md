@@ -56,7 +56,9 @@ Não houve.
 | Final de semestre, tudo acabando      |                                 |
 | Hangouts exóticos nessa última sprint |                                 |
 
-**Análise Scrum Master:**
+**Análise Scrum Master:**  
+  
+Essa foi a sprint final de desenvolvimento. Percebe-se por meio da retrospectiva que, pela visão da equipe, o projeto foi finalizado com sucesso. A última sprint foi prolongada e utilizada para finalizar todos os débitos e dívidas ainda existentes, e todos os seus objetivos foram atingidos com sucesso. O ânimo e a produtividade da equipe atingiram níveis inéditos neste momento, com a chegada do término das atividades, todas sendo concluídas a tempo e de forma organizada.  
 ##Métricas Produto
 ###1. GPA Back-end
 ![]()
