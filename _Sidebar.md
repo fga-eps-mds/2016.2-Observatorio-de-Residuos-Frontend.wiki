@@ -98,6 +98,7 @@
 * [Heroku] (https://www.heroku.com/)
 * [Ionic Framework] (http://ionicframework.com/)
 * [Jasmine] (https://jasmine.github.io/)
+* [Karma] (https://karma-runner.github.io/1.0/index.html)
 * [RSpec] (http://rspec.info/)
 * [Ruby on Rails] (http://rubyonrails.org/)
 
