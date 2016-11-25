@@ -11,9 +11,10 @@
 | 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
 | 1.2        | 24/11/2016 | Inserção do TC01 ao TC03                                       | Cauê            |
 | 1.3        | 25/11/2016 | Inserção do TC08 ao TC10 e TC13 ao TC17                        | Cauê            |
+| 1.4        | 25/11/2016 | Inserção do TC06, TC07, TC11 e TC12                            | Cauê            |
      
 
-## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
+## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
@@ -32,7 +33,7 @@
 | TC02 - Visualizar Tô Contribuindo | - | Aparecer informações de um projeto ao clicar nele                                     | Apareceu informações de um projeto ao clicar nele                                     | Sucesso |
 
 
-## [**TC03 - Visualizar PEVs**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc03---visualizar-pevs)                                  |
+## [**TC03 - Visualizar PEVs**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc03---visualizar-pevs)                                  
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
@@ -101,20 +102,47 @@
 ### **Entrada dos Testes**
 |     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
 |:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+| TC06 - Informar Incidente | Foto pela câmera  | Com ou sem foto        | -                        |
+| TC06 - Informar Incidente | Foto pela galeria | Com ou sem foto        | -                        |
+| TC06 - Informar Incidente | Nome              | Qualquer caractere     | Sem preenchimento        |
+| TC06 - Informar Incidente | Tipo              | Qualquer tipo colocado | Sem nenhum tipo colocado |
+| TC06 - Informar Incidente | Descrição         | Qualquer caractere     | Sem preenchimento        |
 
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC06 - Informar Incidente | Foto pela câmera   | Foto da câmera cadastrada  | Foto da câmera cadastrada  | Sucesso |
+| TC06 - Informar Incidente | Foto pela galeria  | Foto da galeria cadastrada | Foto da galeria cadastrada | Sucesso |
+| TC06 - Informar Incidente | Nome válido        | Nome cadastrado            | Nome cadastrado            | Sucesso |
+| TC06 - Informar Incidente | Nome inválido      | Nome não cadastrado        | Nome não cadastrado        | Sucesso |
+| TC06 - Informar Incidente | Tipo inválido      | Tipo cadastrado            | Tipo cadastrado            | Sucesso |
+| TC06 - Informar Incidente | Tipo inválido      | Tipo não cadastrado        | Tipo não cadastrado        | Sucesso |
+| TC06 - Informar Incidente | Descrição válida   | Descrição cadastrada       | Descrição cadastrada       | Sucesso |
+| TC06 - Informar Incidente | Descrição inválida | Descrição não cadastrada   | Descrição não cadastrada   | Sucesso |
 
 
 ## [**TC07 - Editar Incidente**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc07---editar-incidente)
 ### **Entrada dos Testes**
 |     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
 |:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+| TC07 - Editar Incidente | Foto pela câmera  | Com ou sem foto        | -                        |
+| TC07 - Editar Incidente | Foto pela galeria | Com ou sem foto        | -                        |
+| TC07 - Editar Incidente | Nome              | Qualquer caractere     | Sem preenchimento        |
+| TC07 - Editar Incidente | Tipo              | Qualquer tipo colocado | Sem nenhum tipo colocado |
+| TC07 - Editar Incidente | Descrição         | Qualquer caractere     | Sem preenchimento        |
 
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC07 - Editar Incidente | -                  | Aparecer a tela de editar incidente quando clicado para editar incidente | Apareceu a tela de editar incidente quando clicado para editar incidente | Sucesso |
+| TC07 - Editar Incidente | Foto pela câmera   | Foto da câmera cadastrada  | Foto da câmera cadastrada  | Sucesso |
+| TC07 - Editar Incidente | Foto pela galeria  | Foto da galeria cadastrada | Foto da galeria cadastrada | Sucesso |
+| TC07 - Editar Incidente | Nome válido        | Nome cadastrado            | Nome cadastrado            | Sucesso |
+| TC07 - Editar Incidente | Nome inválido      | Nome não cadastrado        | Nome não cadastrado        | Sucesso |
+| TC07 - Editar Incidente | Tipo inválido      | Tipo cadastrado            | Tipo cadastrado            | Sucesso |
+| TC07 - Editar Incidente | Tipo inválido      | Tipo não cadastrado        | Tipo não cadastrado        | Sucesso |
+| TC07 - Editar Incidente | Descrição válida   | Descrição cadastrada       | Descrição cadastrada       | Sucesso |
+| TC07 - Editar Incidente | Descrição inválida | Descrição não cadastrada   | Descrição não cadastrada   | Sucesso |
 
 
 ## [**TC08 - Apagar incidente**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc08---apagar-incidente)
@@ -146,20 +174,47 @@
 ### **Entrada dos Testes**
 |     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
 |:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+| TC11 - Informar Pev | Foto pela câmera  | Com ou sem foto        | -                        |
+| TC11 - Informar Pev | Foto pela galeria | Com ou sem foto        | -                        |
+| TC11 - Informar Pev | Nome              | Qualquer caractere     | Sem preenchimento        |
+| TC11 - Informar Pev | Tipo              | Qualquer tipo colocado | Sem nenhum tipo colocado |
+| TC11 - Informar Pev | Descrição         | Qualquer caractere     | Sem preenchimento        |
 
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC11 - Informar PEV | Foto pela câmera   | Foto da câmera cadastrada  | Foto da câmera cadastrada  | Sucesso |
+| TC11 - Informar PEV | Foto pela galeria  | Foto da galeria cadastrada | Foto da galeria cadastrada | Sucesso |
+| TC11 - Informar PEV | Nome válido        | Nome cadastrado            | Nome cadastrado            | Sucesso |
+| TC11 - Informar PEV | Nome inválido      | Nome não cadastrado        | Nome não cadastrado        | Sucesso |
+| TC11 - Informar PEV | Tipo inválido      | Tipo cadastrado            | Tipo cadastrado            | Sucesso |
+| TC11 - Informar PEV | Tipo inválido      | Tipo não cadastrado        | Tipo não cadastrado        | Sucesso |
+| TC11 - Informar PEV | Descrição válida   | Descrição cadastrada       | Descrição cadastrada       | Sucesso |
+| TC11 - Informar PEV | Descrição inválida | Descrição não cadastrada   | Descrição não cadastrada   | Sucesso |
 
 
 ## [**TC12 - Editar PEV**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc12---editar-pev)
 ### **Entrada dos Testes**
 |     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
 |:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+| TC12 - Editar PEV | Foto pela câmera  | Com ou sem foto        | -                        |
+| TC12 - Editar PEV | Foto pela galeria | Com ou sem foto        | -                        |
+| TC12 - Editar PEV | Nome              | Qualquer caractere     | Sem preenchimento        |
+| TC12 - Editar PEV | Tipo              | Qualquer tipo colocado | Sem nenhum tipo colocado |
+| TC12 - Editar PEV | Descrição         | Qualquer caractere     | Sem preenchimento        |
 
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC12 - Editar PEV | -                  | Aparecer a tela de editar pev quando clicado para editar pev | Apareceu a tela de editar pev quando clicado para editar pev | Sucesso |
+| TC12 - Editar PEV | Foto pela câmera   | Foto da câmera cadastrada  | Foto da câmera cadastrada  | Sucesso |
+| TC12 - Editar PEV | Foto pela galeria  | Foto da galeria cadastrada | Foto da galeria cadastrada | Sucesso |
+| TC12 - Editar PEV | Nome válido        | Nome cadastrado            | Nome cadastrado            | Sucesso |
+| TC12 - Editar PEV | Nome inválido      | Nome não cadastrado        | Nome não cadastrado        | Sucesso |
+| TC12 - Editar PEV | Tipo inválido      | Tipo cadastrado            | Tipo cadastrado            | Sucesso |
+| TC12 - Editar PEV | Tipo inválido      | Tipo não cadastrado        | Tipo não cadastrado        | Sucesso |
+| TC12 - Editar PEV | Descrição válida   | Descrição cadastrada       | Descrição cadastrada       | Sucesso |
+| TC12 - Editar PEV | Descrição inválida | Descrição não cadastrada   | Descrição não cadastrada   | Sucesso |
 
 
 ## [**TC13 - Apagar PEV**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc13---apagar-pev)
