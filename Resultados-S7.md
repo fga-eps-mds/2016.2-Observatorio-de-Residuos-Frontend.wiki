@@ -61,13 +61,13 @@ Não houve.
 Essa foi a sprint final de desenvolvimento. Percebe-se por meio da retrospectiva que, pela visão da equipe, o projeto foi finalizado com sucesso. A última sprint foi prolongada e utilizada para finalizar todos os débitos e dívidas ainda existentes, e todos os seus objetivos foram atingidos com sucesso. O ânimo e a produtividade da equipe atingiram níveis inéditos neste momento, com a chegada do término das atividades, todas sendo concluídas a tempo e de forma organizada.  
 ##Métricas Produto
 ###1. GPA Back-end
-![GPA - back-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Backend)
+[GPA - back-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Backend)
 ###2. GPA Front-end
-![GPA - Front-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos)
+[GPA - Front-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos)
 ###3. Coverage Back-end
-![GPA - back-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Backend/coverage)
+[GPA - back-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Backend/coverage)
 ###4. Coverage Front-end
-![GPA - Front-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos/coverage)
+[GPA - Front-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos/coverage)
 
 **Análise Scrum Master e Tracker:** Ao final dessa última sprint tivemos alguns problemas nos quais prejudicaram o gpa em ambos os repositórios, sendo focado apenas na finalização de nosso app, e dando uma importância a mais na cobertura do código, conseguimos com isso alcançar o valor desejado da cobertura em ambos repositórios. 
 
