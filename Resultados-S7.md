@@ -18,7 +18,7 @@ Essas métricas associadas refletem muitos dos itens abordados na **retrospectiv
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
 
-![](http://i.imgur.com/HYRUcGo.png)
+![](http://i.imgur.com/egkXZ33.png)
 
 ###2.Burn Down
 ![](http://i.imgur.com/Jxd7kbt.png)
