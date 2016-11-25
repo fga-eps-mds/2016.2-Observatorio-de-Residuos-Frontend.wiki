@@ -13,7 +13,7 @@ JavaScript é lindo. Coisas realmente fantásticas que vemos em páginas da web 
 
 Já o [Jasmine](https://jasmine.github.io/) é um framework para testes unitários em JavaScript. Assim como existe o JUnit para Java, e o RSpec para Ruby, com o Jasmine é possível pôr à prova o código JS criado, rodando-o em um navegador real (afinal, JavaScript opera sobre páginas HTML). Este diário de bordo introduz testes unitários em Jasmine, usando exemplos observados durante o desenvolvimento da aplicação em Ionic.
 
-###Ferramentas que necessitamos
+###Ferramentas necessárias
 As seguintes ferramentas e versões foram utilizadas:
 
 * Node v.4.5.0
@@ -30,7 +30,7 @@ Angular-Mocks é uma biblioteca que contém o módulo angular ngMock. É usada p
 
 TODO
 
-###Primeiro teste e como testar uma controller
+###Primeiro teste: como testar uma controller
 
 A melhor maneira de mostrar a sintaxe e lógica do Jasmine é aplicando-as em um teste real. Portanto, considere o seguinte HTML:
 
@@ -178,10 +178,49 @@ $scope.increment();
 $scope.increment();
 expect($scope.counter).toEqual(3);
 ```
+###Os espiões do Jasmine
 
-###Experiências de Testes
+Uma das características mais interessantes do Jasmine é a mecânica de espiões que ele implementa. Um espião é um objeto que, ao ser criado, passa a continuamente observar uma função especificada. Este espião será, então, capaz de reportar quantas vezes aquela função foi chamada durante a execução do código, com que parâmetros foi chamada, o que ela retornou etc.
 
-Sabendo-se como é a estrutura básica de um teste, em tese já seria possível enfrentar alguns dos mais comuns desafios encontrados em códigos JavaScript. Contudo, em muitos casos, o testador acaba encontrado serviços bem específicos do angular que requerem abordagens também específicas. Logo, a cada novo teste, havia um novo desafio a ser superado.
+Por exemplo:
+
+```javascript
+spyOn($state, 'go');
+```
+
+A linha acima cria um espião que inspeciona o método go do serviço $state. Assim, sempre que um `$state.go` é chamado, o espião saberá. Inclusive, se a função for chamada com parâmetros, como `$state.go('home');`, o espião também será capaz de reportar isso.
+
+Exemplos de expectativas que podem ser usadas com espiões são:
+
+```javascript
+expect($state.go).toBeDefined();
+expect($state.go).toHaveBeenCalled();
+expect($state.go).toHaveBeenCalledWith('home');
+```
+
+As três expectativas acima são verdadeiras. O espião, chamado $state.go, está definido, foi chamado, e foi chamado com o parâmetro 'home'.
+
+Nota: repare na sintaxe aplicada no uso de espiões. Na declaração, o método `spyOn()` recebe dois parâmetros: um objeto e uma string. A string representa a função do objeto que está no primeiro parâmetro, mas não utiliza os comuns parêntesis que representam funções. Portanto, se houvesse um objeto chamado "user", e ele possuísse uma função chamada "callMom()", a declaração do espião seria `spyOn(user, 'callMom')`.
+
+Nas expectativas, também não se usa parêntesis para declarar os espiões, como pode ser observado em `expect($state.go).toHaveBeenCalled();`.
+
+Outra coisa importante é que os espiões impedem que a função funcione de verdade. Quando chamada, a função que contém um espião não implementará sua execução no teste. Na maioria das vezes, isto não interfere no que está sendo testado. Por exemplo, `$state.go()` é uma função que realiza a navegação de telas, e não faz sentido que seja executada em um teste. Contudo, caso haja a necessidade de se realizar a execução da função sendo inspecionada, basta chamar o espião da seguinte maneira:
+
+```javascript
+spyOn($state, 'go').and.callThrough();
+```
+
+Por fim, há casos em que é necessário forçar o espião a retornar um valor ou função específica. Por exemplo, por vezes é preciso fazer com que um espião retorne uma função chamada then() (exemplos serão vistos adiante). Para fazer isso, utiliza-se:
+
+```javascript
+spyOn(objeto, 'função').and.callFake(function(){});
+```
+
+O método `.and.callFake()` sempre recebe uma função como parâmetro, e podemos usá-la para retornar o que quisermos. Mais informações podem ser obitidas na [documentação oficial](https://jasmine.github.io/2.5/introduction) do Jasmine.
+
+###Experiências de testes
+
+Sabendo-se como é a estrutura básica de um teste, em tese já seria possível enfrentar alguns dos mais comuns desafios encontrados em códigos JavaScript. Contudo, em muitos casos, o testador acaba encontrando serviços bem específicos do angular que requerem abordagens também específicas. Logo, a cada novo teste, havia um novo desafio a ser superado.
 
 A seguir estão relatadas as experiências vividas pelo time de desenvolvimento durante a elaboração dos testes unitários. Os relatos estão separados por serviço do AngularJS, para facilitar eventuais consultas.
 
@@ -245,8 +284,11 @@ describe('EditProfileCtrl', function(){
     $httpBackend = _$httpBackend_;
   }));
 
-  describe('when initializing controller', function() {
+  beforeEach(function() {
     var controller = $controller('editProfileCtrl', {$scope: $scope});
+  });
+
+  describe('when initializing controller', function() {
     var profiles = [{"name": "profile1", "id": 1 }, {"name": "profile2", "id": 2 }];
 
     it('should get and store all profiles from database', function() {
@@ -292,10 +334,159 @@ Leia a [documentação oficial](https://docs.angularjs.org/api/ngMock/service/$h
 
 
 ####$ionicPopup
+Os popups do Ionic são uma maneira elegante de exibir mensagens para o usuário. Existem vários tipos de popups, mas todos acabam seguindo a mesma lógica ao serem testados. Um exemplo de aplicação dos popups do Ionic seria:
 
-####$state
+```javascript
+$sope.alertSuccess = function() {
+  var alertPopup = $ionicPopup.alert({
+    title: 'Edição realizada com sucesso',
+    template: 'Obrigado por contribuir!'
+  });
+};
 
-####$timeout
+```
 
-####then
-####
+Ou então:
+
+```javascript
+ $scope.confirmEdit = function(editedObject, oldObject) {
+  $ionicPopup.confirm({
+   title: 'Edição',
+   template: 'Deseja finalizar a edição?'
+  })
+  .then(function(confirmation) {
+   if (confirmation == true) {
+    $scope.object = editedObject;
+   } else {
+    $scope.object = oldObject;
+   }
+  });
+ };
+```
+
+#####Teste
+
+Um popup de alerta é chamado durante a execução do método `confirmEdit()`, com o único intuito de passar uma mensagem rápida ao usuário. Testar isto é fácil:
+
+```javascript
+describe('EditProfileCtrl', function(){
+  var $controller;
+  var $scope;
+  var $ionicPopup;
+
+  beforeEach(module('app'));
+
+  beforeEach(inject(function(_$controller_, _$rootScope_, _$ionicPopup_) {
+    $controller = _$controller_;
+    $scope = _$rootScope_.$new();
+    $ionicPopup = _$ionicPopup_;
+  }));
+
+  beforeEach(function() {
+    var controller = $controller('editProfileCtrl', {$scope: $scope});
+  });
+
+  it('should show an alert popup', function() {
+    spyOn($ionicPopup, 'alert');
+    $scope.alertSuccess();
+    expect($ionicPopup.alert).toHaveBeenCalledWith({title: 'Edição realizada com sucesso', template: 'Obrigado por contribuir!'});
+  });
+
+});
+```
+Colocamos um espião sobre o popup, executamos o método, e esperamos que o espião tenha sido chamado com o template original do método. Assim, qualquer alteração no template fará com que o teste falhe. Se isto não for uma característica desejada, é possível testar apenas com `expect($ionicPopup.alert).toHaveBeenCalled();`. Desta forma, mudanças no template não serão consideradas.
+
+
+Já um popup de confirmação requer uma atenção um pouco maior. Primeiro porque seu bloco de instruções somente funciona após um clique do usuário (por isso a função é assíncrona, apresentando um "then"). Segundo porque há duas possibilidades de resposta: o usuário pode confirmar ou cancelar a operação. Um teste possível para esta função seria:
+
+```javascript
+
+var editedObject = "edited object";
+var oldObject = "old object";
+
+it("Should show a confirmation dialog, and edit object on confirmation", function(){
+  spyOn($ionicPopup, "confirm").and.callFake(function() {
+    return {
+      then: function(confirmation) {
+        return confirmation(true);
+      }
+    };
+  });
+  $scope.confirmEdit(newObject, oldObject)
+  expect($ionicPopup.confirm).toHaveBeenCalled();
+  expect($scope.object).toEqual(editedObject);
+});
+
+it("Should show a confirmation dialog, and not edit object on cancelation", function(){
+  spyOn($ionicPopup, "confirm").and.callFake(function() {
+    return {
+      then: function(confirmation) {
+        return confirmation(false);
+      }
+    };
+  });
+  $scope.confirmEdit(newObject, oldObject)
+  expect($ionicPopup.confirm).toHaveBeenCalled();
+  expect($scope.object).toEqual(oldObject);
+});
+
+```
+
+Como, no teste, não há um usuário para clicar nos botões do popup, usamos a função .and.callFake dos espiões do Jasmine. Retornamos o método assíncrono then, que por sua vez é uma função que recebe outra função como parâmetro. Esta, chamada aqui de confirmation, é a que contém a resposta do usuário. É dentro dela que que está o bloco de código que queríamos testar em primeiro lugar. 
+
+Se retornarmos a confirmation com um parâmetro `true`, estamos representando uma confirmação do usuário. Já um parâmetro false representa um cancelamento. Assim, abordamos tanto o caso if quanto o caso else.
+
+####then (funções assíncronas)
+
+Funções assíncronas são aquelas que dependem de uma confirmação externa, seja de um servidor ou do usuário, por exemplo. No AngularJS, muitas funções deste tipo são implementadas com o then, que costuma ter o seguinte formato:
+
+```javascript
+objeto.funcao().then(function(success){});
+```
+
+Ou seja, o bloco de funções then somente é executado quando a função assíncrona obtém sua resposta. Um exemplo de função assíncrona seria:
+
+```javascript
+$scope.getLocation().then(function(position){
+  $scope.position = position;
+});
+```
+
+No exemplo acima, uma função que depende do localizador do navegador (ou do GPS do celular) é chamada. Após alguns milésimos, o localizador retorna a posição do usuário, que é guardada no escopo.
+
+#####Teste
+
+Como não se trabalha com funções assíncronas nos testes unitários (pelo menos, não normalmente), é preciso fazer com que o espião realize uma chamada falsa de sucesso ou fracasso. Um exemplo de teste seria:
+
+```javascript
+describe('locationCtrl', function(){
+  var $controller;
+  var $scope;
+
+  beforeEach(module('app'));
+
+  beforeEach(inject(function(_$controller_, _$rootScope_) {
+    $controller = _$controller_;
+    $scope = _$rootScope_.$new();
+  }));
+
+  beforeEach(function() {
+    var controller = $controller('locationCtrl', {$scope: $scope});
+  });
+
+  it("should get the user's location", function(){
+    spyOn($scope, 'getLocation').and.callFake(function() {
+      return {
+        then: function(success) {
+          return success({latitude: 10.10, longitude: 20.20});
+        }
+      }
+    });
+    $scope.getLocation();
+    expect($scope.position).toEqual({latitude: 10.10, longitude: 20.20});
+  });
+});
+
+```
+
+Criamos uma chamada falsa que retorna uma função chamada then. Esta, por sua vez, retorna uma função chamada success, que contém a resposta de posição.
