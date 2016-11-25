@@ -38,7 +38,7 @@ Angular-Mocks é uma biblioteca que contém o módulo angular ngMock. É usada p
 
 A melhor maneira de mostrar a sintaxe e lógica do Jasmine é aplicando-as em um teste real. Portanto, considere o seguinte HTML:
 
-index.html:
+#####index.html:
 ```html
 <html>
   <head>
@@ -53,7 +53,7 @@ index.html:
 </html>
 ```
 
-app.js:
+#####app.js:
 ```javascript
 angular.module('app', [])
  .controller('counterCtrl', function($scope) {
@@ -68,7 +68,7 @@ angular.module('app', [])
 O código acima (que importa o AngularJS pela CDN, sem a necessidade de nenhum download prévio) gera um botão e um contador, iniciado em 0. Toda vez que o botão é clicado, o contador aumenta em 1. Simples assim.
 Agora, um teste unitário para o bloco de JavaScript seria o seguinte:
 
-app_spec.js:
+#####app_spec.js:
 ```javascript
 describe('counterCtrl', function() {
   var $controller;
