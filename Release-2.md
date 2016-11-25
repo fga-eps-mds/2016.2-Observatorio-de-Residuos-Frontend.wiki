@@ -52,5 +52,4 @@ Este foi um primeiro contato de todos os membros da equipe com a metodologia de 
   
 ## 4. Recomendações  
   
-Com o término do semestre é evidente que toda a equipe acaba ficando sobrecarregada, considerando a quantidade de diferentes atividades e projetos com os quais cada membro deve lidar. Este é um momento crucial de foco e atenção, para que as prioridades se mantenham e o desenvolvimento continue constante.    
-OBS: Equipe com sintonia muito boa entre os integrantes aumenta muito a produtividade.
+Com o término do semestre é evidente que toda a equipe acaba ficando sobrecarregada, considerando a quantidade de diferentes atividades e projetos com os quais cada membro deve lidar. Este é um momento crucial de foco e atenção, para que as prioridades se mantenham e o desenvolvimento continue constante. OBS: Liga o KoF!

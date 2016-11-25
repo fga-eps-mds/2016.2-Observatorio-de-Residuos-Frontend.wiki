@@ -91,10 +91,13 @@
 * [Web] (http://observatorioderesiduos.unb.br/)
 
 ## **Ferramentas**
-* [Ionic Framework] (http://ionicframework.com/)
 * [AngularJS] (https://angularjs.org/)
-* [Ruby on Rails] (http://rubyonrails.org/)
+* [Cloudinary] (http://cloudinary.com/)
+* [Firebase] (https://firebase.google.com/?hl=pt-br)
 * [Google Maps API] (https://developers.google.com/maps/?hl=pt-br)
+* [Heroku] (https://www.heroku.com/)
+* [Ionic Framework] (http://ionicframework.com/)
+* [Ruby on Rails] (http://rubyonrails.org/)
 
 ## **MDS-GPP/2-2016**
 * [Métodos de Desenvolvimento de Software] (https://github.com/fga-gpp-mds/00-Disciplina/wiki/M%C3%A9todos-de-Desenvolvimento-de-Software)
