@@ -30,7 +30,7 @@ Durante a execução da segunda Release, foi possível observar a diferença ent
 * Equipe entusiasmada após a adaptação à tecnologia  
 * Bom relacionamento entre os membros da equipe  
 * Equipe dinâmica - adaptável e receptiva a desafios  
-* Teste no [ruby on rails] (http://rubyonrails.org/) e no [javascript] (https://www.javascript.com/)
+* Teste no [Ruby on Rails] (http://rubyonrails.org/) e no [Javascript] (https://www.javascript.com/)
   
 ## 3. Lições Aprendidas  
   
@@ -38,7 +38,7 @@ Este foi um primeiro contato de todos os membros da equipe com a metodologia de 
   
 ### 3.1. Lições Positivas  
  
-* Percebemos que a metodologia ágil cria uma maior proximidade da equipe, e por mais que inicialmente seja problemática a sua adaptação, o espírito de equipe nos tornou mais produtivo e com disposição em ajudar e compartilhar conhecimento
+* Percebemos que a metodologia ágil cria uma maior proximidade da equipe, e por mais que inicialmente seja problemática a sua adaptação, o espírito de equipe nos tornou mais produtivos e com disposição em ajudar e compartilhar conhecimento
 * É importante está sempre em contato com o cliente por meio de reuniões presenciais, evitando dessa forma a criação de requisitos desnecessários. Nesse projeto realizou-se uma média de 1 reunião por Sprint, o que concluiu-se ser o necessário para manter essa boa relação.
 * Ionic pode ser muito bom e divertido, principalmente se o time possuir conhecimento prévio em front-end.
 * Percebemos que a designação de tarefas nos quais os membros se identificavam era muito mais prazerosa e produtiva
