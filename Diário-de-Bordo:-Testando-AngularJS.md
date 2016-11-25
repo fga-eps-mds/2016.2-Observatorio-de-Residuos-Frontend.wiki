@@ -95,13 +95,17 @@ Os testes são organizados em "describes" e "it"s. Um describe descreve o cenár
 No caso do Jasmine, o describe é uma função que recebe dois parâmetros: uma string, representando sua descrição, e uma função, dentro da qual será escrito o teste. 
 
 ```javascript
-describe('String', Function)
+describe('String', function(){
+
+})
 ```
 
 O mesmo vale para um it, sendo que ele é escrito dentro da função interior do describe.
 
 ```javascript
-it('String', Function)
+it('String', function(){
+
+})
 ```
 
 Agora, beforeEach é uma função do Jasmine que é executada antes de CADA cenário ou caso seguintes. Ou seja, se um beforeEach foi declarado antes de dois "it"s, ele seria executado duas vezes, antes de cada um deles. O mesmo vale para describes: caso um beforeEach fosse declarado antes de um describe, e este describe possuísse três "it"s, o beforeEach seria executado três vezes.
@@ -109,7 +113,9 @@ Agora, beforeEach é uma função do Jasmine que é executada antes de CADA cen�
 beforeEach é uma função que recebe um único parâmetro, sendo ele uma oura função.
 
 ```javascript
-beforeEach(Function)
+beforeEach(function(){
+  
+})
 ```
 Pois bem. No exemplo, temos a linha:
 
