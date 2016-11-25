@@ -45,6 +45,17 @@ Não houve.
 ###6.Retrospectiva
 
 
+| Gostei                                | Gostaria                        |
+|---------------------------------------|---------------------------------|
+| Acabou!                               | Que o ano acabasse logo         |
+| Deu tudo certo!                       | De ter o app para IOS           |
+| Wiki ficou bem completa               | Que nao aparecessem bugs no app |
+| Documentação ficou boa                |                                 |
+| De terminar minha US em um dia        |                                 |
+| Ver a galera preocupada em terminar   |                                 |
+| Final de semestre, tudo acabando      |                                 |
+| Hangouts exóticos nessa última sprint |                                 |
+
 **Análise Scrum Master:**
 ##Métricas Produto
 ###1. GPA Back-end
