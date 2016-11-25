@@ -44,7 +44,7 @@ Conseguimos através das observações feitas acerca do andamento do projeto dur
 * Não se preocupar com documentação é um pensamento errado  
 * Não procurar a ajuda dos membros para solução de problemas  
 * Não procurar os coaches para auxílio técnico no desenvolvimento  
-* Slackbot muito inteligente ficou irritante
+* [Slackbot] (https://mds-gpp-201602-ss.slack.com/apps/A0F81R8ET-slackbot) muito inteligente ficou irritante
   
 ### 3.2. Lições Positivas  
   
