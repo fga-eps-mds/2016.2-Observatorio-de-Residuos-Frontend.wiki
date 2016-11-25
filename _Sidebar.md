@@ -97,6 +97,8 @@
 * [Google Maps API] (https://developers.google.com/maps/?hl=pt-br)
 * [Heroku] (https://www.heroku.com/)
 * [Ionic Framework] (http://ionicframework.com/)
+* [Jasmine] (https://jasmine.github.io/)
+* [RSpec] (http://rspec.info/)
 * [Ruby on Rails] (http://rubyonrails.org/)
 
 ## **MDS-GPP/2-2016**
