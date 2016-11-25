@@ -40,8 +40,8 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | AC  | $11,260.19 | Valor Real                        |
 | PV  | $3,753.40  | Valor Planejado                   |
 | EV  | $2,971.44  | Valor Agregado                    |
-| CV  | -$8,288.75 | Variação de Custos                |
-| SV  | -$781.96   | Variação de Prazos                |
+| CV  | $0.00| Variação de Custos                |
+| SV  | -$781.96  | Variação de Prazos                |
 | SPI | 0.935      | Indíce de Desempenho de Prazo     |
 | CPI | 1.000      | Indíce de Desempenho de Custos    |
 **Análise Scrum Master:**
