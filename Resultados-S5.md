@@ -45,7 +45,6 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | SV  | -$1,094.74   | Variação de Prazos                |
 | SPI | 0.918       | Indíce de Desempenho de Prazo     |
 | CPI | 1.000       | Indíce de Desempenho de Custos    |
-**Análise Scrum Master:**
 
 ###6.Retrospectiva
 
