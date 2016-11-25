@@ -10,7 +10,7 @@
 | 1.0        | 21/09/2016 | Adaptação para a wiki do relatório de teste                    | Cauê            |
 | 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
 | 1.2        | 24/11/2016 | Inserção do TC01 ao TC03                                       | Cauê            |
-| 1.3        | 25/11/2016 | Inserção do TC08 ao TC10 e TC13 ao TC15                        | Cauê            |
+| 1.3        | 25/11/2016 | Inserção do TC08 ao TC10 e TC13 ao TC17                        | Cauê            |
      
 
 ## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
@@ -198,9 +198,12 @@
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC16 - Verificar cadastro de usuários | - | Cadastro do usuário pode ser revisado por um administrador | Sem resultado     | Insucesso |
 
 
 ## [**TC17 - Excluir Cadastros**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc17---excluir-cadastros)
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC17 - Excluir Cadastros | - | Desativar conta criada quando clicar em desativar conta na edição de perfil e confirmar a opção de desativar | Conta desativada quando clicado em desativar conta na edição de perfil e confirmado a opção de desativar | Sucesso |
+| TC17 - Excluir Cadastros | - | Não desativar conta criada quando clicar em desativar conta na edição de perfil e não confirmar a opção de desativar | Conta não desativada quando clicado em desativar conta na edição de perfil e não confirmado a opção de desativar | Sucesso |
