@@ -67,7 +67,7 @@ Essa foi a sprint final de desenvolvimento. Percebe-se por meio da retrospectiva
 ###3. Coverage Back-end
 [coverage - back-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Backend/coverage)
 ###4. Coverage Front-end
-[coverage - Front-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos/coverage)
+[coverage - Front-end](https://codeclimate.com/github/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/coverage)
 
 **Análise Scrum Master e Tracker:** Ao final dessa última sprint tivemos alguns problemas nos quais prejudicaram o gpa em ambos os repositórios, sendo focado apenas na finalização de nosso app, e dando uma importância a mais na cobertura do código, conseguimos com isso alcançar o valor desejado da cobertura em ambos repositórios. 
 
