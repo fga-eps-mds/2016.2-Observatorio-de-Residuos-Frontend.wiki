@@ -11,6 +11,7 @@
 | 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
 | 1.2        | 25/11/2016 | Inserção do TC01 - Visualizar Tô de Olho                       | Cauê            |
 | 1.3        | 25/11/2016 | Inserção do TC02 - Visualizar Tô Contribuindo                  | Cauê            |
+| 1.4        | 25/11/2016 | Inserção do TC03 - Visualizar Tô Contribuindo                  | Cauê            |
      
 
 ## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
@@ -23,12 +24,22 @@
 
 
 ## [**TC02 - Visualizar Tô Contribuindo**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc02---visualizar-t%C3%B4-contribuindo)
+### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
 | TC02 - Visualizar Tô Contribuindo | - | Aparecer todos os artigos cadastrados do Observatório de Resíduos na tela do usuário  | Apareceu todos os artigos cadastrados do Observatório de Resíduos na tela do usuário  | Sucesso |
 | TC02 - Visualizar Tô Contribuindo | - | Aparecer todos os projetos cadastrados do Observatório de Resíduos na tela do usuário | Apareceu todos os projetos cadastrados do Observatório de Resíduos na tela do usuário | Sucesso |
 | TC02 - Visualizar Tô Contribuindo | - | Aparecer informações de um artigo ao clicar nele                                      | Apareceu informações de um  artigo ao clicar nele                                     | Sucesso |
 | TC02 - Visualizar Tô Contribuindo | - | Aparecer informações de um projeto ao clicar nele                                     | Apareceu informações de um projeto ao clicar nele                                     | Sucesso |
+
+
+## [**TC03 - Visualizar PEVs**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc03---visualizar-pevs)                                  |
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC03 - Visualizar PEVs |   | Aparecer todos as pevs cadastradas no mapa                        | Apareceram todas as pevs cadastradas no mapa                        | Sucesso |
+| TC03 - Visualizar PEVs |   | Aparecer as pevs cadastradas pelo usuário em minhas marcações     | Aparecer as pevs cadastradas pelo usuário em minhas marcações       | Sucesso |
+| TC03 - Visualizar PEVs |   | Aparecer as pevs próximos ao usuário em marcações próximas        | Apareceram as pevs próximas ao usuário em marcações próximas        | Sucesso |
 
      
 ## [**TC04 - Criar Cadastro**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-teste#tc04---criar-cadastro)
