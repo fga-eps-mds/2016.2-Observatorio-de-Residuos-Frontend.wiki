@@ -10,7 +10,7 @@
 | 1.0        | 21/09/2016 | Adaptação para a wiki do relatório de teste                    | Cauê            |
 | 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
 | 1.2        | 24/11/2016 | Inserção do TC01 ao TC03                                       | Cauê            |
-| 1.3        | 25/11/2016 | Inserção do TC08 ao TC10, TC13 e TC14                          | Cauê            |
+| 1.3        | 25/11/2016 | Inserção do TC08 ao TC10 e TC13 ao TC15                        | Cauê            |
      
 
 ## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
@@ -179,9 +179,19 @@
 
 
 ## [**TC15 - Denunciar irregularidade**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc15---denunciar-irregularidade)
+### **Entrada dos Testes**
+|     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
+|:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+| TC15 - Denunciar irregularidade | Título    | Qualquer caractere | Sem preenchimento |
+| TC15 - Denunciar irregularidade | Descrição | Qualquer caractere | Sem preenchimento |
+
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC15 - Denunciar irregularidade | Título válido      | Título cadastrado com sucesso    | Título cadastrado com sucesso    | Sucesso |
+| TC15 - Denunciar irregularidade | Título inválido    | Título não cadastrado            | Título não cadastrado            | Sucesso |
+| TC15 - Denunciar irregularidade | Descrição válida   | Descrição cadastrada com sucesso | Descrição cadastrada com sucesso | Sucesso |
+| TC15 - Denunciar irregularidade | Descrição inválida | Descrição não cadastrada         | Descrição não cadastrada         | Sucesso |
 
 
 ## [**TC16 - Verificar cadastro de usuários**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc16---verificar-cadastro-de-usu%C3%A1rios)
