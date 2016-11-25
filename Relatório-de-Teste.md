@@ -37,9 +37,9 @@
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
-| TC03 - Visualizar PEVs |   | Aparecer todos as pevs cadastradas no mapa                        | Apareceram todas as pevs cadastradas no mapa                        | Sucesso |
-| TC03 - Visualizar PEVs |   | Aparecer as pevs cadastradas pelo usuário em minhas marcações     | Aparecer as pevs cadastradas pelo usuário em minhas marcações       | Sucesso |
-| TC03 - Visualizar PEVs |   | Aparecer as pevs próximos ao usuário em marcações próximas        | Apareceram as pevs próximas ao usuário em marcações próximas        | Sucesso |
+| TC03 - Visualizar PEVs | - | Aparecer todos as pevs cadastradas no mapa                        | Apareceram todas as pevs cadastradas no mapa                        | Sucesso |
+| TC03 - Visualizar PEVs | - | Aparecer as pevs cadastradas pelo usuário em minhas marcações     | Aparecer as pevs cadastradas pelo usuário em minhas marcações       | Sucesso |
+| TC03 - Visualizar PEVs | - | Aparecer as pevs próximos ao usuário em marcações próximas        | Apareceram as pevs próximas ao usuário em marcações próximas        | Sucesso |
 
      
 ## [**TC04 - Criar Cadastro**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-teste#tc04---criar-cadastro)
@@ -96,3 +96,87 @@
 | TC05 - Fazer login    | Email não cadastrado                             | Login com Email não realizado.               | Login com Email não realizado.               | Sucesso |
 | TC05 - Fazer login    | Senha está de acordo com o e-mail cadastrado     | Login com Senha correta feita com sucesso.   | Login com Senha correta feita com sucesso.   | Sucesso |
 | TC05 - Fazer login    | Senha não está de acordo com o e-mail cadastrado | Login com Senha errado não realizado.        | Login com Senha errado não realizado.        | Sucesso |
+
+
+## [**TC06 - Informar Incidente**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc06---informar-incidente)
+### **Entrada dos Testes**
+|     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
+|:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC07 - Editar Incidente**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc07---editar-incidente)
+### **Entrada dos Testes**
+|     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
+|:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC08 - Apagar incidente**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc08---apagar-incidente)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC09 - Monitorar incidentes**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc09---monitorar-incidentes)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC10 - Eu vi / não vi incidente**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc10---eu-vi--n%C3%A3o-vi-incidente)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC11 - Informar PEV**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc11---informar-pev)
+### **Entrada dos Testes**
+|     Casos de teste    |        Entrada       |                                                                Validado                                                                |                                           Invalidado                                          |
+|:---------------------:|:--------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC12 - Editar PEV**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc12---editar-pev)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC13 - Apagar PEV**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc13---apagar-pev)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC14 - Eu vi / não vi PEV**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc14---eu-vi--n%C3%A3o-vi-pev)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC15 - Denunciar irregularidade**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc15---denunciar-irregularidade)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC16 - Verificar cadastro de usuários**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc16---verificar-cadastro-de-usu%C3%A1rios)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+
+
+## [**TC17 - Excluir Cadastros**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc17---excluir-cadastros)
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
