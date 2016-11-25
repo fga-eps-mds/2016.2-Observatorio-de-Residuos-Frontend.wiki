@@ -18,10 +18,10 @@ Este documento tem por finalidade auto-avaliar a equipe em diversos aspectos, do
 Durante a execução da segunda Release, foi possível observar a diferença entre as metodologias de desenvolvimento utilizadas, especialmente no que está relacionado à dinâmica de equipe. A mudança de foco apresentada entre a metodologia tradicional e a ágil se tornou evidente pelas atividades executadas, pelo nível de comunicação e pelo gerenciamento da equipe. Equipe ficou bem mais integrada na release 2. 
   
 ### 2.1. Pontos Fracos  
-  
-* Demora na captação de conhecimento quanto a execução da coleta de métricas na metodologia ágil  
-* Equipe sem experiência de auto-organizável  
-* Equipe com disponibilidades divergentes  
+ 
+* Demora para adaptação da metodologia ágil
+* Demora para configuração da ferramenta de coleta de métricas    
+* Equipe com pouco disponibilidade de horário  
 * Membros se distanciavam do restante do time com certa frequência  
   
 ### 2.2. Pontos Fortes  
@@ -29,7 +29,7 @@ Durante a execução da segunda Release, foi possível observar a diferença ent
 * Equipe animada com o desenvolvimento ágil  
 * Equipe entusiasmada após a adaptação à tecnologia  
 * Bom relacionamento entre os membros da equipe  
-* Equipe dinâmica  
+* Equipe dinâmica - adaptável e receptiva a desafios  
 * Teste no ruby on rails e no javascript
   
 ## 3. Lições Aprendidas  
@@ -37,9 +37,11 @@ Durante a execução da segunda Release, foi possível observar a diferença ent
 Este foi um primeiro contato de todos os membros da equipe com a metodologia de desenvolvimento ágil. Foi tida como uma experiência de aprendizado, e a seguir encontra-se uma lista de algumas das muitas lições que a mesma trouxe.  
   
 ### 3.1. Lições Positivas  
-  
-* Encontrar formas de solucionar diferentes problemas que afetem o desenvolvimento e que possam surgir ao longo da execução do projeto  
-* Tecnologia  
+ 
+* Percebemos que a metodologia ágil cria uma maior proximidade da equipe, e por mais que inicialmente seja problemática a sua adaptação, o espírito de equipe nos tornou mais produtivo e com disposição em ajudar e compartilhar conhecimento
+* É importante está sempre em contato com o cliente por meio de reuniões presenciais, evitando dessa forma a criação de requisitos desnecessários. Nesse projeto realizou-se uma média de 1 reunião por Sprint, o que concluiu-se ser o necessário para manter essa boa relação.
+* Ionic pode ser muito bom e divertido, principalmente se o time possuir conhecimento prévio em front-end.
+* Percebemos que a designação de tarefas nos quais os membros se identificavam era muito mais prazerosa e produtiva
 * Importância do otimismo na equipe  
 * Ter retirado todas as frases registradas no slackbot      
 * Geekbot para fazer as dailys
@@ -47,8 +49,11 @@ Este foi um primeiro contato de todos os membros da equipe com a metodologia de 
 ### 3.2. Lições Negativas  
   
 * Falta de experiência causa dificuldades na disseminação do conhecimento pela equipe  
-* Falta de experiência no auto-organização impacta a produtividade nos métodos ágeis  
-* Acúmulo de débitos afeta todo o desenvolvimento  
+* Falta de experiência na auto-organização impacta na produtividade nos métodos ágeis  
+* Acúmulo de débitos afeta o desempenho da equipe  
+* Ionic mostrou-se muito instável em suas versões e muitas vezes com uma documentação falha
+* A falta de proximidade com os coaches pode gerar problemas
+
   
 ## 4. Recomendações  
   
