@@ -1,6 +1,4 @@
-##Métricas Time
-
-####Esclarecimentos
+##Esclarecimentos
 
 As métricas do time são analisadas com o objetivo de proporcionar uma melhora continua ao decorrer das sprints e ela ocorre da seguinte forma:
 
@@ -11,8 +9,10 @@ As métricas do time são analisadas com o objetivo de proporcionar uma melhora 
 5. **EVM Agile:** Indica como está sendo empregado o custo, o cronograma e o escopo, auxiliando a verificar objetivamente como está o desempenho e o progresso do projeto.
 6. **GPA:** Métrica definida pela ferramenta Code Climate, ele atribui uma nota que varia de 0.0 a 4.0 ao repositório do produto, baseado no tamanho do código e quantidade de problemas encontrados, como a duplicação de código.
 7. **Cobertura de código:** Uma porcentagem indicativa da cobertura alcançada pelos teste sobre o código, a fim de garantir que o código está operando da maneira correta. Está cobertura está sincronizada com a ferramenta Code Climate, entretanto foi feita utilizando o simplecov e o karma coverage para análise da cobertura antes de sincronizar com a branch default do projeto de ambos os repositórios.
+ 
+Essas métricas associadas refletem muitos dos itens abordados na **retrospectiva**, item 6 de métricas do time, por meio do gostei/gostaria e dão embasamento para a discussão de melhorias. 
 
-Essas métricas associadas refletem muitos dos itens abordados na **retrospectiva**, item 6, por meio do gostei/gostaria e dão embasamento para a discussão de melhorias. 
+##Métricas Time
 
 ###1. Participação em Reuniões
 
@@ -39,12 +39,10 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | AC  | $8,288.75  | Valor Real                        |
 | PV  | $1,720.31  | Valor Planejado                   |
 | EV  | $3,440.61  | Valor Agregado                    |
-| CV  | -$4,848.14 | Variação de Custos                |
-| SV  | $1,720.31  | Variação de Prazos                |
+| CV  | $0.00 | Variação de Custos                |
+| SV  | $0.00 | Variação de Prazos                |
 | SPI | 1.000      | Indíce de Desempenho de Prazo     |
 | CPI | 1.000      | Indíce de Desempenho de Custos    |
-
-**Análise Scrum Master:**
 
 ###6.Retrospectiva
 
