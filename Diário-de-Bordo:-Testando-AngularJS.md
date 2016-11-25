@@ -6,6 +6,13 @@
 3. [Primeiro Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#primeiro-teste-como-testar-uma-controller)
 4. [Espiões do Jasmine] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#os-espi%C3%B5es-do-jasmine)
 5. [Experiências] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#experi%C3%AAncias-de-testes)
+  * [$http] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#http)
+    * [Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste)
+  * [$ionicPopup] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#ionicpopup)
+    * [Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste-1)
+  * [then] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#then-fun%C3%A7%C3%B5es-ass%C3%ADncronas)
+    * [Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste-2)
+
 
 ###JavaScript, AngularJS e Jasmine
 JavaScript é lindo. Coisas realmente fantásticas que vemos em páginas da web são feitas com Javascript. Por si só, o HTML é só uma página estática, impressa em seu monitor, eternamente congelada. Enquanto o CSS torna essa página mais bonita, elegante, atrativa, o JavaScript torna tudo dinâmico e vivo.
