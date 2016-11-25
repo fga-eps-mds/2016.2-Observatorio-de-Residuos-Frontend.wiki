@@ -27,6 +27,8 @@
 
 * [5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)
 
+* [5.3 Diagrama de Classes](#53-diagrama-de-classes)
+
 [6. Visão de Processos] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-processos)
 
 [7. Visão de Dados](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)
