@@ -27,6 +27,7 @@ As métricassão analisadas com o objetivo de proporcionar uma melhora continua 
 Essas métricas associadas refletem muitos dos itens abordados na **retrospectiva**, item 6 de métricas do time, por meio do gostei/gostaria e dão embasamento para a discussão de melhorias. 
 
 ##Métricas Time
+
 ###1. Participação em Reuniões
 
 Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamento e daily meetings, onde P significa presente e F, falta.
