@@ -12,6 +12,7 @@
 | Firebase | Firebase é uma plataforma para desenvolvimento de aplicativos baseados em armazenamento e sincronização de dados em tempo real utilizando apenas código client-side. |
 | Frontend | Tudo o que for relacionado a ambiente browser. Nesta categoria podemos incluir HTML, CSS, Javascript, Flash, imagens, SVG, frameworks e bibliotecas. |
 | Git | Git é um sistema de controle de versão para o gerenciamento de código. Ele permite que equipes de desenvolvimento possam contribuir com códigos para o mesmo projeto sem causar conflitos no código. |
+| Heroku | Heroku é uma Platform-as-a-Service (PaaS) na nuvem que suporta várias linguagens de programação que é usado como um modelo de implantação de aplicativo e servidor web. |
 | HTML | A sigla HTML deriva da expressão Hyper Text Markup Language. Trata-se de uma linguagem de marcação utilizada para produzir páginas na Internet. |
 | Ionicons | Ionicons é um conjunto de ícones de código aberto criados para serem usados com Ionic. Ele inclui iOS, Material Design, e ícones de redes sociais, bem como uma vasta coleção de ícones comumente usados. Ionicons é incluído por padrão em distribuições Ionic, mas eles podem ser usados em qualquer projeto. |
 | JavaScript | JavaScript é uma linguagem de programação client-side. Ela é utilizada para controlar o HTML e o CSS para manipular comportamentos na página. |
