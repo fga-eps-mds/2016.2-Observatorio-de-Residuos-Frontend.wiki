@@ -8,8 +8,19 @@
 | 0.2        | 21/09/2016 | Inserção das imagens dos testes                                | Cauê            |
 | 0.3        | 21/09/2016 | Comentários sobre os testes                                    | Cauê            |
 | 1.0        | 21/09/2016 | Adaptação para a wiki do relatório de teste                    | Cauê            |
-| 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            |     
+| 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
+| 1.2        | 25/11/2016 | Inserção do TC01 - Visualizar Tô de Olho                       | Cauê            |
      
+
+## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
+### **Resultado dos Testes**
+|     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
+|:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC01 - Visualizar Tô de Olho | - | Aparecer todos os artigos cadastrados do Observatório de Resíduos na tela do usuário  | Apareceu todos os artigos cadastrados do Observatório de Resíduos na tela do usuário  | Sucesso |
+| TC01 - Visualizar Tô de Olho | - | Aparecer todos os projetos cadastrados do Observatório de Resíduos na tela do usuário | Apareceu todos os projetos cadastrados do Observatório de Resíduos na tela do usuário | Sucesso |
+| TC01 - Visualizar Tô de Olho | - | Aparecer informações de um artigo ao clicar nele                                      | Apareceu informações de um  artigo ao clicar nele                                     | Sucesso |
+| TC01 - Visualizar Tô de Olho | - | Aparecer informações de um projeto ao clicar nele                                     | Apareceu informações de um projeto ao clicar nele                                     | Sucesso |
+
      
 ## [**TC04 - Criar Cadastro**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-teste#tc04---criar-cadastro)
 ### **Entrada dos Testes**
