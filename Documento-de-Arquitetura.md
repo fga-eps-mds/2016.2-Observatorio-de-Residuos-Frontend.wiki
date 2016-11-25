@@ -145,7 +145,7 @@ O projeto do site do observatório de resíduos foi desenvolvido em PHP e hoje s
 
 ##7. Visão de Dados
 
-A versão web da aplicação foi modelada em PHP e possui base de dados MySQL. A aplicação mobile em desenvolvimento irá se utilizar desta base de dados já existente. 
+A versão web da aplicação foi modelada em PHP e possui base de dados MySQL. A aplicação mobile em desenvolvimento irá se utilizar desta base de dados já existente. Por utilizar uma base de dados externa já anteriormente implementada, não houve nenhuma decisão arquitetural afetada pela persistência de dados no sistema.
 
 ##8. Qualidade
 
