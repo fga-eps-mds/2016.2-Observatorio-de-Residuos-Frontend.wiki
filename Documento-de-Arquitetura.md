@@ -29,19 +29,9 @@
 
 [6. Visão de Processos] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-processos)
 
-[7. Visão de Implantação](#7-vis%C3%A3o-de-implanta%C3%A7%C3%A3o)
+[7. Visão de Dados](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)
 
-[8. Visão de Implementação] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#8-vis%C3%A3o-da-implementa%C3%A7%C3%A3o)
-
-* [8.1 Visão Geral](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#81-vis%C3%A3o-geral)
-
-* [8.2 Camadas](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#82-camadas)
-
-[9. Visão de Dados](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#9-vis%C3%A3o-de-dados)
-
-[10. Tamanho e Desempenho](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura#10-tamanho-e-desempenho)
-
-[11. Qualidade](#11-qualidade)
+[8. Qualidade](#8-qualidade)
 
 ##**Histórico de Versões**
 [Política de Versionamento](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Projeto#pol%C3%ADtica-de-versionamento)
@@ -150,33 +140,14 @@ A arquitetura MVC definida previamente descreve que existem Models, Views e Cont
 * **Visão (views)** - Controle de layout e definição de design. A visão é controlada pelo Ionic e o Firebase.
 * **Controles (controllers)** - Tráfego de informações entre todas as camadas, principalmente entre o Ruby on Rails e o Ionic Framework 
 
-##6. Visão de Processos        
-Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.
-
-##7. Visão de Implantação
+##6. Visão de Implantação
 O projeto do site do observatório de resíduos foi desenvolvido em PHP e hoje se encontra funcionando em um servidor web e banco de dados MySQL. Utilizando Ionic desenvolveremos o aplicativo para Android e IOS sendo assim disponibilizado nas respectivas lojas dos sistemas, mas além dos recursos do próprio celular em que foi instalado o aplicativo iremos utilizar um servidor web com Ruby on Rails para responder algumas requisições do aplicativo e conectar os usuários com o banco de dados central do projeto.  
 
-##8. Visão da Implementação
+##7. Visão de Dados
 
-Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e os subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.
+A versão web da aplicação foi modelada em PHP e possui base de dados MySQL. A aplicação mobile em desenvolvimento irá se utilizar desta base de dados já existente. 
 
-###8.1 Visão Geral
-
-Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. 
-
-###8.2 Camadas
-
-Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.
-
-##9. Visão de Dados
-
-Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.
-
-##10. Tamanho e Desempenho  
-             
-Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.
-
-##11. Qualidade
+##8. Qualidade
 
 Na arquitetura do sistema, são estabelecidas metas de qualidade e elas estão definidas desta forma:
 
