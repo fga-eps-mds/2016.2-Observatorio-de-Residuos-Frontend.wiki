@@ -1,10 +1,11 @@
 #Testando AngularJS com Jasmine
 ##Diário de Bordo
 ###Índice
-1. [JavaScript, AngularJS e Jasmine](#javascript-angularjs-e-jasmine)
-2. [Instalando o Ambiente](#instalando-o-ambiente)
-  * [Instalações](#instala%C3%A7%C3%B5es)
-3. [Primeiro Teste](#primeiro-teste)
+1. [JavaScript, AngularJS e Jasmine] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#javascript-angularjs-e-jasmine)
+2. [Ferramentas Necessárias] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#ferramentas-necess%C3%A1rias)
+3. [Primeiro Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#primeiro-teste-como-testar-uma-controller)
+4. [Espiões do Jasmine] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#os-espi%C3%B5es-do-jasmine)
+5. [Experiências] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#experi%C3%AAncias-de-testes)
 
 ###JavaScript, AngularJS e Jasmine
 JavaScript é lindo. Coisas realmente fantásticas que vemos em páginas da web são feitas com Javascript. Por si só, o HTML é só uma página estática, impressa em seu monitor, eternamente congelada. Enquanto o CSS torna essa página mais bonita, elegante, atrativa, o JavaScript torna tudo dinâmico e vivo.
@@ -25,10 +26,6 @@ As seguintes ferramentas e versões foram utilizadas:
 O [Karma](https://karma-runner.github.io/1.0/index.html) é uma ferramenta responsável por rodar testes em JavaScript. Permite que o código seja testado em múltiplos navegadores simultaneamente, inclusive em dispositivos móveis, e possui plugins que estendem suas funcionalidades.
 
 Angular-Mocks é uma biblioteca que contém o módulo angular ngMock. É usada para que possamos fazer o mock dos vários serviços do angular em nossos testes unitários. Simplificando um pouco as coisas, um mock é uma imitação de um objeto ou função real. Uma das razões para usá-los é que, por vezes, o objeto ou função real possui dependências demais, tornando complexa sua instanciação.
-
-###Instalando as ferramentas
-
-TODO
 
 ###Primeiro teste: como testar uma controller
 
