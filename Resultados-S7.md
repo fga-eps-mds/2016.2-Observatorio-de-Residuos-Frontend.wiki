@@ -21,7 +21,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ![](http://i.imgur.com/egkXZ33.png)
 
 ###2.Burn Down
-![](http://i.imgur.com/Jxd7kbt.png)
+![](http://i.imgur.com/jPZZT6T.png)
 ###3.Velocity
 ![](http://i.imgur.com/KvDdmvI.png)
 ###4.Débito Técnico
