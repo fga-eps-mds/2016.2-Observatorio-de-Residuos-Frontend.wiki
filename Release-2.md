@@ -30,7 +30,7 @@ Durante a execução da segunda Release, foi possível observar a diferença ent
 * Equipe entusiasmada após a adaptação à tecnologia  
 * Bom relacionamento entre os membros da equipe  
 * Equipe dinâmica - adaptável e receptiva a desafios  
-* Teste no ruby on rails e no javascript
+* Teste no [ruby on rails] (http://rubyonrails.org/) e no [javascript] (https://www.javascript.com/)
   
 ## 3. Lições Aprendidas  
   
@@ -43,18 +43,18 @@ Este foi um primeiro contato de todos os membros da equipe com a metodologia de 
 * Ionic pode ser muito bom e divertido, principalmente se o time possuir conhecimento prévio em front-end.
 * Percebemos que a designação de tarefas nos quais os membros se identificavam era muito mais prazerosa e produtiva
 * Importância do otimismo na equipe  
-* Ter retirado todas as frases registradas no slackbot      
-* Geekbot para fazer as dailys
+* Ter retirado todas as frases registradas no [slackbot] (https://slack.com/apps/A0F81R8ET-slackbot)      
+* [Geekbot] (https://geekbot.io/) para fazer as dailys
   
 ### 3.2. Lições Negativas  
   
 * Falta de experiência causa dificuldades na disseminação do conhecimento pela equipe  
 * Falta de experiência na auto-organização impacta na produtividade nos métodos ágeis  
 * Acúmulo de débitos afeta o desempenho da equipe  
-* Ionic mostrou-se muito instável em suas versões e muitas vezes com uma documentação falha
+* [Ionic] (https://ionic.io/) mostrou-se muito instável em suas versões e muitas vezes com uma documentação falha
 * A falta de proximidade com os coaches pode gerar problemas
 
   
 ## 4. Recomendações  
   
-Com o término do semestre é evidente que toda a equipe acaba ficando sobrecarregada, considerando a quantidade de diferentes atividades e projetos com os quais cada membro deve lidar. Este é um momento crucial de foco e atenção, para que as prioridades se mantenham e o desenvolvimento continue constante. OBS: Liga o KoF!
+Com o término do semestre é evidente que toda a equipe acaba ficando sobrecarregada, considerando a quantidade de diferentes atividades e projetos com os quais cada membro deve lidar. Este é um momento crucial de foco e atenção, para que as prioridades se mantenham e o desenvolvimento continue constante. OBS: Liga o [KoF] (https://pt.wikipedia.org/wiki/The_King_of_Fighters)!
