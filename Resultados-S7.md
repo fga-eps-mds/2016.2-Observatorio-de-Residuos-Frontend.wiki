@@ -23,7 +23,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 ###2.Burn Down
 ![](http://i.imgur.com/hYflM2D.png)
 ###3.Velocity
-![](http://i.imgur.com/Z11eH6Y.png)
+![](http://i.imgur.com/Jxd7kbt.png)
 ###4.Débito Técnico
 
 Não houve.
