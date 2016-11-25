@@ -56,5 +56,5 @@ Conseguimos através das observações feitas acerca do andamento do projeto dur
   
 ## 4. Recomendações  
   
-Com o final da release, observamos que as falhas e acertos influenciaram no decorrer do projeto, sendo que não foi totalmente negativo esse impacto causado, o que podendo ser visto pelo resultado entregue ao final desta release. Como recomendação, é importante garantir que os pontos positivos continuem ficando evidentes para a segunda release e não cometer os mesmos erros.
+Manter contato entre GPP e MDS é de extrema importância. Nessa primeira fase, ambos possuem muitos documentos a serem feitos e é recomendado que GPP auxilie MDS no elaboração dos documentos deles, para evitar problemas futuros.
 OBS: Não deem inteligência artificial com reconhecimento de muitas frases ao slackbot...fica um negócio bem bizarro!
