@@ -143,7 +143,7 @@ A arquitetura MVC definida previamente descreve que existem Models, Views e Cont
 * **Controles (controllers)** - Tráfego de informações entre todas as camadas, principalmente entre o Ruby on Rails e o Ionic Framework 
 
 ###5.3 Diagrama de Classes  
-Para visualizar as classes principais da aplicação em seus respectivos pacotes, foi montado um diagrama de classes de especificação. A paritr dele, é possível observar de forma mais detalhada como as classes estão organizadas em seus devidos arquivos dentro da aplicação. 
+Para visualizar as classes principais da aplicação em seus respectivos pacotes, foi montado um diagrama de classes de especificação. O mesmo oferece uma forma mais detalhada de visualização das classes mais importantes, bem como sua organização dentro da estrutura arquitetural montada para a aplicação em questão. Em conjunto com as demais visões, ele oferece uma compreensão plena de como o projeto está organizado e dividido.
 ![Diagrama de classes](http://i.imgur.com/BgCCS5w.png)  
 
 Figura 4: Diagrama de Classes
