@@ -9,7 +9,7 @@
 ## **Apresentações**
 
 * [Release 1](https://1drv.ms/p/s!Aj3PT42OIGb3hstyYSPhIzYL_xFwXg)
-* [Release 2]()
+* [Release 2](https://1drv.ms/p/s!Aj3PT42OIGb3hs9gT8wydTNYqo5E9w)
 
 ## **Release 1**
 ###Gerência de Projeto
