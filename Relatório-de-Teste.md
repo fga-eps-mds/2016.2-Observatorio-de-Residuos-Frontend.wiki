@@ -10,7 +10,7 @@
 | 1.0        | 21/09/2016 | Adaptação para a wiki do relatório de teste                    | Cauê            |
 | 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
 | 1.2        | 24/11/2016 | Inserção do TC01 ao TC03                                       | Cauê            |
-| 1.3        | 25/11/2016 | Inserção do TC08, TC09 e TC13                                  | Cauê            |
+| 1.3        | 25/11/2016 | Inserção do TC08 ao TC10, TC13 e TC14                          | Cauê            |
      
 
 ## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
@@ -138,6 +138,8 @@
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC10 - Eu vi / não vi incidente | - | Aparecer mais 1 ponto no ícone do eu vi incidente quando clicar no eu vi incidente e subir 1 ponto na pontuação geral do incidente          | Apareceu mais 1 ponto no ícone do eu vi incidente e subiu 1 ponto na pontuação geral do incidente      | Sucesso |
+| TC10 - Eu vi / não vi incidente | - | Aparecer mais 1 ponto no ícone do eu não vi incidente quando clicar no eu não vi incidente e descer 1 ponto na pontuação geral do incidente | Apareceu mais 1 ponto no ícone do eu não vi incidente e desceu 1 ponto na pontuação geral do incidente | Sucesso |
 
 
 ## [**TC11 - Informar PEV**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc11---informar-pev)
@@ -172,6 +174,8 @@
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC14 - Eu vi / não vi PEV | - | Aparecer mais 1 ponto no ícone do eu vi pev quando clicar no eu vi pev e subir 1 ponto na pontuação geral da pev | Apareceu mais 1 ponto no ícone do eu vi pev e subiu 1 ponto na pontuação geral da pev | Sucesso |
+| TC14 - Eu vi / não vi PEV | - | Aparecer mais 1 ponto no ícone do eu não vi pev quando clicar no eu não vi pev e descer 1 ponto na pontuação geral da pev | Apareceu mais 1 ponto no ícone do eu não vi pev e desceu 1 ponto na pontuação geral da pev | Sucesso |
 
 
 ## [**TC15 - Denunciar irregularidade**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc15---denunciar-irregularidade)
