@@ -38,8 +38,8 @@ Não houve.
 | AC  | $16,108.33  | Valor Real                        |
 | PV  | $1,563.92   | Valor Planejado                   |
 | EV  | $2,345.87   | Valor Agregado                    |
-| CV  | -$13,762.45 | Variação de Custos                |
-| SV  | $781.96     | Variação de Prazos                |
+| CV  | $0.00 | Variação de Custos                |
+| SV  | $0.00    | Variação de Prazos                |
 | SPI | 1.000       | Indíce de Desempenho de Prazo     |
 | CPI | 1.000       | Indíce de Desempenho de Custos    |
 ###6.Retrospectiva
