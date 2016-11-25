@@ -9,9 +9,7 @@
 | 0.3        | 21/09/2016 | Comentários sobre os testes                                    | Cauê            |
 | 1.0        | 21/09/2016 | Adaptação para a wiki do relatório de teste                    | Cauê            |
 | 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
-| 1.2        | 25/11/2016 | Inserção do TC01 - Visualizar Tô de Olho                       | Cauê            |
-| 1.3        | 25/11/2016 | Inserção do TC02 - Visualizar Tô Contribuindo                  | Cauê            |
-| 1.4        | 25/11/2016 | Inserção do TC03 - Visualizar Tô Contribuindo                  | Cauê            |
+| 1.2        | 25/11/2016 | Inserção do TC01, TC02 e TC03                                  | Cauê            |
      
 
 ## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
