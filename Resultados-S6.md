@@ -44,7 +44,7 @@ Abaixo pode-se visualizar a presenças nas reuniões de retrospectiva/planejamen
 | SPI | 0.946       | Indíce de Desempenho de Prazo     |
 | CPI | 1.000       | Indíce de Desempenho de Custos    |
 
-**Análise Scrum Master:**
+
 ###5.Retrospectiva
 
 | Gostei                                                                                              | Gostaria                                                                                                            |
