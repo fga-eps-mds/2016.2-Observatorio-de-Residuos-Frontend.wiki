@@ -20,7 +20,7 @@ Durante a execução da segunda Release, foi possível observar a diferença ent
 ### 2.1. Pontos Fracos  
   
 * Demora na captação de conhecimento quanto a execução da coleta de métricas na metodologia ágil  
-* Equipe sem experiência de auto-gerenciamento  
+* Equipe sem experiência de auto-organizável  
 * Equipe com disponibilidades divergentes  
 * Membros se distanciavam do restante do time com certa frequência  
   
@@ -47,7 +47,7 @@ Este foi um primeiro contato de todos os membros da equipe com a metodologia de 
 ### 3.2. Lições Negativas  
   
 * Falta de experiência causa dificuldades na disseminação do conhecimento pela equipe  
-* Falta de experiência no auto-gerenciamento impacta a produtividade nos métodos ágeis  
+* Falta de experiência no auto-organização impacta a produtividade nos métodos ágeis  
 * Acúmulo de débitos afeta todo o desenvolvimento  
   
 ## 4. Recomendações  
