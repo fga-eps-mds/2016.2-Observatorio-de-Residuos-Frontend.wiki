@@ -9,8 +9,8 @@
 | 0.3        | 21/09/2016 | Comentários sobre os testes                                    | Cauê            |
 | 1.0        | 21/09/2016 | Adaptação para a wiki do relatório de teste                    | Cauê            |
 | 1.1        | 03/09/2016 | Refatoração total do relatório de teste                        | Cauê            | 
-| 1.2        | 24/11/2016 | Inserção do TC01, TC02 e TC03                                  | Cauê            |
-| 1.3        | 25/11/2016 | Inserção do TC08 e TC13                                        | Cauê            |
+| 1.2        | 24/11/2016 | Inserção do TC01 ao TC03                                       | Cauê            |
+| 1.3        | 25/11/2016 | Inserção do TC08, TC09 e TC13                                  | Cauê            |
      
 
 ## [**TC01 - Visualizar Tô de Olho**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc01---visualizar-t%C3%B4-de-olho)                                  |
@@ -129,6 +129,9 @@
 ### **Resultado dos Testes**
 |     Casos de teste    |                      Entrada                     |              Resultado esperado              |               Resultado obtido               |  Obtido |
 |:---------------------:|:------------------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:-------:|
+| TC09 - Monitorar incidentes | - | Aparecer todas as informações do incidente cadastrado no mapa quando clica emcima do incidente no mapa. | Apareceram todas as informações do incidente clicado no mapa. | Sucesso |
+| TC09 - Monitorar incidentes | - | Aparecer todas as informações do incidente cadastrado pelo usuário na tela de minhas marcações quando clicado emcima. | Apareceram todas as informações do incidente cadastrados pelo usuário na tela de minhas marcações. | Sucesso |
+| TC09 - Monitorar incidentes | - | Aparecer todas as informações do incidente próximo ao usuário na tela de marcações próximas quando clicado emcima. | Apareceram todas as informações do incidente próximos ao usuário na tela de marcações próximas. | Sucesso |
 
 
 ## [**TC10 - Eu vi / não vi incidente**](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-uso#uc10---eu-vi--n%C3%A3o-vi-incidente)
