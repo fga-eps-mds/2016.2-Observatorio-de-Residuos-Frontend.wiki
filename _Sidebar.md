@@ -5,6 +5,7 @@
 * [Licença de Código Livre](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/blob/master/LICENSE)
 * [Contato] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Contato)
 * [Políticas de Repositório](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Pol%C3%ADtica-de-Reposit%C3%B3rio)
+* [Video Promocional] (https://www.youtube.com/watch?v=jfYUbFDrQc8&feature=share)
 
 ## **Apresentações**
 
