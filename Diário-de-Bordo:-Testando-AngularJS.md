@@ -1,30 +1,30 @@
-#Testando AngularJS com Jasmine
-##Diário de Bordo
-###Índice
-1. [JavaScript, AngularJS e Jasmine] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#javascript-angularjs-e-jasmine)
-2. [Ferramentas Necessárias] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#ferramentas-necess%C3%A1rias)
-3. [Primeiro Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#primeiro-teste-como-testar-uma-controller)
-  * [index.html] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#indexhtml)
-  * [app.js] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#appjs)
-  * [app_spec.js] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#app_specjs)
-4. [Espiões do Jasmine] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#os-espi%C3%B5es-do-jasmine)
-5. [Experiências] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#experi%C3%AAncias-de-testes)
-  * [$http] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#http)
-    * [Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste)
-  * [$ionicPopup] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#ionicpopup)
-    * [Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste-1)
-  * [then] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#then-fun%C3%A7%C3%B5es-ass%C3%ADncronas)
-    * [Teste] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste-2)
+# Testando AngularJS com Jasmine
+## Diário de Bordo
+### Índice
+1. [JavaScript, AngularJS e Jasmine](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#javascript-angularjs-e-jasmine)
+2. [Ferramentas Necessárias](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#ferramentas-necess%C3%A1rias)
+3. [Primeiro Teste](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#primeiro-teste-como-testar-uma-controller)
+  * [index.html](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#indexhtml)
+  * [app.js](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#appjs)
+  * [app_spec.js](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#app_specjs)
+4. [Espiões do Jasmine](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#os-espi%C3%B5es-do-jasmine)
+5. [Experiências](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#experi%C3%AAncias-de-testes)
+  * [$http](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#http)
+    * [Teste](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste)
+  * [$ionicPopup](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#ionicpopup)
+    * [Teste](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste-1)
+  * [then](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#then-fun%C3%A7%C3%B5es-ass%C3%ADncronas)
+    * [Teste](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos-Frontend/wiki/Di%C3%A1rio-de-Bordo%3A-Testando-AngularJS#teste-2)
 
 
-###JavaScript, AngularJS e Jasmine
+### JavaScript, AngularJS e Jasmine
 JavaScript é lindo. Coisas realmente fantásticas que vemos em páginas da web são feitas com Javascript. Por si só, o HTML é só uma página estática, impressa em seu monitor, eternamente congelada. Enquanto o CSS torna essa página mais bonita, elegante, atrativa, o JavaScript torna tudo dinâmico e vivo.
 
 [AngularJS](https://angularjs.org/), por sua vez, é um framework para Javascript. Fácil de se aprender, intuitivo, e voltado para aplicações web, o AngularJS é uma maneira interessante de se ter o primeiro contato com JavaScript.
 
 Já o [Jasmine](https://jasmine.github.io/) é um framework para testes unitários em JavaScript. Assim como existe o JUnit para Java, e o RSpec para Ruby, com o Jasmine é possível pôr à prova o código JS criado, rodando-o em um navegador real (afinal, JavaScript opera sobre páginas HTML). Este diário de bordo introduz testes unitários em Jasmine, usando exemplos observados durante o desenvolvimento da aplicação em Ionic.
 
-###Ferramentas necessárias
+### Ferramentas necessárias
 As seguintes ferramentas e versões foram utilizadas:
 
 * Node v.4.5.0
@@ -37,11 +37,11 @@ O [Karma](https://karma-runner.github.io/1.0/index.html) é uma ferramenta respo
 
 Angular-Mocks é uma biblioteca que contém o módulo angular ngMock. É usada para que possamos fazer o mock dos vários serviços do angular em nossos testes unitários. Simplificando um pouco as coisas, um mock é uma imitação de um objeto ou função real. Uma das razões para usá-los é que, por vezes, o objeto ou função real possui dependências demais, tornando complexa sua instanciação.
 
-###Primeiro teste: como testar uma controller
+### Primeiro teste: como testar uma controller
 
 A melhor maneira de mostrar a sintaxe e lógica do Jasmine é aplicando-as em um teste real. Portanto, considere o seguinte HTML:
 
-#####index.html:
+##### index.html:
 ```html
 <html>
   <head>
@@ -56,7 +56,7 @@ A melhor maneira de mostrar a sintaxe e lógica do Jasmine é aplicando-as em um
 </html>
 ```
 
-#####app.js:
+##### app.js:
 ```javascript
 angular.module('app', [])
  .controller('counterCtrl', function($scope) {
@@ -71,7 +71,7 @@ angular.module('app', [])
 O código acima (que importa o AngularJS pela CDN, sem a necessidade de nenhum download prévio) gera um botão e um contador, iniciado em 0. Toda vez que o botão é clicado, o contador aumenta em 1. Simples assim.
 Agora, um teste unitário para o bloco de JavaScript seria o seguinte:
 
-#####app_spec.js:
+##### app_spec.js:
 ```javascript
 describe('counterCtrl', function() {
   var $controller;
@@ -185,7 +185,7 @@ $scope.increment();
 $scope.increment();
 expect($scope.counter).toEqual(3);
 ```
-###Os espiões do Jasmine
+### Os espiões do Jasmine
 
 Uma das características mais interessantes do Jasmine é a mecânica de espiões que ele implementa. Um espião é um objeto que, ao ser criado, passa a continuamente observar uma função especificada. Este espião será, então, capaz de reportar quantas vezes aquela função foi chamada durante a execução do código, com que parâmetros foi chamada, o que ela retornou etc.
 
@@ -225,7 +225,7 @@ spyOn(objeto, 'função').and.callFake(function(){});
 
 O método `.and.callFake()` sempre recebe uma função como parâmetro, e podemos usá-la para retornar o que quisermos. Mais informações podem ser obitidas na [documentação oficial](https://jasmine.github.io/2.5/introduction) do Jasmine.
 
-###Experiências de testes
+### Experiências de testes
 
 Sabendo-se como é a estrutura básica de um teste, em tese já seria possível enfrentar alguns dos mais comuns desafios encontrados em códigos JavaScript. Contudo, em muitos casos, o testador acaba encontrando serviços bem específicos do angular que requerem abordagens também específicas. Logo, a cada novo teste, havia um novo desafio a ser superado.
 
@@ -233,7 +233,7 @@ A seguir estão relatadas as experiências vividas pelo time de desenvolvimento 
 
 Além disso, como o projeto foi desenvolvido no framework Ionic, alguns serviços são específicos deste, tais quais o $ionicPopup. Entretanto, serviços como este costumam ser equivalentes a outros encontrados em outras bibliotecas.
 
-####$http
+#### $http
 
 Muito usado quando sua aplicação se alimenta de um banco de dados para obter informações, ou até mesmo quando há um formulário que deve enviar informações para fora, o serviço $http serve para executar requisições GET, POST, UPDATE e DELETE.
 
@@ -273,7 +273,7 @@ Já o parâmetro error seria um objeto contendo um código e um status, como por
 }
 ```
 
-#####Teste
+##### Teste
 
 Para testar o serviço $http, a biblioteca angular-mocks oferece um serviço chamado $httpBackend. Ele serve para simular requisições sem efetuá-las de verdade, e ainda permite que uma resposta seja definida como retorno para a requisição conforme for esperado pelo método sendo testado. Segue um exemplo de teste para o código acima.
 
@@ -340,7 +340,7 @@ Nota: o framework Ionic carrega todas as páginas HTML no início da aplicação
 Leia a [documentação oficial](https://docs.angularjs.org/api/ngMock/service/$httpBackend) para mais detalhes.
 
 
-####$ionicPopup
+#### $ionicPopup
 Os popups do Ionic são uma maneira elegante de exibir mensagens para o usuário. Existem vários tipos de popups, mas todos acabam seguindo a mesma lógica ao serem testados. Um exemplo de aplicação dos popups do Ionic seria:
 
 ```javascript
@@ -371,7 +371,7 @@ Ou então:
  };
 ```
 
-#####Teste
+##### Teste
 
 Um popup de alerta é chamado durante a execução do método `confirmEdit()`, com o único intuito de passar uma mensagem rápida ao usuário. Testar isto é fácil:
 
@@ -443,7 +443,7 @@ Como, no teste, não há um usuário para clicar nos botões do popup, usamos a 
 
 Se retornarmos a confirmation com um parâmetro `true`, estamos representando uma confirmação do usuário. Já um parâmetro false representa um cancelamento. Assim, abordamos tanto o caso if quanto o caso else.
 
-####then (funções assíncronas)
+#### then (funções assíncronas)
 
 Funções assíncronas são aquelas que dependem de uma confirmação externa, seja de um servidor ou do usuário, por exemplo. No AngularJS, muitas funções deste tipo são implementadas com o then, que costuma ter o seguinte formato:
 
@@ -461,7 +461,7 @@ $scope.getLocation().then(function(position){
 
 No exemplo acima, uma função que depende do localizador do navegador (ou do GPS do celular) é chamada. Após alguns milésimos, o localizador retorna a posição do usuário, que é guardada no escopo.
 
-#####Teste
+##### Teste
 
 Como não se trabalha com funções assíncronas nos testes unitários (pelo menos, não normalmente), é preciso fazer com que o espião realize uma chamada falsa de sucesso ou fracasso. Um exemplo de teste seria:
 
