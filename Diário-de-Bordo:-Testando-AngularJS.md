@@ -18,11 +18,11 @@
 
 
 ### JavaScript, AngularJS e Jasmine
-JavaScript é lindo. Coisas realmente fantásticas que vemos em páginas da web são feitas com Javascript. Por si só, o HTML é só uma página estática, impressa em seu monitor, eternamente congelada. Enquanto o CSS torna essa página mais bonita, elegante, atrativa, o JavaScript torna tudo dinâmico e vivo.
+<i>JavaScript</i> é lindo. Coisas realmente fantásticas que vemos em páginas da <i>web</i> são feitas com <i>Javascript</i>. Por si só, o <b>HTML</b> é só uma página estática, impressa em seu monitor, eternamente congelada. Enquanto o <b>CSS</b> torna essa página mais bonita, elegante, atrativa, o <i>JavaScript</i> torna tudo dinâmico e vivo.
 
-[AngularJS](https://angularjs.org/), por sua vez, é um framework para Javascript. Fácil de se aprender, intuitivo, e voltado para aplicações web, o AngularJS é uma maneira interessante de se ter o primeiro contato com JavaScript.
+[AngularJS](https://angularjs.org/), por sua vez, é um <i>framework</i> para <i>Javascript</i>. Fácil de se aprender, intuitivo, e voltado para aplicações <i>web</i>, o <b>AngularJS</b> é uma maneira interessante de se ter o primeiro contato com <i>JavaScript</i>.
 
-Já o [Jasmine](https://jasmine.github.io/) é um framework para testes unitários em JavaScript. Assim como existe o JUnit para Java, e o RSpec para Ruby, com o Jasmine é possível pôr à prova o código JS criado, rodando-o em um navegador real (afinal, JavaScript opera sobre páginas HTML). Este diário de bordo introduz testes unitários em Jasmine, usando exemplos observados durante o desenvolvimento da aplicação em Ionic.
+Já o [Jasmine](https://jasmine.github.io/) é um <i>framework</i> para testes unitários em <i>JavaScript</i>. Assim como existe o <i>JUnit</i> para <i>Java</i>, e o RSpec para <i>Ruby</i>, com o <i>Jasmine</i> é possível pôr à prova o código JS criado, rodando-o em um navegador real (afinal, <i>JavaScript</i> opera sobre páginas HTML). Este diário de bordo introduz testes unitários em Jasmine, usando exemplos observados durante o desenvolvimento da aplicação em <i>Ionic</i>.
 
 ### Ferramentas necessárias
 As seguintes ferramentas e versões foram utilizadas:
