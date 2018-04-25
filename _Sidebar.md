@@ -1,4 +1,4 @@
-<center><strong><span title="Logo do Observatório de Resíduos">![Imgur](http://i.imgur.com/HrussyS.jpg)</span></strong></center>
+![logo](http://i.imgur.com/HrussyS.jpg)
 
 ## **Sobre**
 * [Visão Geral] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki)
@@ -13,7 +13,7 @@
 * [Release 2](https://1drv.ms/p/s!Aj3PT42OIGb3hs9gT8wydTNYqo5E9w)
 
 ## **Release 1**
-###Gerência de Projeto
+### Gerência de Projeto
 * [Termo de Abertura] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Termo-de-Abertura)
 * [Plano de gerenciamento do Escopo] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-do-Escopo)
    * [EAP - Estrutura Analítica do Projeto] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
@@ -34,7 +34,7 @@
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Riscos] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Plano-de-Gerenciamento-de-Riscos)
 
-###Desenvolvimento de Software
+### Desenvolvimento de Software
 * [Visão] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Documento-de-Vis%C3%A3o)
 * [Arquitetura] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Documento-de-Arquitetura)
 * [Diagrama de Caso de Uso] (https://github.com/fga-gpp-mds/2016.2-Time04-Observatorio-de-Residuos/wiki/Diagrama-de-Caso-de-uso)
@@ -45,10 +45,10 @@
 * [[Relatório de Teste]]
 * [Glossário do Projeto] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Gloss%C3%A1rio-do-Projeto)
 
-####Extra
+#### Extra
 * [[Diário de Bordo: Testando AngularJS]]
 
-###Reuniões
+### Reuniões
 * [Primeira Reunião de Alinhamento GPP/MDS] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Primeira-Reuni%C3%A3o-de-Alinhamento-GPP-MDS)
 * [Segunda Reunião de Alinhamento GPP/MDS 1ª Parte](https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Segunda-Reuni%C3%A3o-de-Alinhamento-GPP-MDS-1%C2%AAParte)
 * [Primeira Reunião com o Cliente] (https://github.com/fga-gpp-mds/2016.2-Observatorio-de-Residuos/wiki/Primeira-Reuni%C3%A3o-com-o-Cliente)
